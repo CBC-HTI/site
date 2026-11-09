@@ -1,0 +1,3 @@
+# Review link: kept out of Google until launch (a CBC_LAUNCH=1 build switches this)
+User-agent: *
+Disallow: /

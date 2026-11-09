@@ -1,0 +1,31 @@
+<!doctype html><html lang="fr"><head><meta name="robots" content="noindex"><title>Options · Page suivante</title><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../css/cbc.css">
+<style>
+.lab{font:700 13px/1 system-ui;letter-spacing:.12em;color:#C0262E;margin:56px 0 18px}
+/* A */
+.nA{display:flex;align-items:end;justify-content:space-between;gap:24px;border-top:1px solid var(--cream-d);padding:28px 0 8px}
+.nA .k{color:var(--green)} .nA b{display:block;margin-top:10px;font-weight:700;font-size:clamp(26px,2.6vw,38px);letter-spacing:-.02em;color:var(--navy)}
+.nA em{font-style:normal;font-weight:600;color:var(--navy);display:inline-flex;gap:10px;align-items:center;white-space:nowrap}
+.nA em i{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;box-shadow:inset 0 0 0 1.5px var(--navy);font-style:normal;transition:.2s}
+.nA:hover em i{background:var(--navy);color:#fff}
+/* B */
+.nB{display:grid;grid-template-columns:260px 1fr auto;align-items:center;gap:32px;background:var(--mist);border-radius:14px;overflow:hidden;padding-right:36px}
+.nB img{width:100%;height:150px;object-fit:cover}
+.nB .k{color:var(--green)} .nB b{display:block;margin-top:8px;font-weight:700;font-size:30px;letter-spacing:-.02em;color:var(--navy)}
+.nB em{font-style:normal;width:48px;height:48px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center}
+/* C */
+.nC{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--cream-d);border-bottom:1px solid var(--cream-d)}
+.nC a{padding:28px 0;display:block}.nC a+a{text-align:right;border-left:1px solid var(--cream-d)}
+.nC span{display:block;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--green);font-weight:600}
+.nC b{display:block;margin-top:8px;font-weight:700;font-size:26px;letter-spacing:-.02em;color:var(--navy)}
+.nC a:first-child{padding-right:24px}.nC a+a{padding-left:24px}
+</style></head><body>
+<div class="wrap" style="padding-bottom:80px"><h1 style="font-size:40px;margin-top:40px">Options · bloc « Page suivante »</h1><p style="margin-top:10px;color:#3d5875">Exemple en bas de la page Histoire. Choisissez A, B, C ou D.</p>
+<div class="lab">OPTION A · LIEN SIMPLE</div>
+<a class="nA" href="#"><div><span class="k">Page suivante</span><b>Vision et mission</b></div><em>Lire la suite <i>→</i></em></a>
+<div class="lab">OPTION B · CARTE AVEC PHOTO</div>
+<a class="nB" href="#"><img src="../img/menu/vision-et-mission.webp" alt=""><div><span class="k">Page suivante</span><b>Vision et mission</b></div><em>→</em></a>
+<div class="lab">OPTION C · PRÉCÉDENTE / SUIVANTE</div>
+<nav class="nC"><a href="#"><span>← Page précédente</span><b>À propos</b></a><a href="#"><span>Page suivante →</span><b>Vision et mission</b></a></nav>
+<div class="lab">OPTION D · RIEN (la page se termine, puis le pied de page)</div>
+</div></body></html>

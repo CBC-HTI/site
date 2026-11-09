@@ -1,0 +1,460 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Caribbean Bottling Company · Un monde de bien-être</title>
+<meta name="description" content="Caribbean Bottling Company S.A., depuis 1973 en Haïti. Eau Culligan, thé glacé Brizz, jus Frooty et Active.">
+<meta name="robots" content="noindex">
+<link rel="preload" href="fonts/ovo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/bricolage-grotesque-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Ovo;src:url(fonts/ovo-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Bricolage;src:url(fonts/bricolage-grotesque-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Bricolage;src:url(fonts/bricolage-grotesque-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:Bricolage;src:url(fonts/bricolage-grotesque-latin-800-normal.woff2) format("woff2");font-weight:800;font-display:swap}
+
+:root{
+  /* CBC corporate (from cbc.ht) */
+  --navy:#014A81; --navy-deep:#01365F; --green:#00963F; --mist:#EEF5FB; --ink:#14263B; --grey:#56667A; --line:#D6E2EC;
+  /* Brand bands (from the packs) */
+  --culligan:#1259B3; --brizz:#F6C11C; --brizz-ink:#3B1A0E; --frooty:#D9232D; --active:#E26E12; --active-ink:#2A1200;
+  --gut:clamp(20px,5vw,72px);
+  --sec:clamp(88px,11vw,168px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:Bricolage,system-ui,sans-serif;color:var(--ink);background:#fff;font-size:17px;line-height:1.55;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{padding-left:var(--gut);padding-right:var(--gut);max-width:1440px;margin:0 auto}
+.kicker{font-size:12px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--green)}
+.serif{font-family:Ovo,Georgia,serif;font-weight:400}
+.q{color:var(--green)}
+.link{display:inline-flex;gap:10px;align-items:center;font-weight:600;font-size:16px;color:var(--navy);border-bottom:2px solid var(--green);padding-bottom:5px}
+.link:after{content:"→";transition:transform .2s}
+.link:hover:after{transform:translateX(4px)}
+:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:12px;background:#fff;padding:10px 14px;z-index:99}
+
+/* Header */
+header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;justify-content:space-between;height:84px}
+.hd .logo img{height:54px;width:auto}
+nav.main{display:flex;align-items:center;gap:clamp(18px,2.4vw,36px);font-size:15px;font-weight:600;color:var(--navy)}
+nav.main a:hover{color:var(--green)}
+.lang{display:flex;gap:4px;font-size:13px;font-weight:600;letter-spacing:.06em;color:var(--grey);border-left:1px solid var(--line);padding-left:clamp(14px,2vw,28px)}
+.lang a{padding:4px 6px}.lang a[aria-current]{color:var(--navy);box-shadow:inset 0 -2px var(--green)}
+.cta{background:var(--navy);color:#fff!important;padding:11px 18px}
+.cta:hover{background:var(--green)}
+.burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer}
+.burger span{display:block;width:24px;height:2px;background:var(--navy);margin:5px auto}
+
+/* Hero */
+.hero{padding-top:clamp(40px,6vw,88px)}
+.hero .top{display:grid;grid-template-columns:1.35fr .65fr;gap:clamp(24px,4vw,64px);align-items:end;padding-bottom:clamp(36px,4vw,56px)}
+.hero .txt{position:relative;padding-left:clamp(24px,3vw,44px)}
+.hero .txt:before{content:"";position:absolute;left:0;top:clamp(46px,5vw,70px);width:6px;height:clamp(100px,11vw,170px);background:var(--green)}
+.hero h1{font-family:Ovo,Georgia,serif;font-weight:400;font-size:clamp(52px,7.6vw,118px);line-height:.98;letter-spacing:-.015em;color:var(--navy);margin-top:22px}
+.hero h1 .q{font-size:.86em}
+.hero .side p{font-size:clamp(17px,1.4vw,19px);color:var(--grey);max-width:400px}
+.hero .side .link{margin-top:28px}
+.shelf{display:grid;grid-template-columns:repeat(4,1fr)}
+.shelf figure{position:relative;overflow:hidden}
+.shelf img{width:100%;height:auto;aspect-ratio:.62;object-fit:cover;max-height:72vh}
+.shelf figcaption{position:absolute;left:clamp(12px,1.6vw,24px);bottom:clamp(12px,1.6vw,22px);font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--navy)}
+.stripe{display:grid;grid-template-columns:repeat(4,1fr);height:10px}
+.stripe i:nth-child(1){background:var(--culligan)}.stripe i:nth-child(2){background:var(--brizz)}.stripe i:nth-child(3){background:var(--frooty)}.stripe i:nth-child(4){background:var(--active)}
+
+/* Priorities: index list */
+.prio{background:var(--mist);padding:var(--sec) 0}
+.prio .grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(32px,6vw,120px);align-items:start}
+.prio h2{font-family:Ovo,serif;font-weight:400;font-size:clamp(34px,3.6vw,52px);line-height:1.08;color:var(--navy);margin-top:18px}
+.prio ol{list-style:none;border-top:1px solid #C9D9E8}
+.prio li{display:grid;grid-template-columns:64px 1fr;gap:16px;padding:22px 0;border-bottom:1px solid #C9D9E8;font-size:clamp(19px,1.7vw,24px);line-height:1.3;color:var(--navy)}
+.prio li b{font-family:Ovo,serif;font-weight:400;color:var(--green);font-size:18px;padding-top:4px}
+.prio .more{margin-top:40px}
+
+/* Brands */
+.brands-intro{padding-top:var(--sec);padding-bottom:clamp(72px,8vw,120px)}
+.brands-intro .row{display:flex;justify-content:space-between;align-items:end;gap:40px;flex-wrap:wrap}
+.brands-intro h2{font-family:Ovo,serif;font-weight:400;font-size:clamp(40px,5vw,72px);line-height:1.02;color:var(--navy);max-width:760px;margin-top:18px}
+.brands-intro p{max-width:360px;color:var(--grey)}
+.band{position:relative;color:#fff}
+.band + .band{margin-top:0}
+.band .in{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(32px,5vw,96px);align-items:center;min-height:620px}
+.band.flip .in{grid-template-columns:1.1fr .9fr}
+.band.flip .ph{order:2}
+.band .ph{align-self:stretch;position:relative}
+.band .ph img{position:relative;width:100%;height:calc(100% + 72px);margin-top:-72px;object-fit:cover;object-position:center 30%}
+.band:first-of-type .ph img{margin-top:-72px}
+.band .t{padding:clamp(56px,6vw,96px) 0}
+.band .bl{height:clamp(40px,4vw,60px);width:auto;margin-bottom:34px}
+.band .k{font-size:12px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;opacity:.85}
+.band h3{font-family:Bricolage,sans-serif;font-weight:800;font-size:clamp(44px,5.6vw,88px);line-height:.94;letter-spacing:-.035em;margin:16px 0 26px;max-width:12ch}
+.band p{font-size:18px;max-width:470px;opacity:.95}
+.band .fmt{display:flex;gap:0;margin-top:30px;font-size:14px;font-weight:600;letter-spacing:.04em}
+.band .fmt span{padding:8px 16px;border:1.5px solid currentColor}
+.band .fmt span + span{border-left:0}
+.band .go{display:inline-flex;gap:10px;margin-top:36px;font-weight:600;border-bottom:2px solid currentColor;padding-bottom:5px}
+.band .go:after{content:"→"}
+.b-culligan{background:var(--culligan)}
+.b-brizz{background:var(--brizz);color:var(--brizz-ink)}
+.b-frooty{background:var(--frooty)}
+.b-active{background:var(--active);color:var(--active-ink)}
+.b-culligan .ph{display:grid;grid-template-columns:1fr .62fr;gap:0}
+.b-culligan .ph img.second{height:62%;margin-top:0;align-self:end;object-position:center 60%}
+
+/* Timeline */
+.since{padding:var(--sec) 0}
+.since .head{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(32px,6vw,120px);align-items:end}
+.since h2{font-family:Ovo,serif;font-weight:400;font-size:clamp(40px,5vw,72px);line-height:1.02;color:var(--navy);margin-top:18px}
+.since .head p{color:var(--grey);max-width:540px}
+.tl{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);margin-top:clamp(56px,6vw,88px);border-top:2px solid var(--navy);position:relative}
+.tl li{position:relative;padding:34px 28px 0 0}
+.tl li:before{content:"";position:absolute;top:-9px;left:0;width:16px;height:16px;background:#fff;border:2px solid var(--navy)}
+.tl li:first-child:before{background:var(--green);border-color:var(--green)}
+.tl .y{font-family:Ovo,serif;font-size:clamp(48px,5vw,76px);line-height:1;color:var(--green)}
+.tl .w{font-size:13px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--navy);margin:16px 0 8px}
+.tl p{font-size:16px;color:var(--grey);max-width:280px}
+.since .more{margin-top:56px}
+
+/* Quality split */
+.quality{display:grid;grid-template-columns:1.25fr 1fr;align-items:stretch;background:var(--mist)}
+.quality .ph img{width:100%;height:100%;object-fit:cover;min-height:560px}
+.quality .t{padding:clamp(56px,7vw,112px) var(--gut) clamp(56px,7vw,112px) clamp(32px,5vw,88px);max-width:660px}
+.quality h2{font-family:Ovo,serif;font-weight:400;font-size:clamp(36px,4vw,58px);line-height:1.05;color:var(--navy);margin:18px 0 24px}
+.quality p{color:var(--ink)}
+.certs{margin-top:34px;border-top:1px solid #C9D9E8}
+.certs div{display:grid;grid-template-columns:150px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid #C9D9E8;font-size:15px}
+.certs b{color:var(--navy);font-weight:600}
+.certs span{color:var(--grey)}
+.made{font-family:Ovo,serif;font-size:clamp(22px,2vw,28px);line-height:1.3;color:var(--navy);margin-top:36px;padding-left:22px;border-left:4px solid var(--green)}
+
+/* Community figures */
+.comm{background:var(--navy);color:#fff;padding:var(--sec) 0}
+.comm .head{display:flex;justify-content:space-between;align-items:end;gap:40px;flex-wrap:wrap}
+.comm .kicker{color:#7FD3A3}
+.comm h2{font-family:Ovo,serif;font-weight:400;font-size:clamp(36px,4.2vw,60px);line-height:1.05;margin-top:18px;max-width:640px}
+.comm .head p{max-width:420px;color:#C9DAEA}
+.figs{display:grid;grid-template-columns:1fr 1fr 1.25fr;margin-top:clamp(56px,6vw,96px);border-top:1px solid rgba(255,255,255,.25)}
+.figs div{padding:34px 32px 0 0}
+.figs div + div{padding-left:32px;border-left:1px solid rgba(255,255,255,.25)}
+.figs b{display:block;font-family:Ovo,serif;font-weight:400;font-size:clamp(56px,6.4vw,104px);line-height:1;color:#fff;letter-spacing:-.01em}
+.figs b small{font-size:.5em;color:#7FD3A3}
+.figs span{display:block;margin-top:14px;font-size:16px;color:#C9DAEA;max-width:280px}
+.comm .also{margin-top:56px;padding-top:28px;border-top:1px solid rgba(255,255,255,.25);display:flex;gap:40px;flex-wrap:wrap;justify-content:space-between;align-items:center;font-size:16px;color:#C9DAEA}
+.comm .link{color:#fff}
+
+/* Quote */
+.voice{padding:var(--sec) 0}
+.voice .in{display:grid;grid-template-columns:150px 1fr;gap:clamp(16px,3vw,48px);max-width:1180px}
+.voice .mark{font-family:Ovo,serif;font-size:clamp(120px,14vw,220px);line-height:.7;color:var(--green)}
+.voice blockquote{font-family:Ovo,serif;font-size:clamp(28px,3.3vw,48px);line-height:1.18;color:var(--navy)}
+.voice cite{display:block;font-style:normal;margin-top:30px;font-size:15px;color:var(--grey)}
+.voice cite b{color:var(--navy);font-weight:600}
+.voice .acts{margin-top:44px;display:flex;gap:36px;flex-wrap:wrap}
+
+/* Media band */
+.media{background:var(--mist);border-top:1px solid var(--line)}
+.media .in{display:flex;justify-content:space-between;align-items:center;gap:32px;padding-top:44px;padding-bottom:44px;flex-wrap:wrap}
+.media p{font-family:Ovo,serif;font-size:clamp(22px,2.2vw,30px);color:var(--navy);line-height:1.25}
+.media .cta{font-weight:600;font-size:15px;display:inline-flex;gap:10px}
+.media .cta:after{content:"↗"}
+
+/* Footer / contact */
+footer{background:var(--navy-deep);color:#C9DAEA;font-size:15px}
+.ft{display:grid;grid-template-columns:1.1fr 1fr 1fr 1fr;gap:40px;padding-top:88px;padding-bottom:64px}
+.ft img{height:64px;width:auto}
+.ft h4{font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:#7FD3A3;margin-bottom:16px}
+.ft p,.ft li{line-height:1.6}
+.ft ul{list-style:none}
+.ft a:hover{color:#fff}
+.ft .big{font-family:Ovo,serif;font-size:22px;color:#fff;line-height:1.4}
+.legal{border-top:1px solid rgba(255,255,255,.15);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding-top:22px;padding-bottom:28px;font-size:13px;color:#8FA9C2}
+
+@media (max-width:1100px){
+  nav.main .hide-md{display:none}
+  .ft{grid-template-columns:1fr 1fr}
+}
+@media (max-width:860px){
+  body{font-size:16px}
+  .hd{height:68px}.hd .logo img{height:42px}
+  .burger{display:block}
+  nav.main{display:none;position:absolute;top:68px;left:0;right:0;background:#fff;flex-direction:column;align-items:stretch;gap:0;padding:8px var(--gut) 24px;border-bottom:1px solid var(--line)}
+  nav.main.open{display:flex}
+  nav.main > a{padding:16px 0;border-bottom:1px solid var(--line);font-size:18px}
+  nav.main .hide-md{display:block}
+  nav.main .cta{margin-top:18px;text-align:center;border:0}
+  .lang{border:0;padding:16px 0 0}
+  .hero{padding-top:32px}
+  .hero .top{grid-template-columns:1fr;gap:24px;padding-bottom:32px}
+  .hero .txt:before{top:42px;height:92px;width:5px}
+  .hero .side{padding-left:clamp(24px,3vw,44px)}
+  .shelf img{aspect-ratio:.4}
+  .shelf figure{overflow:visible}
+  .shelf figcaption{position:static;font-size:10px;letter-spacing:.1em;padding:10px 0 12px 8px}
+  .prio .grid,.since .head{grid-template-columns:1fr}
+  .prio li{grid-template-columns:44px 1fr;padding:18px 0}
+  .band .in,.band.flip .in{grid-template-columns:1fr;min-height:0;gap:0}
+  .band.flip .ph{order:0}
+  .band .ph img{height:auto;aspect-ratio:4/5;margin-top:-40px;object-position:center 0}
+  .b-culligan .ph img.second{display:none}
+  .b-culligan .ph{display:block}
+  .band .t{padding:36px 0 64px}
+  .brands-intro{padding-bottom:96px}
+  .band p{font-size:17px}
+  .tl{grid-template-columns:1fr;border-top:0;border-left:2px solid var(--navy);margin-left:8px}
+  .tl li{padding:0 0 40px 32px}
+  .tl li:before{top:6px;left:-9px}
+  .tl .w{margin-top:10px}
+  .quality{grid-template-columns:1fr}
+  .quality .ph img{min-height:0;aspect-ratio:4/3}
+  .quality .t{padding:56px var(--gut)}
+  .certs div{grid-template-columns:1fr;gap:2px}
+  .figs{grid-template-columns:1fr}
+  .figs div,.figs div + div{padding:28px 0;border-left:0;border-bottom:1px solid rgba(255,255,255,.25)}
+  .figs div:last-child{border-bottom:0}
+  .comm .also{margin-top:16px}
+  .voice .in{grid-template-columns:1fr}
+  .voice .mark{line-height:.5;margin-bottom:-10px}
+  .ft{grid-template-columns:1fr;padding-top:64px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+
+<header>
+  <div class="wrap hd">
+    <a class="logo" href="./" aria-label="Caribbean Bottling Company, accueil"><img src="img/cbc-logo.svg" alt="Caribbean Bottling Company" width="91" height="54"></a>
+    <button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+    <nav class="main" id="nav" aria-label="Menu principal">
+      <a href="#cbc">CBC</a>
+      <a href="#marques">Produits</a>
+      <a href="#travailler">Travailler à la CBC</a>
+      <a href="#media" class="hide-md">Média</a>
+      <span class="lang"><a href="#" lang="ht">KR</a><a href="#" aria-current="true">FR</a><a href="#" lang="en">EN</a></span>
+      <a href="#contact" class="cta">Contactez-nous</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" aria-labelledby="h1">
+  <div class="wrap top">
+    <div class="txt">
+      <div class="kicker">Caribbean Bottling Company · depuis 1973</div>
+      <h1 id="h1"><span class="q">«</span>&nbsp;Un monde de <span style="white-space:nowrap">bien&#8209;être</span>&nbsp;<span class="q">»</span></h1>
+    </div>
+    <div class="side">
+      <p>Culligan, Brizz, Frooty et Active. Quatre marques embouteillées en Haïti, dans le respect des pratiques écologiques et durables.</p>
+      <a class="link" href="#cbc">Découvrir notre monde</a>
+    </div>
+  </div>
+  <div class="shelf" aria-label="Nos quatre marques">
+    <figure><img src="img/shelf-culligan.webp" alt="Bouteille d'eau Culligan" width="682" height="1100" fetchpriority="high"><figcaption>Culligan</figcaption></figure>
+    <figure><img src="img/shelf-brizz.webp" alt="Bouteille de thé glacé Brizz à la mangue" width="682" height="1100"><figcaption>Brizz</figcaption></figure>
+    <figure><img src="img/shelf-frooty.webp" alt="Bouteille de jus Frooty Punch Tropical" width="682" height="1100"><figcaption>Frooty</figcaption></figure>
+    <figure><img src="img/shelf-active.webp" alt="Bouteille d'Active Tangerine" width="682" height="1100"><figcaption>Active</figcaption></figure>
+  </div>
+</section>
+<div class="stripe" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+
+<section class="prio" id="cbc" aria-labelledby="h-prio">
+  <div class="wrap grid">
+    <div>
+      <div class="kicker">Notre engagement</div>
+      <h2 id="h-prio">Dans notre <span class="q">«</span>&nbsp;Monde de bien-être&nbsp;<span class="q">»</span>, nous priorisons</h2>
+    </div>
+    <div>
+      <ol>
+        <li><b>01</b>La satisfaction continue de nos consommateurs.</li>
+        <li><b>02</b>Les boissons de qualité.</li>
+        <li><b>03</b>Un système de distribution fiable.</li>
+        <li><b>04</b>Une chaîne d'approvisionnement durable utilisant 35&nbsp;% moins de plastique et d'énergie.</li>
+        <li><b>05</b>Le développement de la communauté.</li>
+      </ol>
+      <div class="more"><a class="link" href="#">Vision et mission</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="marques" aria-labelledby="h-brands">
+  <div class="wrap brands-intro">
+    <div class="kicker">Nos produits</div>
+    <div class="row">
+      <h2 id="h-brands">De l'eau pure aux saveurs de fruits, quatre marques que Haïti connaît.</h2>
+      <p>Toutes préparées avec de l'eau traitée et purifiée, et testées dans notre laboratoire.</p>
+    </div>
+  </div>
+
+  <article class="band b-culligan" aria-labelledby="h-cul">
+    <div class="wrap in">
+      <div class="ph">
+        <img src="img/band-culligan.webp" alt="Bouteille Culligan de 1.5L" width="936" height="1300" loading="lazy">
+        <img class="second" src="img/band-culligan-5gal.webp" alt="Bonbonne Culligan de 5 gallons" width="720" height="900" loading="lazy">
+      </div>
+      <div class="t">
+        <img class="bl" src="img/logo-culligan-white.webp" alt="Culligan" width="530" height="160" loading="lazy">
+        <div class="k">Eau purifiée · depuis 1973</div>
+        <h3 id="h-cul">Pure et Simple.</h3>
+        <p>Purifiée par osmose inverse et ozonée, aux standards de l'IBWA et de l'OMS. Depuis plus de 50 ans, Culligan est et demeure la meilleure eau.</p>
+        <div class="fmt"><span>20 oz</span><span>1.5L</span><span>5 gallons</span></div>
+        <a class="go" href="#">Découvrir Culligan</a>
+      </div>
+    </div>
+  </article>
+
+  <article class="band b-brizz flip" aria-labelledby="h-brizz">
+    <div class="wrap in">
+      <div class="ph"><img src="img/band-brizz.webp" alt="Bouteille de thé glacé Brizz à la mangue" width="936" height="1300" loading="lazy"></div>
+      <div class="t">
+        <img class="bl" src="img/logo-brizz.webp" alt="Brizz" width="372" height="200" loading="lazy">
+        <div class="k">Thé glacé · depuis 2018</div>
+        <h3 id="h-brizz" lang="ht">Rafrechi lespriw ak yon te glase Brizz.</h3>
+        <p>Un thé glacé léger à la mangue, avec un extrait de thé naturel et de la vitamine C. La détente dont vous avez besoin au milieu d'une journée.</p>
+        <div class="fmt"><span>Mango</span><span>15 oz</span></div>
+        <a class="go" href="#">Découvrir Brizz</a>
+      </div>
+    </div>
+  </article>
+
+  <article class="band b-frooty" aria-labelledby="h-frooty">
+    <div class="wrap in">
+      <div class="ph"><img src="img/band-frooty.webp" alt="Trois bouteilles de jus Frooty" width="1105" height="1300" loading="lazy"></div>
+      <div class="t">
+        <img class="bl" src="img/logo-frooty.webp" alt="Frooty" width="422" height="160" loading="lazy">
+        <div class="k">Jus · depuis 2015</div>
+        <h3 id="h-frooty" lang="ht">Se Gou Fwi A Menm!</h3>
+        <p>Une boisson à saveur de fruits, à faible teneur en sucre, avec des vitamines A et B12 ajoutées. Cinq saveurs : Citrus Punch, Goyave Ananas, Pomme Rouge, Punch Tropical et Raisin.</p>
+        <div class="fmt"><span>5 saveurs</span><span>15 oz</span></div>
+        <a class="go" href="#">Découvrir Frooty</a>
+      </div>
+    </div>
+  </article>
+
+  <article class="band b-active flip" aria-labelledby="h-active">
+    <div class="wrap in">
+      <div class="ph"><img src="img/band-active.webp" alt="Deux bouteilles d'Active, Tropical Punch et Tangerine" width="1040" height="1300" loading="lazy"></div>
+      <div class="t">
+        <img class="bl" src="img/logo-active-white.webp" alt="Active" width="396" height="120" loading="lazy">
+        <div class="k">Isotonique · depuis 2022</div>
+        <h3 id="h-active">Hydraté, en santé et actif&nbsp;!</h3>
+        <p>Une boisson isotonique enrichie en potassium, magnésium, calcium et vitamines B. Pour les sportifs comme pour les non sportifs, le boost d'une journée productive.</p>
+        <div class="fmt"><span>Tropical Punch</span><span>Tangerine</span><span>15 oz</span></div>
+        <a class="go" href="#">Découvrir Active</a>
+      </div>
+    </div>
+  </article>
+</section>
+
+<section class="since" aria-labelledby="h-since">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <div class="kicker">Notre histoire</div>
+        <h2 id="h-since">Depuis 1973.</h2>
+      </div>
+      <p>La Caribbean Bottling Company S.A., antérieurement Sada et Debrosse, s'est forgé une réputation solide en Haïti grâce à un produit qui a capté la confiance et la fidélité du consommateur haïtien.</p>
+    </div>
+    <ol class="tl">
+      <li><div class="y">1973</div><div class="w">Culligan</div><p>Première société en dehors des États-Unis à recevoir la licence pour embouteiller l'eau Culligan.</p></li>
+      <li><div class="y">2015</div><div class="w">Frooty</div><p>Lancement du jus Frooty, après des recherches de marché commencées en 2014.</p></li>
+      <li><div class="y">2018</div><div class="w">Brizz</div><p>Le thé glacé Brizz, une catégorie encore nouvelle sur le marché haïtien.</p></li>
+      <li><div class="y">2022</div><div class="w">Active</div><p>L'isotonique Active, né des recherches auprès de nos clients et consommateurs.</p></li>
+    </ol>
+    <div class="more"><a class="link" href="#">Lire notre histoire</a></div>
+  </div>
+</section>
+
+<section class="quality" aria-labelledby="h-qual">
+  <div class="ph"><img src="img/plant-line.webp" alt="Bouteilles Culligan sur la ligne d'embouteillage de la CBC" width="1072" height="690" loading="lazy"></div>
+  <div class="t">
+    <div class="kicker">Contrôle de qualité</div>
+    <h2 id="h-qual">Les plus hauts standards de qualité.</h2>
+    <p>Nos produits sont rigoureusement et régulièrement testés dans notre laboratoire pour assurer la sûreté. La qualité et la sécurité alimentaire sont au cœur de notre stratégie.</p>
+    <div class="certs">
+      <div><b>IBWA</b><span>Critères de qualité de l'International Bottled Water Association pour l'eau Culligan</span></div>
+      <div><b>AFAQ ISO 9001</b><span>Système de management de la qualité certifié</span></div>
+      <div><b>ISO 22000</b><span>Management de la sécurité des denrées alimentaires</span></div>
+    </div>
+    <p class="made">Nous travaillons à ce que le concept «&nbsp;Made in Haiti&nbsp;» devienne symbole de qualité.</p>
+  </div>
+</section>
+
+<section class="comm" aria-labelledby="h-comm">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <div class="kicker">Communauté</div>
+        <h2 id="h-comm">Gagner sa vie de manière durable et digne.</h2>
+      </div>
+      <p>Nos programmes de responsabilité sociale sont menés en partenariat avec les municipalités et des organisations locales.</p>
+    </div>
+    <div class="figs">
+      <div><b>500<small>+</small></b><span>employés à la CBC</span></div>
+      <div><b>3&nbsp;000<small>+</small></b><span>emplois indirects grâce à notre réseau de distribution</span></div>
+      <div><b>300&nbsp;000</b><span>livres de plastique déchiquetées chaque année par notre unité de recyclage</span></div>
+    </div>
+    <div class="also"><span>Puits dans les communautés défavorisées · agroforesterie et reboisement · projet solaire</span><a class="link" href="#">Notre engagement</a></div>
+  </div>
+</section>
+
+<section class="voice" id="travailler" aria-labelledby="h-voice">
+  <div class="wrap">
+    <div class="kicker" id="h-voice" style="margin-bottom:40px">Travailler à la CBC</div>
+    <div class="in">
+      <div class="mark" aria-hidden="true">«</div>
+      <div>
+        <blockquote lang="ht">Tout bagay ap bien mache. M renmen CBC anpil. Li pèmèt mwen pran swen fanmi'm. Tout moun CBC respekte moun.</blockquote>
+        <cite><b>Manouchka Dermosier</b> · 19 ans à la CBC</cite>
+        <div class="acts"><a class="link" href="#">Lire les témoignages</a><a class="link" href="mailto:ressourceshumaines@cbc.ht">Candidature spontanée</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="media" id="media" aria-label="Média">
+  <div class="wrap in">
+    <p>Nos publicités, jingles et reportages sont sur YouTube.</p>
+    <a class="cta" href="https://www.youtube.com/channel/UCh5tGLdWnLr0PYVb_5qY3xg" target="_blank" rel="noopener">Voir la chaîne</a>
+  </div>
+</section>
+
+</main>
+
+<footer id="contact">
+  <div class="wrap ft">
+    <div>
+      <img src="img/cbc-logo-white.svg" alt="Caribbean Bottling Company" width="108" height="64" loading="lazy">
+      <p class="big" style="margin-top:28px">Un «&nbsp;Monde de bien-être&nbsp;».</p>
+    </div>
+    <div>
+      <h4>Adresses</h4>
+      <p>2, Rue Culligan, Santo 17<br>Croix-des-Bouquets, Haïti</p>
+      <p style="margin-top:14px">#5, Route de Meyotte, Pèguy-Ville 26<br>(à côté de l'Église Divine Miséricorde)</p>
+    </div>
+    <div>
+      <h4>Téléphones</h4>
+      <ul><li><a href="tel:+50937021701">+509 3702-1701</a></li><li><a href="tel:+50937011704">+509 3701-1704</a></li></ul>
+      <h4 style="margin-top:28px">Courriel</h4>
+      <ul><li><a href="mailto:info@cbc.ht">info@cbc.ht</a></li><li><a href="mailto:marketing@cbc.ht">marketing@cbc.ht</a></li><li><a href="mailto:ressourceshumaines@cbc.ht">ressourceshumaines@cbc.ht</a></li></ul>
+    </div>
+    <div>
+      <h4>Le site</h4>
+      <ul><li><a href="#">Histoire</a></li><li><a href="#">Vision et mission</a></li><li><a href="#">Notre équipe</a></li><li><a href="#">Contrôle de qualité</a></li><li><a href="#">Communauté</a></li><li><a href="#">Média</a></li><li><a href="#">Contactez-nous</a></li></ul>
+    </div>
+  </div>
+  <div class="wrap legal"><span>© 2026 Caribbean Bottling Company S.A.</span><span>Aperçu · YGB Studios</span></div>
+</footer>
+
+<script>
+const b=document.querySelector('.burger'),n=document.getElementById('nav');
+b.addEventListener('click',()=>{const o=n.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+n.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{n.classList.remove('open');b.setAttribute('aria-expanded',false)}));
+</script>
+</body>
+</html>
