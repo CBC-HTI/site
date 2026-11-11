@@ -280,9 +280,9 @@ P['monde-de-bien-etre'] = ('Monde de bien-être', "À la CBC, nous nous engageon
 
 <section class="wrap" style="padding-bottom:var(--sec)" aria-label="Pour aller plus loin">
   <div class="links">
-    <a href="../controle-de-qualite/" style="--c:var(--cul)"><div><b>Contrôle de qualité</b><span>Les plus hauts standards de qualité.</span></div></a>
-    <a href="../communaute/" style="--c:var(--green)"><div><b>Communauté</b><span>Création d'emploi et responsabilité sociale.</span></div></a>
-    <a href="../vision-et-mission/" style="--c:var(--frooty)"><div><b>Vision et mission</b><span>Nous aspirons à un monde de bien-être.</span></div></a>
+    <a href="../controle-de-qualite/" style="--c:var(--cul)"><div><b>Contrôle de qualité</b><span>Les plus hauts standards de qualité.</span></div><em aria-hidden="true">→</em></a>
+    <a href="../communaute/" style="--c:var(--green)"><div><b>Communauté</b><span>Création d'emploi et responsabilité sociale.</span></div><em aria-hidden="true">→</em></a>
+    <a href="../vision-et-mission/" style="--c:var(--frooty)"><div><b>Vision et mission</b><span>Nous aspirons à un monde de bien-être.</span></div><em aria-hidden="true">→</em></a>
   </div>
 </section>
 ''')
