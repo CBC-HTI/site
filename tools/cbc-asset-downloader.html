@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>CBC — download source assets</title>
+<style>
+  :root{--blue:#014A81;--green:#00963F;--ink:#0C1116;--ink2:#3A4552;--ink3:#6E7A88;--line:#E4E9EE}
+  *{box-sizing:border-box}
+  body{margin:0;background:#F5F8FA;color:var(--ink);
+       font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  .wrap{max-width:760px;margin:0 auto;padding:48px 24px 80px}
+  h1{font-size:30px;letter-spacing:-.02em;margin:0 0 10px}
+  p.lede{color:var(--ink2);margin:0 0 28px}
+  .note{background:#FFF8E1;border:1px solid #F0DFA8;border-radius:12px;padding:14px 18px;
+        font-size:14.5px;color:#6B5600;margin-bottom:26px}
+  button{background:var(--blue);color:#fff;border:0;border-radius:100px;padding:15px 30px;
+         font-size:16px;font-weight:700;cursor:pointer;font-family:inherit}
+  button:hover{background:#01365E}
+  button:disabled{background:#9FB3C4;cursor:default}
+  #status{margin-top:22px;font-weight:700;color:var(--green);min-height:24px}
+  ul{list-style:none;padding:0;margin:28px 0 0;border:1px solid var(--line);
+     border-radius:14px;overflow:hidden;background:#fff}
+  li{display:flex;align-items:center;gap:12px;padding:11px 18px;border-bottom:1px solid var(--line);font-size:14.5px}
+  li:last-child{border-bottom:0}
+  li .n{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  li .s{font-size:12px;color:var(--ink3);white-space:nowrap}
+  li .d{width:20px;text-align:center}
+  li.done .d{color:var(--green)}
+  li.fail .d{color:#B3261E}
+  h2{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink3);
+     margin:30px 0 10px;font-weight:800}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>CBC source assets</h1>
+  <p class="lede">Click once. Chrome will ask whether to allow multiple downloads — choose <strong>Allow</strong>. Everything saves to your Downloads folder.</p>
+
+  <div class="note">These are CBC's own files at full resolution, plus IFC's published photography of the plant requested at 3000px wide. Nothing here is re-encoded or resized.</div>
+
+  <button id="go">Download all 16 files</button>
+  <div id="status"></div>
+
+  <ul id="list"></ul>
+</div>
+
+<script>
+const FILES = [
+  ['CBC logo (original)',            'https://cbc.ht/wp-content/uploads/2019/12/logo_cbc.png',                       'cbc_logo_orig.png',        '204×100'],
+  ['CBC logo (square)',              'https://cbc.ht/wp-content/uploads/2019/12/cropped-CBC-Logo-270x270.png',       'cbc_logo_square.png',      '270×270'],
+  ['Active — product artboard',      'https://cbc.ht/wp-content/uploads/2026/03/315-x-415-300dpiArtboard-1.jpg',     'cbc_art_active.jpg',       '1585×2083'],
+  ['Frooty — product artboard',      'https://cbc.ht/wp-content/uploads/2026/03/315-x-415-300dpiArtboard-2.jpg',     'cbc_art_frooty.jpg',       '1585×2083'],
+  ['Brizz — product artboard',       'https://cbc.ht/wp-content/uploads/2026/03/315-x-415-300dpiArtboard-3.jpg',     'cbc_art_brizz.jpg',        '1585×2083'],
+  ['Culligan — product artboard',    'https://cbc.ht/wp-content/uploads/2026/03/315-x-415-300dpiArtboard-4.jpg',     'cbc_art_culligan.jpg',     '1584×2083'],
+  ['Culligan on the line',           'https://cbc.ht/wp-content/uploads/2022/08/culligan20oz-front.jpg',             'cbc_line_culligan.jpg',    '1355×872'],
+  ['Production line 1',              'https://cbc.ht/wp-content/uploads/2025/12/chaine-de-production.jpeg',          'cbc_line_1.jpg',           '1280×720'],
+  ['Production line 2',              'https://cbc.ht/wp-content/uploads/2025/12/chaine-de-production2.jpeg',         'cbc_line_2.jpg',           '1280×720'],
+  ['Belo × Brizz',                   'https://cbc.ht/wp-content/uploads/2022/08/Belobrizz-front.jpeg',               'cbc_belo_brizz.jpg',       '999×994'],
+  ['Wide banner',                    'https://cbc.ht/wp-content/uploads/2026/03/2148-x-952.jpg',                     'cbc_banner.jpg',           '2148×952'],
+  ['IFC — Culligan bottles',         'https://s7d1.scene7.com/is/image/wbcollab/drinking-water-haiti?wid=3000&qlt=95&fmt=jpeg', 'ifc_culligan_bottles.jpg', '3000×2000'],
+  ['IFC — clean water in Haiti',     'https://s7d1.scene7.com/is/image/wbcollab/clean-water-haiti?wid=3000&qlt=95&fmt=jpeg',    'ifc_clean_water.jpg',      '3000×2000'],
+  ['IFC — Tamara Guerin Barrau',     'https://s7d1.scene7.com/is/image/wbcollab/haiti-bottled-water?wid=3000&qlt=95&fmt=jpeg',  'ifc_cfo_barrau.jpg',       '3000×1688'],
+  ['Brizz — TV ad',                  'https://cbc.ht/wp-content/uploads/2025/12/Brizz-jingle-full.mp4',              'cbc_ad_brizz.mp4',         '27 MB'],
+  ['Frooty — TV ad',                 'https://cbc.ht/wp-content/uploads/2025/12/frooty-jingle-full.mp4',             'cbc_ad_frooty.mp4',        '20 MB']
+];
+
+const list = document.getElementById('list');
+FILES.forEach((f,i)=>{
+  const li=document.createElement('li');
+  li.id='f'+i;
+  li.innerHTML='<span class="d">·</span><span class="n">'+f[0]+'</span><span class="s">'+f[3]+'</span>';
+  list.appendChild(li);
+});
+
+document.getElementById('go').addEventListener('click', async () => {
+  const btn=document.getElementById('go'); btn.disabled=true;
+  const st=document.getElementById('status');
+  let ok=0, bad=0;
+  for(let i=0;i<FILES.length;i++){
+    const [label,url,name]=FILES[i];
+    st.textContent='Downloading '+(i+1)+' of '+FILES.length+' — '+label;
+    const li=document.getElementById('f'+i);
+    try{
+      const r=await fetch(url,{mode:'cors',credentials:'omit'});
+      if(!r.ok) throw new Error('HTTP '+r.status);
+      const b=await r.blob();
+      const a=document.createElement('a');
+      a.href=URL.createObjectURL(b); a.download=name;
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(()=>URL.revokeObjectURL(a.href),15000);
+      li.classList.add('done'); li.querySelector('.d').textContent='✓'; ok++;
+    }catch(e){
+      li.classList.add('fail'); li.querySelector('.d').textContent='✕';
+      li.querySelector('.s').textContent='failed'; bad++;
+    }
+    await new Promise(r=>setTimeout(r,700));
+  }
+  st.textContent = ok+' downloaded'+(bad?', '+bad+' failed':'')+'. You can close this and tell Claude it’s done.';
+  btn.disabled=false; btn.textContent='Run again';
+});
+</script>
+</body>
+</html>

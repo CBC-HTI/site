@@ -1,0 +1,1587 @@
+# CBC site translations. Blocks of 3 lines separated by a blank line: French (exactly as on the French page) / English / Kreyol.
+# "=" means "same as French". "[slug] text" = only on that French page. English body text = cbc.ht English text, verbatim
+# (research/Current_Site_Text_EN.md) with the same fixes as the French (new phones/emails, juices 15 oz). Kreyol = translated from the French by YGB.
+
+À propos
+About
+Sou nou
+
+Histoire
+History
+Istwa
+
+Vision et mission
+Vision and Mission
+Vizyon ak misyon
+
+Monde de bien-être
+World of Wellness
+Mond byennèt
+
+Notre équipe
+Our Team
+Ekip nou
+
+Contrôle de qualité
+Quality Control
+Kontwòl kalite
+
+Communauté
+Community
+Kominote
+
+Produits
+Products
+Pwodui
+
+Voir tous les produits →
+See all products →
+Wè tout pwodui yo →
+
+Carrières
+Careers
+Karyè
+
+Offre d'emploi
+Job Offer
+Òf travay
+
+Témoignages
+Testimonials
+Temwayaj
+
+Média
+Media
+Medya
+
+Contactez-nous
+Contact Us
+Kontakte nou
+
+Aller au contenu
+Skip to content
+Ale nan kontni an
+
+Caribbean Bottling Company, accueil
+Caribbean Bottling Company, home
+Caribbean Bottling Company, paj akèy
+
+Appeler la CBC : +509 3702-1701
+Call CBC: +509 3702-1701
+Rele CBC: +509 3702-1701
+
+Menu principal
+Main menu
+Meni prensipal
+
+Caribbean Bottling Company · Un monde de bien-être
+Caribbean Bottling Company · A World of Wellness
+Caribbean Bottling Company · Yon mond byennèt
+
+Caribbean Bottling Company S.A., depuis 1973 en Haïti. Eau Culligan, thé glacé Brizz, jus Frooty et Active.
+Caribbean Bottling Company S.A., in Haiti since 1973. Culligan water, Brizz iced tea, Frooty juice and Active.
+Caribbean Bottling Company S.A., depi 1973 an Ayiti. Dlo Culligan, te glase Brizz, ji Frooty ak Active.
+
+Quatre marques
+Four brands
+Kat mak
+
+Un monde de bien&#8209;être
+A world of wellness
+Yon mond byennèt
+
+Culligan, Brizz, Frooty et Active. Embouteillées en Haïti par la Caribbean Bottling Company, depuis 1973.
+Culligan, Brizz, Frooty and Active. Bottled in Haiti by the Caribbean Bottling Company since 1973.
+Culligan, Brizz, Frooty ak Active. Caribbean Bottling Company ap mete yo nan boutèy an Ayiti depi 1973.
+
+Nos produits →
+Our products →
+Pwodui nou yo →
+
+Notre histoire
+Our history
+Istwa nou
+
+Nos quatre marques
+Our four brands
+Kat mak nou yo
+
+Eau Culligan
+Culligan water
+Dlo Culligan
+
+Thé glacé Brizz
+Brizz iced tea
+Te glase Brizz
+
+Jus Frooty
+Frooty juice
+Ji Frooty
+
+Un monde de
+A world of
+Yon mond
+
+bien&#8209;être
+wellness
+byennèt
+
+À la CBC, nous nous engageons à promouvoir un «&nbsp;Monde de Bien-Être&nbsp;». Cette mentalité se reflète dans notre culture d'entreprise ainsi que dans la conception de nos produits sains. Dans notre «&nbsp;Monde de Bien-Être&nbsp;» nous respectons des pratiques écologiques et durables, telles que le recyclage.
+At CBC, we are working to promote a "World of Wellness". This mentality is reflected in our business culture as well as in the design of our healthy products. In our "World of Wellness," we abide by sustainable ecological practices, such as recycling.
+Nan CBC, nou angaje nou pou ankouraje yon «&nbsp;Mond Byennèt&nbsp;». Mantalite sa a parèt nan kilti antrepriz nou an ak nan fason nou kreye pwodui ki bon pou sante. Nan «&nbsp;Mond Byennèt&nbsp;» nou an, nou respekte pratik ekolojik ki dirab, tankou resiklaj.
+
+En savoir plus →
+Learn more →
+Aprann plis →
+
+Nos produits
+Our products
+Pwodui nou yo
+
+Toutes préparées avec de l'eau traitée et purifiée, et testées dans notre laboratoire.
+All made with treated, purified water and tested in our laboratory.
+Tout fèt ak dlo trete e pirifye, epi teste nan laboratwa nou.
+
+Eau purifiée
+Purified water
+Dlo pirifye
+
+Thé glacé
+Iced tea
+Te glase
+
+Jus
+Juice
+Ji
+
+Isotonique
+Isotonic drink
+Izotonik
+
+Eau purifiée · depuis 1973
+Purified water · since 1973
+Dlo pirifye · depi 1973
+
+Pure et Simple
+Pure and Simple
+=
+
+Purifiée par osmose inverse et ozonée, aux standards de l'IBWA et de l'OMS. Depuis plus de 50 ans, Culligan est et demeure la meilleure eau.
+Purified by reverse osmosis and ozone, to IBWA and WHO standards. For over 50 years, Culligan has been and continues to be the best water.
+Pirifye pa osmoz envès epi ozonize, selon estanda IBWA ak OMS. Depi plis pase 50 an, Culligan se pi bon dlo a, e li rete pi bon dlo a.
+
+5 gallons
+=
+5 galon
+
+Bonbonne Culligan de 5 gallons
+5-gallon Culligan bottle
+Boutèy Culligan 5 galon
+
+Bouteille Culligan de 1.5L
+1.5L Culligan bottle
+Boutèy Culligan 1.5L
+
+Bouteille Culligan de 20 oz
+20 oz Culligan bottle
+Boutèy Culligan 20 oz
+
+Thé glacé · depuis 2018
+Iced tea · since 2018
+Te glase · depi 2018
+
+Un thé glacé léger à la mangue, avec un extrait de thé naturel et de la vitamine C. La détente dont vous avez besoin au milieu d'une journée.
+A light mango iced tea with natural tea extract and Vitamin C. The break that you need in the middle of the day.
+Yon te glase lejè ak gou mango, ak ekstrè te natirèl ak vitamin C. Detant ou bezwen nan mitan jounen an.
+
+Mangue
+Mango
+Mango
+
+Bouteille de thé glacé Brizz à la mangue
+Bottle of Brizz mango iced tea
+Boutèy te glase Brizz ak gou mango
+
+Jus · depuis 2015
+Juice · since 2015
+Ji · depi 2015
+
+Une boisson à saveur de fruits, à faible teneur en sucre, avec des vitamines ajoutées. Citrus Punch, Goyave Ananas, Pomme Rouge, Punch Tropical et Raisin.
+A low-sugar, fruit flavored drink with added vitamins. Guava Pineapple, Tropical Punch, Citrus Punch, Grape, and Green Apple.
+Yon bwason ak gou fwi, ki pa gen anpil sik, ak vitamin ajoute. Citrus Punch, Gwayav Anana, Pòm Wouj, Punch Tropical ak Rezen.
+
+5 saveurs
+5 flavors
+5 gou
+
+Frooty Punch Tropical
+Frooty Tropical Punch
+=
+
+Frooty Raisin
+Frooty Grape
+Frooty Rezen
+
+Frooty Goyave Ananas
+Frooty Guava Pineapple
+Frooty Gwayav Anana
+
+Isotonique · depuis 2022
+Isotonic drink · since 2022
+Izotonik · depi 2022
+
+Hydraté, en santé et actif&nbsp;!
+Hydrated, healthy and active!
+Idrate, an sante e aktif!
+
+Une boisson isotonique enrichie en potassium, magnésium, calcium et vitamines B. Pour les sportifs comme pour les non sportifs.
+An isotonic drink fortified with potassium, magnesium, calcium and B vitamins. For athletes and non-athletes alike.
+Yon bwason izotonik ki rich an potasyòm, mayezyòm, kalsyòm ak vitamin B. Pou moun ki fè espò tankou pou moun ki pa fè espò.
+
+Depuis 1973
+Since 1973
+Depi 1973
+
+Première société en dehors des États-Unis à recevoir la licence pour embouteiller l'eau Culligan.
+The first group outside of the United States to receive a license to bottle water under the Culligan label.
+Premye sosyete andeyò Etazini ki resevwa lisans pou mete dlo Culligan nan boutèy.
+
+Lancement du jus Frooty, après des recherches de marché commencées en 2014.
+Frooty juice is launched, following market research begun in 2014.
+Lansman ji Frooty, apre rechèch sou mache a ki te kòmanse an 2014.
+
+Le thé glacé Brizz, une catégorie encore nouvelle sur le marché haïtien.
+Brizz iced tea, a type of drink still new on the Haitian market.
+Te glase Brizz, yon kalite bwason ki te fèk parèt sou mache ayisyen an.
+
+L'isotonique Active, né des recherches auprès de nos clients et consommateurs.
+The Active isotonic drink, resulting from consumer and market research.
+Izotonik Active, ki soti nan rechèch bò kote kliyan ak konsomatè nou yo.
+
+Ans
+Years
+An
+
+Et le meilleur reste à venir.
+And the best is yet to come.
+E pi bon an toujou devan.
+
+Et le meilleur reste à venir
+The best is yet to come
+Pi bon an toujou devan
+
+Une technicienne au laboratoire de contrôle de qualité de la CBC
+A technician in CBC's quality control laboratory
+Yon teknisyèn nan laboratwa kontwòl kalite CBC a
+
+Les plus hauts standards de qualité
+The highest standards of quality
+Pi wo estanda kalite yo
+
+Les plus hauts standards de qualité.
+The highest standards of quality.
+Pi wo estanda kalite yo.
+
+Nos produits sont rigoureusement et régulièrement testés dans notre laboratoire pour assurer la sûreté. La qualité et la sécurité alimentaire sont au cœur de notre stratégie.
+Our products are rigorously and regularly tested in our laboratory. Quality management and food safety are at the core of our strategy.
+Nou teste pwodui nou yo ak rigè e regilyèman nan laboratwa nou pou asire yo san danje. Kalite ak sekirite alimantè nan kè estrateji nou.
+
+Nous travaillons à ce que le concept «&nbsp;Made in Haiti&nbsp;» devienne symbole de qualité.
+We are working so that the concept “Made in Haiti” becomes a symbol of quality.
+N ap travay pou konsèp «&nbsp;Made in Haiti&nbsp;» la tounen yon senbòl kalite.
+
+Gagner sa vie de manière durable et digne
+Earning a living in a sustainable and dignified manner
+Genyen lavi w yon fason dirab e diy
+
+Nos programmes de responsabilité sociale sont menés en partenariat avec les municipalités et des organisations locales.
+Our social responsibility programs are run in partnership with corporations as well as local organizations.
+Nou mennen pwogram responsablite sosyal nou yo an patenarya ak meri yo ansanm ak òganizasyon lokal.
+
+employés à la CBC
+employees at CBC
+anplwaye nan CBC
+
+3 000+
+3,000+
+=
+
+emplois indirects grâce à notre réseau de distribution
+other jobs generated thanks to our distribution network
+travay endirèk gras ak rezo distribisyon nou an
+
+300 000
+300,000
+=
+
+livres de plastique déchiquetées chaque année par notre unité de recyclage
+pounds of plastic shredded each year by our onsite recycling unit
+liv plastik inite resiklaj nou an dechikte chak ane
+
+Puits dans les communautés défavorisées
+Wells in disadvantaged communities
+Pi nan kominote ki defavorize yo
+
+Agroforesterie et reboisement
+Agroforestry and reforestation
+Agwoforestri ak rebwazman
+
+Projet solaire
+Solar project
+Pwojè solè
+
+L'équipe de la Caribbean Bottling Company
+The Caribbean Bottling Company team
+Ekip Caribbean Bottling Company an
+
+Une belle et grande famille
+A big, beautiful family
+Yon bèl gwo fanmi
+
+Témoignage
+Testimonial
+Temwayaj
+
+Tout bagay ap bien mache. M renmen CBC anpil. Li pèmèt mwen pran swen fanmi'm.
+I like CBC so much. It allows me to take care of my family.
+=
+
+· 19 ans à la CBC
+· 19 years at CBC
+· 19 an nan CBC
+
+Lire les témoignages →
+Read the testimonials →
+Li temwayaj yo →
+
+Candidature spontanée
+Open application
+Kandidati espontane
+
+Qui nous sommes&nbsp;?
+Who we are?
+Kiyès nou ye?
+
+Qui nous sommes ?
+Who we are?
+Kiyès nou ye?
+
+Découvrez la Caribbean Bottling Company en vidéo.
+Discover the Caribbean Bottling Company on video.
+Dekouvri Caribbean Bottling Company an videyo.
+
+Lire la vidéo : Qui nous sommes ?
+Play the video: Who we are?
+Jwe videyo a: Kiyès nou ye?
+
+Vidéo · YouTube
+Video · YouTube
+Videyo · YouTube
+
+Un «&nbsp;Monde de bien-être&nbsp;».
+A “World of Wellness”.
+Yon «&nbsp;Mond Byennèt&nbsp;».
+
+Adresses
+Locations
+Adrès
+
+Croix-des-Bouquets, Haïti
+Croix-des-Bouquets, Haiti
+Croix-des-Bouquets, Ayiti
+
+(à côté de l'Église Divine Miséricorde)
+=
+(bò Legliz Divine Miséricorde)
+
+Téléphones
+Phones
+Telefòn
+
+Courriel
+Email
+Imèl
+
+Contactez-nous →
+Contact us →
+Kontakte nou →
+
+Aperçu · YGB Studios
+Preview · YGB Studios
+Apèsi · YGB Studios
+
+La CBC
+About CBC
+Sou CBC
+
+La Caribbean Bottling Company : histoire, vision et mission, équipe, qualité et communauté.
+The Caribbean Bottling Company: history, vision and mission, team, quality and community.
+Caribbean Bottling Company: istwa, vizyon ak misyon, ekip, kalite ak kominote.
+
+À propos de la CBC
+About CBC
+Sou CBC
+
+La Caribbean Bottling Company S.A. (CBC), antérieurement Sada et Debrosse, existe depuis 1973.
+Caribbean Bottling Company S.A. (CBC), formerly Sada and Debrosse, began in 1973.
+Caribbean Bottling Company S.A. (CBC), ki te rele Sada et Debrosse anvan, la depi 1973.
+
+Pages
+Pages
+Paj
+
+De Sada et Debrosse à la CBC, depuis 1973.
+From Sada and Debrosse to CBC, since 1973.
+Soti nan Sada et Debrosse rive nan CBC, depi 1973.
+
+Nous aspirons à un monde de bien-être.
+We aspire to a world of wellness.
+Nou aspire a yon mond byennèt.
+
+Une mentalité qui se reflète dans notre culture et nos produits.
+A mentality reflected in our culture and our products.
+Yon mantalite ki parèt nan kilti nou ak nan pwodui nou yo.
+
+Les femmes et les hommes qui dirigent la CBC.
+The women and men who lead CBC.
+Fanm ak gason k ap dirije CBC.
+
+IBWA, AFAQ ISO 9001 et ISO 22000.
+IBWA, AFAQ ISO 9001 and ISO 22000.
+IBWA, AFAQ ISO 9001 ak ISO 22000.
+
+Plus de 500 employés et 3 000 emplois indirects.
+More than 500 employees and 3,000 other jobs.
+Plis pase 500 anplwaye ak 3 000 travay endirèk.
+
+Petite histoire de la Caribbean Bottling Company, antérieurement Sada et Debrosse, depuis 1973.
+A brief history of the Caribbean Bottling Company, formerly Sada and Debrosse, since 1973.
+Ti istwa Caribbean Bottling Company, ki te rele Sada et Debrosse anvan, depi 1973.
+
+Petite histoire de la
+A Brief History of the
+Ti istwa
+
+Une réputation solide en Haïti
+A solid reputation in Haiti
+Yon repitasyon solid an Ayiti
+
+La Caribbean Bottling Company S.A. (CBC), antérieurement Sada et Debrosse, existe depuis 1973. La CBC s'est forgé une réputation solide en Haïti grâce à l'embouteillage de l'eau sous la marque mondiale Culligan.
+Caribbean Bottling Company S.A. (CBC), formerly Sada and Debrosse, began in 1973. CBC has forged a solid reputation in Haiti thanks to bottling water under the world-famous brand, Culligan.
+Caribbean Bottling Company S.A. (CBC), ki te rele Sada et Debrosse anvan, la depi 1973. CBC bati yon repitasyon solid an Ayiti gras ak dlo li mete nan boutèy anba mak mondyal Culligan.
+
+Lire la suite
+Read more
+Li plis
+
+Réduire
+Show less
+Fèmen
+
+Nous sommes fiers d'être reconnus pour un produit ayant capté la confiance et la fidélité du consommateur Haïtien. En 2015, nous lançons notre projet de diversification de portefeuille de produits en introduisant le jus Frooty. En 2018, le thé glacé Brizz et 2022, l'isotonique Active.
+We are proud to be known for a product that has the trust and loyalty of our Haitian consumers. In 2015, we expanded our product portfolio by introducing Frooty juice. In 2018 came Brizz iced tea, and in 2022, the Active isotonic drink.
+Nou fyè dèske yo rekonèt nou pou yon pwodui ki genyen konfyans ak fidelite konsomatè ayisyen an. An 2015, nou lanse pwojè pou divèsifye pwodui nou yo ak ji Frooty. An 2018, te glase Brizz, epi an 2022, izotonik Active.
+
+Bouteilles de jus Frooty
+Bottles of Frooty juice
+Boutèy ji Frooty
+
+Nos marques depuis 1973
+Our brands since 1973
+Mak nou yo depi 1973
+
+Notre futur
+Our Future
+Avni nou
+
+Nos projets d'avenir dans notre « Monde de Bien-Être » prennent en compte la satisfaction continue de nos consommateurs, nos collaborateurs, nos parties prenantes et notre communauté. Notre vision est d'aspirer à un monde de bien-être.
+Our plans for the future in our "World of Wellness" take into account the continued satisfaction of our consumers, our collaborators, our stakeholders, and our community. We aspire to a world of wellness.
+Pwojè nou pou lavni nan « Mond Byennèt » nou an konsidere satisfaksyon kontinyèl konsomatè nou yo, kolaboratè nou yo, tout pati ki konsène yo ak kominote nou an. Vizyon nou se aspire a yon mond byennèt.
+
+Nos plans d'expansion visent à développer chez nos employés de nouvelles capacités qui leur permettront de grandir à la CBC.
+Our expansion plans aim to develop new skills in our employees that will allow them to grow at CBC.
+Plan ekspansyon nou yo vize devlope nouvo kapasite kay anplwaye nou yo, pou yo ka grandi nan CBC.
+
+Toutes les parties prenantes continueront à bénéficier de marques solides et d'un système de distribution fiable. Tout au long de notre expansion, nous établirons des partenariats avec des organismes afin de contribuer davantage au développement de la communauté.
+All stakeholders will continue to benefit from strong brands, and a reliable distribution system. Throughout our expansion, we will establish partnerships with organizations in order to contribute more to the development of the community.
+Tout pati ki konsène yo ap kontinye benefisye mak solid ak yon sistèm distribisyon fyab. Pandan tout ekspansyon nou an, n ap fè patenarya ak òganizasyon pou nou kontribye plis nan devlopman kominote a.
+
+Nous sommes reconnaissants envers nos consommateurs, clients et partenaires pour leur confiance, leur soutien et collaboration continus. Nous sommes très fiers du travail que nous avons accompli. Et le meilleur reste à venir.
+We are thankful to our consumers, customers, and partners for their trust, their support, and continued collaboration. We are very proud of the work we have accomplished, and are enthusiastic for the future.
+Nou rekonesan anvè konsomatè, kliyan ak patnè nou yo pou konfyans yo, sipò yo ak kolaborasyon kontinyèl yo. Nou fyè anpil de travay nou reyalize a. E pi bon an toujou devan.
+
+L'équipe de direction de la CBC
+CBC's management team
+Ekip direksyon CBC a
+
+Page suivante
+Next page
+Pwochen paj
+
+La vision et la mission de la Caribbean Bottling Company : nous aspirons à un monde de bien-être.
+The vision and mission of the Caribbean Bottling Company: we aspire to a world of wellness.
+Vizyon ak misyon Caribbean Bottling Company: nou aspire a yon mond byennèt.
+
+Notre vision
+Our Vision
+Vizyon nou
+
+« Nous aspirons à un monde de bien-être ».
+"We aspire to a world of wellness".
+« Nou aspire a yon mond byennèt ».
+
+Notre mission
+Our Mission
+Misyon nou
+
+« La mission de la CBC est d'améliorer la qualité de vie des populations en répondant aux besoins de chaque style de vie de s'hydrater, se nourrir, se rafraîchir et se détendre. Nous nous efforçons chaque jour d'être un modèle dans l'industrie et un partenaire de choix pour toutes les parties prenantes ».
+"CBC's mission is to improve people's quality of life by meeting the needs of every lifestyle to hydrate, nourish, refresh, and relax. We strive every day to be a role model in the industry and a partner of choice for all stakeholders".
+« Misyon CBC se amelyore kalite lavi popilasyon an lè li reponn bezwen chak stil lavi pou moun idrate, nouri, rafrechi ak detann yo. Chak jou, nou fè efò pou nou yon modèl nan endistri a ak yon patnè de chwa pou tout pati ki konsène yo ».
+
+La mise en place du Système de Management de la Qualité (SMQ) et de la Sécurité des Denrées Alimentaires (SDA) s'articule autour des axes stratégiques suivants :
+The implementation of the Quality Management System (QMS) and Food Safety (FS) is based on the following strategic axes:
+Mizanplas Sistèm Jesyon Kalite (SMQ) ak Sekirite Manje (SDA) a chita sou aks estratejik sa yo:
+
+Être à l'écoute et mesurer la satisfaction de nos clients.
+To measure consumer and customer satisfaction.
+Koute kliyan nou yo epi mezire satisfaksyon yo.
+
+Fidéliser et augmenter notre portefeuille de clients.
+To retain and increase our client portfolio.
+Kenbe kliyan nou yo epi ogmante pòtfèy kliyan nou.
+
+Être impliquée dans notre communauté tout en respectant les exigences légales, réglementaires et celles de nos clients et en demeurant un investissement intéressant pour nos actionnaires.
+To be involved in our community while respecting legal, regulatory and customer requirements and remaining an attractive investment for our shareholders.
+Patisipe nan kominote nou an pandan n ap respekte egzijans legal yo, regilasyon yo ak egzijans kliyan nou yo, epi rete yon envestisman enteresan pou aksyonè nou yo.
+
+Maintenir un environnement sain, sécuritaire et stimulant afin que notre équipe puisse pleinement s'impliquer dans la réalisation des objectifs de l'organisme.
+To maintain a healthy, safe, and stimulating environment so that our team can be fully involved in achieving the organization's objectives.
+Kenbe yon anviwònman ki an sante, an sekirite e ki estimilan, pou ekip nou an ka angaje l nèt nan reyalizasyon objektif òganizasyon an.
+
+Maîtriser, optimiser et améliorer constamment notre Système de Management de la Qualité et de la Sécurité des Denrées Alimentaires.
+To master, optimize and constantly improve our Food Quality and Safety Management System.
+Metrize, optimize epi amelyore tout tan Sistèm Jesyon Kalite ak Sekirite Manje nou an.
+
+Améliorer nos bonnes pratiques d'hygiène pour réaliser des produits sécuritaires dans les meilleures conditions.
+To improve our good hygiene practices in order to produce safe products in the best conditions.
+Amelyore bon pratik ijyèn nou yo pou nou fè pwodui ki san danje nan pi bon kondisyon.
+
+Promouvoir la culture, la sensibilisation et le leadership de qualité au sein de l'entreprise, à travers l'éducation, la formation, la supervision et une communication (interne et externe) constante avec l'ensemble des parties prenantes de la chaîne de production alimentaire.
+To promote culture, awareness, and quality leadership within the company, through education, training, supervision, and constant communication (internal and external) with all stakeholders in the food production chain.
+Ankouraje kilti, sansibilizasyon ak lidèchip kalite nan antrepriz la, atravè edikasyon, fòmasyon, sipèvizyon ak yon kominikasyon (entèn ak ekstèn) konstan ak tout pati ki konsène nan chèn pwodiksyon manje a.
+
+En plus des axes cités plus haut, le Système de Management de la Sécurité des Denrées alimentaires vise également les objectifs généraux suivants :
+In addition to the areas mentioned above, the Food Safety Management System also has the following general objectives:
+Anplis aks nou site pi wo yo, Sistèm Jesyon Sekirite Manje a vize tou objektif jeneral sa yo:
+
+Prévenir les risques et maîtriser les dangers liés à la fabrication de nos produits, y compris se protéger contre la fraude alimentaire et les attaques malveillantes.
+To prevent risks and control the dangers associated with the manufacture of our products, including protecting ourselves against food fraud and malicious attacks.
+Prevni risk yo epi metrize danje ki lye ak fabrikasyon pwodui nou yo, tankou pwoteje tèt nou kont fwod alimantè ak atak malveyan.
+
+Innover et concevoir des produits dans le respect de la sécurité sanitaire des aliments et du principe de précaution.
+To innovate and design products in compliance with food safety and the precautionary principle.
+Inove epi kreye pwodui ki respekte sekirite sanitè manje ak prensip prekosyon an.
+
+Ces objectifs globaux seront atteints et pérennisés avec l'implication de tous.
+These global objectives will be achieved and sustained with the involvement of all.
+N ap atenn objektif global sa yo epi kenbe yo ak patisipasyon tout moun.
+
+Nos valeurs
+Our values
+Valè nou yo
+
+Cet engagement repose sur des piliers fondamentaux :
+This commitment is based on fundamental pillars which are:
+Angajman sa a chita sou pilye fondamantal sa yo:
+
+La satisfaction des clients
+Customer and consumer satisfaction
+Satisfaksyon kliyan yo
+
+La qualité du produit et du service
+Product and service quality
+Kalite pwodui ak sèvis la
+
+L'intégrité
+Integrity
+Entegrite
+
+La responsabilité (une entreprise citoyenne)
+Responsibility (a socially responsible company)
+Responsablite (yon antrepriz sitwayen)
+
+L'amélioration continue et l'innovation
+Continuous improvement and innovation
+Amelyorasyon kontinyèl ak inovasyon
+
+Engagement du Président Directeur Général
+Commitment of the Chairman and CEO
+Angajman Prezidan Direktè Jeneral la
+
+En tant que Président Directeur Général de CBC, je m'engage à fournir les ressources nécessaires pour la mise en place du Système de Management de la Qualité et de la Sécurité des Denrées Alimentaires.
+As Chairman and CEO of CBC, I am committed to providing the necessary resources for the implementation of the Food Quality and Safety Management System.
+Antanke Prezidan Direktè Jeneral CBC, mwen angaje m pou m bay resous ki nesesè pou mete Sistèm Jesyon Kalite ak Sekirite Manje a an plas.
+
+J'ai mis en place un département d'Assurance Qualité et Sécurité des Denrées Alimentaires qui est responsable de la mise en œuvre du système et qui me rend compte régulièrement de son état et de tout besoin d'amélioration.
+I have set up a Quality Assurance and Food Safety department which is responsible for the implementation of the system; it reports to me regularly on its status and any need for improvement.
+Mwen mete sou pye yon depatman Asirans Kalite ak Sekirite Manje ki responsab aplikasyon sistèm nan, e ki rann mwen kont regilyèman sou eta li ak sou tout bezwen amelyorasyon.
+
+J'appelle l'ensemble de l'équipe à s'impliquer pour la réalisation de cette démarche afin que toutes nos parties intéressées soient satisfaites et que nous conservions notre image de marque en faisant preuve de proactivité, de fiabilité, de rapidité et d'écoute fidèle.
+I call on the entire team to get involved in carrying out this process so that all our interested parties are satisfied and that we maintain our brand image by demonstrating proactivity, reliability, speed, and faithful listening.
+Mwen mande tout ekip la pou l angaje l nan demach sa a, pou tout pati ki konsène yo satisfè e pou nou kenbe imaj mak nou an, lè nou montre nou pwoaktif, fyab, rapid e nou koute ak fidelite.
+
+J'attends aussi de chacun qu'il s'engage à améliorer durablement le niveau de qualité au sein de l'organisation et qu'il s'acquitte de ses responsabilités vis-à-vis de la sécurité des denrées alimentaires. Je demande à chaque responsable de décliner cette politique conformément aux axes cités ci-dessus et à l'ensemble de nos collaborateurs de suivre cette voie.
+I also expect everyone to commit to sustainably improving the level of quality within the organization and to fulfilling their responsibilities regarding food safety. I ask each manager to implement this policy in accordance with the axes mentioned above and all our employees to follow this path.
+Mwen atann tou pou chak moun angaje l pou amelyore nivo kalite a yon fason dirab nan òganizasyon an, epi pou l ranpli responsablite l anvè sekirite manje. Mwen mande chak responsab pou aplike politik sa a selon aks nou site pi wo yo, e pou tout kolaboratè nou yo suiv chemen sa a.
+
+Président Directeur Général · 12/10/21
+Chairman and CEO · 12/10/21
+Prezidan Direktè Jeneral · 12/10/21
+
+À la CBC, nous nous engageons à promouvoir un « Monde de Bien-Être ».
+At CBC, we are working to promote a “World of Wellness”.
+Nan CBC, nou angaje nou pou ankouraje yon « Mond Byennèt ».
+
+Feuilles de bananier au soleil sous un ciel bleu
+Banana leaves in the sun under a blue sky
+Fèy bannann nan solèy anba yon syèl ble
+
+Un
+A
+Yon
+
+«&nbsp;Monde&nbsp;de
+“World&nbsp;of
+«&nbsp;Mond
+
+Bien&#8209;Être&nbsp;»
+Wellness”
+Byennèt&nbsp;»
+
+Une mentalité qui se reflète dans notre culture d'entreprise et dans nos produits sains.
+A mentality reflected in our business culture and in our healthy products.
+Yon mantalite ki parèt nan kilti antrepriz nou an ak nan pwodui nou yo ki bon pou sante.
+
+Notre engagement
+Our commitment
+Angajman nou
+
+Une mentalité, une culture
+A mentality, a culture
+Yon mantalite, yon kilti
+
+À la CBC, nous nous engageons à promouvoir un « Monde de Bien-Être ». Cette mentalité se reflète dans notre culture d'entreprise ainsi que dans la conception de nos produits sains.
+At CBC, we are working to promote a "World of Wellness". This mentality is reflected in our business culture as well as in the design of our healthy products.
+Nan CBC, nou angaje nou pou ankouraje yon « Mond Byennèt ». Mantalite sa a parèt nan kilti antrepriz nou an ak nan fason nou kreye pwodui ki bon pou sante.
+
+Dans notre « Monde de Bien-Être » nous respectons des pratiques écologiques et durables, telles que le recyclage.
+In our "World of Wellness," we abide by sustainable ecological practices, such as recycling.
+Nan « Mond Byennèt » nou an, nou respekte pratik ekolojik ki dirab, tankou resiklaj.
+
+Avec assurance, nous affirmons que « Monde de Bien-Être » assoit notre conviction que nous faisons la différence et contribuons au développement du pays.
+With certainty, we can say that "A World of Wellness" is seated in our belief that we make a difference and contribute to the development of the country.
+Ak asirans, nou di « Mond Byennèt » la chita sou konviksyon nou genyen: nou fè diferans e nou kontribye nan devlopman peyi a.
+
+Nos priorités
+Our priorities
+Priyorite nou yo
+
+Dans notre
+In our
+Nan
+
+«&nbsp;Monde de
+“World of
+«&nbsp;Mond
+
+[monde-de-bien-etre] bien&#8209;être
+Wellness
+Byennèt
+
+&nbsp;»
+”
+&nbsp;»
+
+, nous priorisons
+, we prioritize
+&#32;nou an, nou bay priyorite a
+
+La satisfaction continue de nos consommateurs.
+Continuous satisfaction of consumers
+Satisfaksyon kontinyèl konsomatè nou yo.
+
+Les boissons de qualité.
+High Quality products and services
+Bwason bon kalite.
+
+Un système de distribution fiable.
+A reliable distribution system
+Yon sistèm distribisyon fyab.
+
+Une chaîne d'approvisionnement durable utilisant 35&nbsp;% moins de plastique et d'énergie.
+A sustainable supply chain using 35% less plastic and energy
+Yon chèn apwovizyònman dirab ki itilize 35&nbsp;% mwens plastik ak enèji.
+
+Le développement de la communauté.
+CSR Initiatives
+Devlopman kominote a.
+
+Pour aller plus loin
+Go further
+Pou ale pi lwen
+
+Création d'emploi et responsabilité sociale.
+Job creation and social responsibility.
+Kreyasyon travay ak responsablite sosyal.
+
+La direction de la Caribbean Bottling Company.
+The management of the Caribbean Bottling Company.
+Direksyon Caribbean Bottling Company.
+
+Notre
+Our
+Ekip
+
+équipe
+team
+nou
+
+La direction de la CBC
+CBC's management
+Direksyon CBC a
+
+Président Directeur Général
+Chairman and CEO
+Prezidan Direktè Jeneral
+
+Voir l'entretien ↗
+Watch the interview ↗
+Gade entèvyou a ↗
+
+Directeur Technique
+Technical Director
+Direktè Teknik
+
+Vice-Présidente Administration et Finances
+Vice-President Administration and Finances
+Vis-Prezidant Administrasyon ak Finans
+
+Directrice des Ventes et Distributions
+Director of Sales and Distribution
+Direktris Lavant ak Distribisyon
+
+Vice-Présidente Ressources Humaines
+Vice President of Human Resources
+Vis-Prezidant Resous Imèn
+
+Directrice Comptable
+Accounting Director
+Direktris Kontablite
+
+Vice-Présidente Assurance Qualité, Recherche et Développement
+Vice President of Quality Assurance, Research and Development
+Vis-Prezidant Asirans Kalite, Rechèch ak Devlopman
+
+Directeur des Opérations
+Director of Operations
+Direktè Operasyon
+
+Directrice Marketing et Communication
+Marketing and Communication Director
+Direktris Maketing ak Kominikasyon
+
+Rencontrez notre équipe en vidéo
+Meet our team on video
+Rankontre ekip nou an an videyo
+
+Voir les vidéos →
+Watch the videos →
+Gade videyo yo →
+
+Les plus hauts standards de qualité : IBWA, AFAQ ISO 9001, ISO 22000.
+The highest standards of quality: IBWA, AFAQ ISO 9001, ISO 22000.
+Pi wo estanda kalite yo: IBWA, AFAQ ISO 9001, ISO 22000.
+
+Bouteilles de jus Frooty sur la ligne de production de la CBC
+Bottles of Frooty juice on CBC's production line
+Boutèy ji Frooty sou liy pwodiksyon CBC a
+
+Notre laboratoire
+Our laboratory
+Laboratwa nou
+
+Rigoureusement et régulièrement testés
+Rigorously and regularly tested
+Teste ak rigè e regilyèman
+
+Ancrés dans notre désir de maintenir un « Monde de Bien-Être », nous nous efforçons d'avoir les plus hauts standards de qualité. Nos produits sont rigoureusement et régulièrement testés dans notre laboratoire pour assurer la sûreté.
+Anchored in our desire to maintain a "World of Wellness", we strive to have the highest standards of quality. Our products are rigorously and regularly tested in our laboratory to make certain of this.
+Paske nou vle kenbe yon « Mond Byennèt », nou fè efò pou nou gen pi wo estanda kalite yo. Nou teste pwodui nou yo ak rigè e regilyèman nan laboratwa nou pou asire yo san danje.
+
+De plus, notre eau Culligan respecte les critères de qualité de la IBWA (International Bottled Water Association). Nos produits en formats 15 et 20 oz sont conçus et fabriqués sous système de management de la qualité certifié AFAQ ISO 9001.
+Additionally, our Culligan water follows the quality criteria of the IBWA (International Bottled Water Association). Our beverages in 15 and 20 oz formats are produced and bottled under the AFAQ ISO 9001 certified quality management system.
+Anplis, dlo Culligan nou an respekte kritè kalite IBWA (International Bottled Water Association). Pwodui nou yo nan fòma 15 ak 20 oz fèt e fabrike anba yon sistèm jesyon kalite ki sètifye AFAQ ISO 9001.
+
+Nous travaillons à ce que le concept «&nbsp;
+We are working so that the concept “
+N ap travay pou konsèp «&nbsp;
+
+&nbsp;» devienne symbole de qualité dans l'esprit des Haïtiens et à travers le monde.
+” becomes a symbol of quality in the minds of Haitians and all throughout the world.
+&nbsp;» la tounen yon senbòl kalite nan lespri Ayisyen yo ak toupatou nan lemonn.
+
+Notre politique
+Our policy
+Politik nou
+
+Politique Qualité et Sécurité des Denrées Alimentaires
+Food Quality and Safety Policy
+Politik Kalite ak Sekirite Manje
+
+Caribbean Bottling Company (CBC) S.A. est une entreprise haïtienne qui fabrique et commercialise de l'eau traitée et des boissons aromatisées depuis plus de 50 ans. Soucieux de satisfaire et de dépasser les attentes de nos clients et parties intéressées, nous restons à l'écoute de leurs besoins et leur offrons des boissons saines, en intégrant le management de la qualité et de la sécurité alimentaire (ISO 9001 et ISO 22000) au cœur de notre stratégie.
+Since 1973, Caribbean Bottling Company (CBC) S.A., a Haitian company, has been manufacturing and marketing treated water and flavored beverages. Committed to meeting and exceeding the expectations of our customers and stakeholders, we remain attentive to their needs and provide them with healthy beverages, integrating quality management and food safety (ISO 9001 and ISO 22000) at the core of our strategy.
+Caribbean Bottling Company (CBC) S.A. se yon antrepriz ayisyèn k ap fabrike e vann dlo trete ak bwason aromatize depi plis pase 50 an. Paske nou vle satisfè e depase atant kliyan nou yo ak pati ki konsène yo, nou rete alekout bezwen yo epi nou ofri yo bwason ki bon pou sante, ak jesyon kalite ak sekirite alimantè (ISO 9001 ak ISO 22000) nan kè estrateji nou.
+
+Nous nous engageons donc à la bonne mise en œuvre et à l'amélioration continue de notre Système de Management de la Qualité et de la Sécurité des Denrées Alimentaires qui est constamment révisé et évalué sur la base d'indicateurs de performance afin d'en assurer l'efficacité.
+We are therefore committed to the proper implementation and continuous improvement of our Food Quality and Safety Management System, which is constantly reviewed and evaluated on the basis of performance indicators in order to ensure efficiency.
+Se poutèt sa nou angaje nou pou byen aplike e amelyore tout tan Sistèm Jesyon Kalite ak Sekirite Manje nou an, ke nou revize e evalye tout tan sou baz endikatè pèfòmans pou asire li efikas.
+
+CBC emploie plus de 500 personnes et génère plus de 3 000 emplois indirects.
+CBC employs more than 500 people and generates more than 3,000 other jobs.
+CBC bay plis pase 500 moun travay e li kreye plis pase 3 000 travay endirèk.
+
+Gagner sa vie de manière
+Earning a living in a
+Genyen lavi w yon fason
+
+durable et digne
+sustainable and dignified manner
+dirab e diy
+
+Création d'emploi
+Job Creation
+Kreyasyon travay
+
+L'impact positif de notre entreprise
+The positive impact of our business
+Enpak pozitif antrepriz nou an
+
+À la CBC, nous sommes témoins de l'impact positif de notre entreprise sur la communauté. La compagnie permet à beaucoup de gens de gagner leur vie de manière durable et digne. CBC emploie plus de 500 personnes et génère plus de 3 000 emplois indirects grâce à son réseau de distribution.
+At CBC, we have seen the positive impact of our business on the community. The company allows many people to earn their living in a sustainable and dignified manner. CBC employs more than 500 people and generates more than 3,000 other jobs thanks to its distribution network.
+Nan CBC, nou temwen enpak pozitif antrepriz nou an genyen sou kominote a. Konpayi an pèmèt anpil moun genyen lavi yo yon fason dirab e diy. CBC bay plis pase 500 moun travay e li kreye plis pase 3 000 travay endirèk gras ak rezo distribisyon li.
+
+personnes employées par la CBC
+people employed by CBC
+moun k ap travay nan CBC
+
+Responsabilité sociale
+Social Responsibility
+Responsablite sosyal
+
+Conscients des besoins de notre communauté
+Aware of the needs of our community
+Nou konsyan de bezwen kominote nou an
+
+Conscients des besoins environnementaux de notre communauté, nous avons développé des programmes de responsabilité sociale en partenariat avec les municipalités ainsi que des organisations locales. Nous facilitons l'accès à l'eau dans les communautés défavorisées en creusant des puits. Nous investissons dans plusieurs activités écologiques, notamment dans divers programmes d'agroforesterie et de reboisement.
+Aware of the environmental needs of our community, we have developed social responsibility programs partnering with corporations as well as local organizations. We facilitate access to water in disadvantaged communities by digging wells. We invest in several ecological activities, most notably in various agroforestry and reforestation programs.
+Paske nou konsyan de bezwen anviwònmantal kominote nou an, nou devlope pwogram responsablite sosyal an patenarya ak meri yo ansanm ak òganizasyon lokal. Nou fasilite aksè a dlo nan kominote ki defavorize yo lè nou fouye pi. Nou envesti nan plizyè aktivite ekolojik, sitou nan divès pwogram agwoforestri ak rebwazman.
+
+Environnement
+Environment
+Anviwònman
+
+Moins de plastique, plus de durabilité
+Less plastic, more sustainability
+Mwens plastik, plis dirabilite
+
+livres de plastique déchiquetées chaque année
+pounds of plastic shredded each year
+liv plastik dechikte chak ane
+
+30&nbsp;%
+30%
+=
+
+moins de plastique
+less plastic
+mwens plastik
+
+Notre unité de recyclage sur place déchiquète 300 000 livres de plastique chaque année que nous exportons. Nos investissements en appareils de pointe réduisent la pollution sonore, notre empreinte carbone et utilisent 30% moins de plastique. En parallèle, nous développons un projet solaire qui s'inscrit dans notre engagement à long terme pour une production plus responsable et durable.
+Our onsite recycling unit shreds 300,000 pounds of plastic each year that we export. Our investments in advanced machinery reduce sound pollution, our carbon footprint, and use 30% less plastic. At the same time, we are developing a solar project that aligns with our long-term commitment to more responsible and sustainable production.
+Inite resiklaj nou genyen sou plas la dechikte 300 000 liv plastik chak ane, ke nou ekspòte. Envestisman nou fè nan aparèy modèn diminye bri, anprent kabòn nou, epi yo itilize 30% mwens plastik. An menm tan, n ap devlope yon pwojè solè ki antre nan angajman alontèm nou pou yon pwodiksyon ki pi responsab e pi dirab.
+
+Les marques de la Caribbean Bottling Company : Culligan, Brizz, Frooty et Active.
+The brands of the Caribbean Bottling Company: Culligan, Brizz, Frooty and Active.
+Mak Caribbean Bottling Company yo: Culligan, Brizz, Frooty ak Active.
+
+Nos
+Our
+Pwodui
+
+produits
+products
+nou yo
+
+Culligan, Brizz, Frooty et Active : quatre marques embouteillées en Haïti par la CBC.
+Culligan, Brizz, Frooty and Active: four brands bottled in Haiti by CBC.
+Culligan, Brizz, Frooty ak Active: kat mak CBC mete nan boutèy an Ayiti.
+
+Depuis plus de 50 ans, Culligan est et demeure la meilleure eau.
+For over 50 years, Culligan has been and continues to be the best water.
+Depi plis pase 50 an, Culligan se pi bon dlo a, e li rete pi bon dlo a.
+
+La détente dont vous avez besoin au milieu d'une journée.
+The break that you need in the middle of the day.
+Detant ou bezwen nan mitan jounen an.
+
+Vitamine C
+Vitamin C
+Vitamin C
+
+Frooty est une boisson qui excite le palais.
+Frooty is a drink that excites the palate.
+Frooty se yon bwason ki eksite palè a.
+
+Vitamines A et B12
+Vitamins A and B12
+Vitamin A ak B12
+
+Pour les sportifs comme pour les non sportifs : le boost nécessaire pour une journée productive.
+For athletes and non-athletes alike: the necessary boost for a productive day.
+Pou moun ki fè espò tankou pou moun ki pa fè espò: boost ou bezwen an pou yon jounen pwodiktif.
+
+L'eau Culligan, embouteillée en Haïti par la CBC depuis 1973. Pure et Simple. 20 oz, 1.5L et 5 gallons.
+Culligan water, bottled in Haiti by CBC since 1973. Pure and Simple. 20 oz, 1.5L and 5 gallons.
+Dlo Culligan, CBC mete nan boutèy an Ayiti depi 1973. Pure et Simple. 20 oz, 1.5L ak 5 galon.
+
+La meilleure eau, depuis 1973
+The best water, since 1973
+Pi bon dlo a, depi 1973
+
+re
+st
+ye
+
+société hors des États-Unis à embouteiller l'eau Culligan
+group outside of the United States licensed to bottle Culligan water
+sosyete andeyò Etazini ki mete dlo Culligan nan boutèy
+
+50+ ans
+50+ years
+50+ an
+
+la meilleure eau. Pure et Simple.
+the best water. Pure and Simple.
+pi bon dlo a. Pure et Simple.
+
+En 1973, Sada et Debrosse, devenue plus tard Caribbean Bottling Company S.A. (CBC), est la première société en dehors des États-Unis ayant reçu la licence pour embouteiller de l'eau sous le label Culligan. La franchise accordée à la CBC permet de distribuer l'eau de Culligan, un leader mondial dans le traitement de l'eau.
+In 1973, Sada and Debrosse who later became Caribbean Bottling Company (CBC) was the first group outside of the United States to receive a license to bottle water under the Culligan label. The franchise granted CBC permission not only to distribute water, but also to offer filtration systems from Culligan, a world-leader in the treatment of water.
+An 1973, Sada et Debrosse, ki vin tounen Caribbean Bottling Company S.A. (CBC) pita, se premye sosyete andeyò Etazini ki resevwa lisans pou mete dlo nan boutèy anba mak Culligan. Franchiz CBC resevwa a pèmèt li distribye dlo Culligan, yon lidè mondyal nan tretman dlo.
+
+Depuis plus de 50 ans, Culligan est et demeure la meilleure eau. Pure et Simple. Nous embouteillons l'eau Culligan pour toutes occasions de consommations : 20 oz., 1.5L et 5 gallons.
+For over 50 years, Culligan has been and continues to be the best water. Pure and Simple. We bottle Culligan water for all occasions and consumptions: 5 gallons, 1.5L and 20 oz.
+Depi plis pase 50 an, Culligan se pi bon dlo a, e li rete pi bon dlo a. Pure et Simple. Nou mete dlo Culligan nan boutèy pou tout okazyon: 20 oz, 1.5L ak 5 galon.
+
+Bouteilles Culligan sur la ligne d'embouteillage de la CBC
+Culligan bottles on CBC's bottling line
+Boutèy Culligan sou liy anboutèyaj CBC a
+
+Purification
+=
+Pirifikasyon
+
+Une eau purifiée en profondeur
+Thoroughly purified water
+Yon dlo ki pirifye nèt
+
+OMS
+WHO
+=
+
+Organisation Mondiale de la Santé
+World Health Organization
+Òganizasyon Mondyal Lasante
+
+L'eau Culligan est une eau purifiée qui provient de la nappe phréatique profonde et qui subit un traitement par osmose inverse. Ce traitement est effectué par des systèmes de filtration Culligan de haute qualité qui permettent d'enlever 99% des matières en suspension et ozonée pour prévenir tout risque de contamination microbienne.
+Culligan water is a purified water that comes from the deep water table and undergoes treatment by reverse osmosis. This treatment is performed by high quality Culligan filtration systems that allow for the removal of 99% of suspended matter and ozone to prevent any risk of microbial contamination.
+Dlo Culligan se yon dlo pirifye ki soti nan nap dlo ki fon anba tè a, epi ki pase nan yon tretman pa osmoz envès. Se sistèm filtrasyon Culligan bon kalite ki fè tretman sa a: yo retire 99% matyè ki an sispansyon yo, epi dlo a ozonize pou anpeche tout risk kontaminasyon mikwòb.
+
+L'eau Culligan suit les règlements et standards de IBWA (International Bottled Water Association) et de l'OMS (Organisation Mondiale de la Santé).
+Culligan water follows the regulations and standards of the IBWA (International Bottled Water Association) and the WHO (World Health Organization).
+Dlo Culligan suiv règleman ak estanda IBWA (International Bottled Water Association) ak OMS (Òganizasyon Mondyal Lasante).
+
+Gardez dans un endroit sec à l'abri du soleil. À consommer de préférence dans les 12 mois suivant la date de production inscrite sur la bouteille.
+Store in a cool dry place, away from direct sunlight. Best if consumed during the 12 months following the production date on the bottle.
+Kenbe l nan yon kote ki sèk, lwen solèy. Li pi bon si ou bwè l nan 12 mwa apre dat pwodiksyon ki ekri sou boutèy la.
+
+Gardez dans un endroit sec à l'abri du soleil. À consommer de préférence dans les 6 mois suivant la date de production inscrite sur la bouteille.
+Store in a cool dry place, away from direct sunlight. Best if consumed during the 6 months following the production date on the bottle.
+Kenbe l nan yon kote ki sèk, lwen solèy. Li pi bon si ou bwè l nan 6 mwa apre dat pwodiksyon ki ekri sou boutèy la.
+
+Du sous-sol à la bouteille
+From underground to the bottle
+Soti anba tè rive nan boutèy
+
+Comment l'eau Culligan est purifiée
+How Culligan water is purified
+Kijan yo pirifye dlo Culligan
+
+Nappe phréatique profonde
+Deep water table
+Nap dlo fon
+
+L'eau Culligan provient de la nappe phréatique profonde.
+Culligan water comes from the deep water table.
+Dlo Culligan soti nan nap dlo ki fon anba tè a.
+
+Osmose inverse
+Reverse osmosis
+Osmoz envès
+
+Effectuée par des systèmes de filtration Culligan de haute qualité.
+Performed by high quality Culligan filtration systems.
+Sistèm filtrasyon Culligan bon kalite fè li.
+
+99&nbsp;%
+99%
+=
+
+des matières en suspension enlevées.
+of suspended matter removed.
+matyè an sispansyon retire.
+
+Ozonée
+Ozone
+Ozonize
+
+Pour prévenir tout risque de contamination microbienne.
+To prevent any risk of microbial contamination.
+Pou anpeche tout risk kontaminasyon mikwòb.
+
+Une question ou une commande&nbsp;?
+A question or an order?
+Yon kesyon oswa yon kòmand?
+
+Les autres marques
+The other brands
+Lòt mak yo
+
+Brizz, le thé glacé léger à la mangue de la CBC, avec de la vitamine C. Rafrechi lespriw ak yon te glase Brizz.
+Brizz, CBC's light mango iced tea, with Vitamin C. Rafrechi lespriw ak yon te glase Brizz.
+Brizz, te glase lejè CBC a ak gou mango, ak vitamin C. Rafrechi lespriw ak yon te glase Brizz.
+
+Paix et sérénité
+Peace and serenity
+Lapè ak serenite
+
+En 2018, nous avons lancé un thé glacé, une catégorie de boisson relativement nouvelle sur le marché haïtien à l'époque.
+In 2018, we launched an iced tea, a type of drink relatively new on the Haitian market at the time.
+An 2018, nou lanse yon te glase, yon kalite bwason ki te relativman nouvo sou mache ayisyen an lè sa a.
+
+Brizz est un thé glacé léger qui vous rafraîchit et vous laisse avec un sentiment ultime de paix et de sérénité. Il contient de la Vitamine C contenant des propriétés anti oxydantes. Brizz est présentement disponible en une seule saveur: Mango et ayant un extrait de thé naturel. Il est maintenant disponible en 15 oz.
+Brizz is a light iced tea that refreshes you and leaves you with a feeling of ultimate peace and serenity. It contains Vitamin C which is rich in antioxidants. Brizz is currently available in one flavor: Mango with natural tea extract. It is now available in 15 oz.
+Brizz se yon te glase lejè ki rafrechi w epi ki kite w ak yon santiman lapè ak serenite total. Li gen vitamin C ki gen pwopriyete antioksidan. Kounye a Brizz disponib nan yon sèl gou: Mango, ak yon ekstrè te natirèl. Li disponib kounye a nan 15 oz.
+
+Brizz, c'est la détente dont vous avez besoin au milieu d'une journée…
+Brizz is the break that you need in the middle of the day…
+Brizz, se detant ou bezwen nan mitan jounen an…
+
+Rafrechi lespriw ak yon te glase Brizz.
+Refresh your mind with a Brizz iced tea.
+=
+
+Bouteille de thé glacé Brizz
+Bottle of Brizz iced tea
+Boutèy te glase Brizz
+
+Bouteille de Brizz
+Bottle of Brizz
+Boutèy Brizz
+
+Ambassadeur
+Ambassador
+Anbasadè
+
+Belo, la voix de Brizz
+Belo, the voice of Brizz
+Belo, vwa Brizz la
+
+L'artiste Belo est devenu l'ambassadeur de notre marque Brizz.
+The artist Belo has become the ambassador of our Brizz brand.
+Atis Belo tounen anbasadè mak Brizz nou an.
+
+Car à travers ses chansons et ses prises de positions pour la nature, pour une jeunesse mieux éduquée et plus consciente il véhicule l'essence même de la marque.
+Because through his songs and his positions for nature and for a better educated and more aware youth, he conveys the very essence of the brand.
+Paske atravè chante li yo ak pozisyon li pran pou lanati, pou yon jenès ki pi byen edike e ki pi konsyan, li pote nanm mak la menm.
+
+L'artiste Belo avec une bouteille de Brizz
+The artist Belo with a bottle of Brizz
+Atis Belo ak yon boutèy Brizz
+
+Frooty, la boisson à saveur de fruits de la CBC, avec des vitamines ajoutées. Cinq saveurs. Se Gou Fwi A Menm!
+Frooty, CBC's fruit flavored drink with added vitamins. Five flavors. Se Gou Fwi A Menm!
+Frooty, bwason CBC a ak gou fwi, ak vitamin ajoute. Senk gou. Se Gou Fwi A Menm!
+
+Le goût des fruits
+The taste of real fruit
+Gou fwi a menm
+
+Dans le souci d'élargir notre portefeuille de produits, nous avons entrepris depuis 2014 des recherches de marché qui ont permis d'aboutir au lancement en 2015 du jus Frooty.
+In 2014, for the sake of enlarging our product portfolio, we began conducting market research allowing us to successfully launch Frooty juice in 2015.
+Paske nou te vle elaji pòtfèy pwodui nou an, depi 2014 nou te kòmanse fè rechèch sou mache a, ki te pèmèt nou lanse ji Frooty an 2015.
+
+Frooty est une boisson à saveur de fruits avec une faible teneur en sucre auxquelles des vitamines ont été ajoutées.
+Frooty is a low-sugar, fruit flavored drink with added vitamins.
+Frooty se yon bwason ak gou fwi, ki pa gen anpil sik, e ki gen vitamin ajoute.
+
+Ligne de production de jus Frooty
+Frooty juice production line
+Liy pwodiksyon ji Frooty
+
+Cinq saveurs
+Five flavors
+Senk gou
+
+Préparé avec de l'eau purifiée
+Made with purified water
+Prepare ak dlo pirifye
+
+Le jus Frooty est préparé avec de l'eau traitée et purifiée et débarrassée de toutes bactéries grâce à un traitement ultraviolet.
+Frooty juice is made with purified drinking water and is cleared of all bacteria through ultraviolet treatment.
+Ji Frooty prepare ak dlo trete e pirifye, ki debarase de tout bakteri gras ak yon tretman iltravyolèt.
+
+Elle est disponible en cinq saveurs (Citrus Punch, Goyave Ananas, Pomme Rouge, Punch Tropical, Raisin) et en format 15 oz. Frooty est une boisson qui excite le palais…
+It is available in five flavors (Guava Pineapple, Tropical Punch, Citrus Punch, Grape, and Green Apple) and in 15 oz. Frooty is a drink that excites the palate…. it's the taste of real fruit.
+Li disponib nan senk gou (Citrus Punch, Gwayav Anana, Pòm Wouj, Punch Tropical, Rezen) ak nan fòma 15 oz. Frooty se yon bwason ki eksite palè a…
+
+Bouteille de Frooty
+Bottle of Frooty
+Boutèy Frooty
+
+Vitamines ajoutées
+Added vitamins
+Vitamin ajoute
+
+Ce que contient Frooty
+What Frooty contains
+Sa Frooty genyen
+
+La vitamine A, contenue dans le Jus Frooty, est essentielle à la vision, à la croissance des bronches, des intestins ou encore de la peau. Elle intervient également dans la croissance osseuse et dans les mécanismes immunitaires.
+Vitamin A, contained in Frooty juice, is essential for vision, lung health, the intestines, and also the skin. It is equally helpful for bone health and the immune system.
+Vitamin A, ki nan ji Frooty a, esansyèl pou vizyon, pou kwasans bwonch yo, trip yo ak po a. Li jwe yon wòl tou nan kwasans zo yo ak nan mekanis iminitè yo.
+
+La vitamine B12 est une vitamine hydrosoluble essentielle au fonctionnement normal du cerveau, du système nerveux et à la formation du sang.
+Vitamin B12 is a water-soluble vitamin essential for normal brain function, the nervous system, and making blood.
+Vitamin B12 se yon vitamin ki fonn nan dlo, ki esansyèl pou sèvo a ak sistèm nève a fonksyone nòmalman, ak pou fòmasyon san.
+
+Active, la boisson isotonique de la CBC, fortifiée en vitamines et minéraux. Tropical Punch et Tangerine.
+Active, CBC's isotonic drink, fortified with vitamins and minerals. Tropical Punch and Tangerine.
+Active, bwason izotonik CBC a, fòtifye ak vitamin ak mineral. Tropical Punch ak Tangerine.
+
+Le boost pour une journée productive
+The boost for a productive day
+Boost la pou yon jounen pwodiktif
+
+En 2022 la Caribbean Bottling Company est fière de lancer une nouvelle boisson, résultant d'actives recherches auprès de ses fidèles clients et consommateurs.
+In 2022 Caribbean Bottling Company was proud to launch a new drink, resulting from insightful consumer and market research.
+An 2022, Caribbean Bottling Company fyè pou l lanse yon nouvo bwason, ki soti nan anpil rechèch bò kote kliyan ak konsomatè fidèl li yo.
+
+ACTIVE est une boisson isotonique, un remontant qui contient des propriétés hydratantes et qui est fortifiée avec les vitamines et minéraux ci-dessous.
+ACTIVE is an isotonic drink, an enhanced recovery drink that contains hydrating properties and is fortified with the following vitamins and minerals:
+ACTIVE se yon bwason izotonik, yon bwason ki remonte w, ki gen pwopriyete idratan e ki fòtifye ak vitamin ak mineral ki anba yo.
+
+Bouteille Active
+Bottle of Active
+Boutèy Active
+
+Pour tous
+For everyone
+Pou tout moun
+
+Hydraté, en santé et actif
+Hydrated, healthy and active
+Idrate, an sante e aktif
+
+Active a pour but, de favoriser l'apport d'eau, de minéraux et de nutriments pour faciliter le remplacement de ce que l'organisme utilise pendant l'effort. Elle facilite la réhydratation tout en contribuant à une bonne assimilation des particules nécessaires pour soutenir l'effort.
+ACTIVE helps to replace the loss of water, vitamins in nutrients that usually occurs while exercising or during any physical activity. It facilitates rehydration while contributing to a good assimilation of the particles necessary to support any physical exertion.
+Active la pou ede kò a jwenn dlo, mineral ak nitriman, pou l ka ranplase sa li itilize pandan efò a. Li fasilite reyidratasyon epi li ede kò a byen asimile patikil li bezwen pou soutni efò a.
+
+Elle est disponible en deux saveurs (Tropical Punch, Tangerine) et en format 15 oz. C'est un produit destiné aux sportifs comme aux non sportifs et tout un chacun y trouvera le boost nécessaire pour une journée productive.
+It is available in two flavors (Tropical Punch, Tangerine) and in 15 oz. It is a product intended for athletes and non-athletes alike and everyone will find the necessary boost for a productive day.
+Li disponib nan de gou (Tropical Punch, Tangerine) ak nan fòma 15 oz. Se yon pwodui pou moun ki fè espò tankou pou moun ki pa fè espò, e chak moun ap jwenn boost li bezwen pou yon jounen pwodiktif.
+
+ACTIVE vous garde hydraté, en santé et actif !
+ACTIVE keeps you hydrated, healthy and active!
+ACTIVE kenbe w idrate, an sante e aktif!
+
+Bouteilles Active Tropical Punch et Tangerine
+Bottles of Active Tropical Punch and Tangerine
+Boutèy Active Tropical Punch ak Tangerine
+
+Vitamines et minéraux
+Vitamins and minerals
+Vitamin ak mineral
+
+Fortifiée pour l'effort
+Fortified for exertion
+Fòtifye pou efò a
+
+Potassium
+=
+Potasyòm
+
+Il contribue notamment au fonctionnement normal du système nerveux, à une fonction musculaire normale et au maintien d'une pression sanguine normale.
+Contributes to the normal functioning of the nervous system, normal muscle function and the maintenance of normal blood pressure.
+Li kontribye nan fonksyònman nòmal sistèm nève a, nan fonksyon nòmal misk yo ak nan kenbe yon tansyon nòmal.
+
+Les vitamines B1, B3 (niacine), B6 et B12 qui aident à lutter contre la fatigue et facilitent la transformation des nutriments en énergie.
+Vitamins B1, B3 (niacin), B6 and B12 which help fight fatigue and facilitate the transformation of nutrients into energy.
+Vitamin B1, B3 (nyasin), B6 ak B12, ki ede konbat fatig epi ki fasilite transfòmasyon nitriman yo an enèji.
+
+Magnésium
+Magnesium
+Mayezyòm
+
+Le magnésium est un minéral essentiel à la formation d'une bonne structure osseuse en facilitant l'absorption du calcium dans le corps. Il aide aussi à améliorer la performance sportive et à réduire la fatigue.
+Magnesium is an essential mineral for the formation of bone structure by facilitating the absorption of calcium in the body. It also helps improve athletic performance and reduce fatigue.
+Mayezyòm se yon mineral esansyèl pou fòme yon bon estrikti zo, paske li fasilite absòpsyon kalsyòm nan kò a. Li ede tou amelyore pèfòmans nan espò epi diminye fatig.
+
+Calcium
+=
+Kalsyòm
+
+Le calcium intervient principalement dans la formation et la solidité des os et des dents en association avec la vitamine D.
+Calcium is mainly involved in the formation and strength of bones and teeth in association with vitamin D.
+Kalsyòm jwe yon wòl sitou nan fòmasyon ak solidite zo ak dan yo, ansanm ak vitamin D.
+
+Les offres d'emploi de la Caribbean Bottling Company. Candidature spontanée.
+Job offers at the Caribbean Bottling Company. Open application.
+Òf travay Caribbean Bottling Company. Kandidati espontane.
+
+Grandir
+Grow
+Grandi
+
+à la CBC
+at CBC
+nan CBC
+
+Formulaire de dépôt de candidature
+Job application form
+Fòm pou depoze kandidati
+
+Rejoignez CBC, leader dans la distribution de boissons en Haïti, et contribuez à notre mission d'offrir des produits de qualité tout en respectant l'environnement. Nous recherchons des talents passionnés pour divers postes dans des domaines tels que la production, la distribution, la gestion de la qualité et le développement durable.
+Join CBC, a leader in beverage distribution in Haiti, and contribute to our mission of offering quality products while respecting the environment. We are looking for passionate talent for various positions in areas such as production, distribution, quality management and sustainable development.
+Vin jwenn CBC, lidè nan distribisyon bwason an Ayiti, epi kontribye nan misyon nou: ofri pwodui bon kalite pandan n ap respekte anviwònman an. N ap chèche moun ki gen talan e ki pasyone pou divès pòs nan domèn tankou pwodiksyon, distribisyon, jesyon kalite ak devlopman dirab.
+
+Si vous souhaitez participer à des projets innovants et faire partie d'une équipe dynamique, envoyez-nous votre candidature spontanée avec votre CV et lettre de motivation. Ensemble, nous ferons une différence !
+If you would like to take part in innovative projects and be part of a dynamic team, send us your open application with your CV and cover letter. Together, we will make a difference!
+Si ou ta renmen patisipe nan pwojè inovatè epi fè pati yon ekip dinamik, voye kandidati espontane w ban nou ak CV w ak lèt motivasyon w. Ansanm, n ap fè yon diferans!
+
+Veuillez remplir le formulaire pour postuler. Nous avons hâte de découvrir votre profil et d'échanger sur les opportunités qui s'offrent à vous.
+Please fill out the form to apply. We look forward to discovering your profile and discussing the opportunities available to you.
+Tanpri ranpli fòm nan pou w aplike. Nou anvi dekouvri pwofil ou epi pale sou opòtinite ki genyen pou ou.
+
+Nom complet *
+Full name *
+Non konplè *
+
+Prénom *
+First name *
+Prenon *
+
+Nom *
+Last name *
+Siyati *
+
+Courriel *
+Email *
+Imèl *
+
+Numéro de contact *
+Contact number *
+Nimewo kontak *
+
+Adresse
+Address
+Adrès
+
+Adresse 1
+Address 1
+Adrès 1
+
+Ville
+City
+Vil
+
+État / Province / Région
+State / Province / Region
+Eta / Pwovens / Rejyon
+
+Code postal
+Postal code
+Kòd postal
+
+Pays
+Country
+Peyi
+
+Haïti
+Haiti
+Ayiti
+
+Domaine d'études *
+Field of study *
+Domèn etid *
+
+Choisir…
+Choose…
+Chwazi…
+
+Services de comptabilité/finance et d'audit
+Accounting/finance and audit services
+Sèvis kontablite/finans ak odit
+
+Soutien administratif/de bureau
+Administrative/office support
+Sipò administratif/biwo
+
+Chimie / Laboratoire
+Chemistry / Laboratory
+Chimi / Laboratwa
+
+Informatique / IT
+Computer science / IT
+Enfòmatik / IT
+
+Services techniques/d'ingénierie
+Technical/engineering services
+Sèvis teknik/jeni
+
+Services électriques / plomberie
+Electrical services / plumbing
+Sèvis elektrik / plonbri
+
+Ressources humaines
+Human resources
+Resous imèn
+
+Achat
+Purchasing
+Acha
+
+Marketing et communication
+Marketing and communication
+Maketing ak kominikasyon
+
+Gestion
+Management
+Jesyon
+
+Ventes et distribution
+Sales and distribution
+Lavant ak distribisyon
+
+Contrôle qualité/Services environnementaux
+Quality control/Environmental services
+Kontwòl kalite/Sèvis anviwònmantal
+
+Mécanicien (industriel et automobile)
+Mechanic (industrial and automotive)
+Mekanisyen (endistriyèl ak otomobil)
+
+Autre
+Other
+Lòt
+
+Date de début disponible
+Available start date
+Dat ou ka kòmanse
+
+Quelle est votre situation d'emploi actuelle *
+What is your current employment status *
+Ki sitiyasyon travay ou kounye a *
+
+Employé
+Employed
+Anplwaye
+
+Sans emploi
+Unemployed
+San travay
+
+Travailleur indépendant
+Self-employed
+Travayè endepandan
+
+Télécharger votre CV *
+Upload your CV *
+Telechaje CV ou *
+
+Télécharger votre lettre de motivation
+Upload your cover letter
+Telechaje lèt motivasyon ou
+
+PDF ou Word, 5 Mo maximum par fichier.
+PDF or Word, 5 MB maximum per file.
+PDF oswa Word, 5 Mo maksimòm pa fichye.
+
+Informations complémentaires
+Additional information
+Enfòmasyon anplis
+
+Site web
+Website
+Sit wèb
+
+Soumettre →
+Submit →
+Soumèt →
+
+Ligne de production de jus Frooty à la CBC
+Frooty juice production line at CBC
+Liy pwodiksyon ji Frooty nan CBC
+
+Rejoindre l'équipe
+Join the team
+Vin jwenn ekip la
+
+personnes
+people
+moun
+
+CBC emploie plus de 500 personnes et génère plus de 3 000 emplois indirects grâce à son réseau de distribution.
+CBC employs more than 500 people and generates more than 3,000 other jobs thanks to its distribution network.
+CBC bay plis pase 500 moun travay e li kreye plis pase 3 000 travay endirèk gras ak rezo distribisyon li.
+
+Ce que nos collaborateurs disent de leur travail à la Caribbean Bottling Company.
+What our collaborators say about working at the Caribbean Bottling Company.
+Sa kolaboratè nou yo di sou travay yo nan Caribbean Bottling Company.
+
+Une belle et
+A big, beautiful
+Yon bèl
+
+grande famille
+family
+gwo fanmi
+
+Nos collaborateurs racontent leur CBC.
+Our collaborators talk about their CBC.
+Kolaboratè nou yo ap rakonte CBC pa yo.
+
+Tout bagay ap bien mache. M renmen CBC anpil. Li pèmèt mwen pran swen fanmi'm. Tout moun CBC respekte moun. Mwen la depi 2005 pèson poko fè'm anyen ki deranje'm.
+I like CBC so much. It allows me to take care of my family. The whole CBC staff treats each other with respect. I've been here since 2005, and no one has ever treated me badly.
+=
+
+19 ans à la CBC
+19 years at CBC
+19 an nan CBC
+
+La CBC se distingue par l'importance qu'elle accorde à la famille et à l'équilibre entre la vie professionnelle et la vie personnelle. Je suis à la CBC depuis 7 ans ; je m'y sens motivée et valorisée. La culture conviviale crée un climat de confiance où l'on se sent engagé à donner le meilleur de nous-mêmes pour avancer ensemble. La CBC me permet ainsi de m'épanouir pleinement, tant sur le plan professionnel que personnel.
+CBC stands out for the importance it places on family and on maintaining a healthy work–life balance. I have been with CBC for seven years, and I feel both motivated and valued. Its friendly culture fosters a climate of trust where people are engaged and encouraged to give their best so that we can move forward together. CBC therefore allows me to thrive fully, both professionally and personally.
+CBC diferan pa enpòtans li bay fanmi ak ekilib ant lavi pwofesyonèl ak lavi pèsonèl. Mwen nan CBC depi 7 an; mwen santi m motive e yo valorize m. Kilti zanmitay la kreye yon klima konfyans kote chak moun santi l angaje pou l bay pi bon nan li menm pou nou avanse ansanm. Konsa, CBC pèmèt mwen epanwi nèt, ni sou plan pwofesyonèl ni sou plan pèsonèl.
+
+À la CBC j'ai eu l'opportunité de pousser mes limites professionnelles, d'apprendre de nouvelles choses sous la supervision de mes supérieurs hiérarchiques chevronnés et qualifiés, avec l'accompagnement des collègues géniaux. Comme nous le disons souvent, la CBC n'est pas seulement une compagnie mais une belle et grande famille dont je suis fière de faire partie.
+At CBC I have the opportunity to push my professional limits, and learn new things under the supervision of my qualified administrators along with kind colleagues. As we often say, CBC isn't just a company but a big, beautiful family that I'm proud to be a part of.
+Nan CBC mwen jwenn opòtinite pou m pouse limit pwofesyonèl mwen, pou m aprann nouvo bagay anba sipèvizyon siperyè m yo ki gen eksperyans e ki kalifye, ak akonpayman kòlèg ki ekstraòdinè. Jan nou konn di l souvan, CBC se pa sèlman yon konpayi, se yon bèl gwo fanmi mwen fyè fè pati ladan.
+
+5 ans à la CBC
+4 years at CBC
+5 an nan CBC
+
+Bientôt un an déjà que j'ai rejoint la Caribbean Bottling Company, et je suis ravie de faire partie de cette grande famille. Dès mes débuts, j'ai été accueillie dans un environnement de travail positif, motivant et collaboratif, où l'esprit d'équipe et le respect sont des valeurs vécues au quotidien.
+It has been almost a year since I joined the Caribbean Bottling Company, and I am delighted to be part of this great family. From the very beginning, I was welcomed into a positive, motivating, and collaborative work environment, where teamwork and respect are values that are lived every day.
+Sa pral fè yon ane deja depi m antre nan Caribbean Bottling Company, e mwen kontan anpil fè pati gwo fanmi sa a. Depi nan kòmansman, yo te akeyi m nan yon anviwònman travay pozitif, motivan e kolaboratif, kote lespri ekip ak respè se valè nou viv chak jou.
+
+Coordonnatrice Marketing et Communication
+Marketing and Communication Coordinator
+Kowòdonatris Maketing ak Kominikasyon
+
+En tenant compte de mes expériences à la CBC, je peux dire que la CBC est une compagnie innovatrice qui améliore ses processus et ses produits pour mieux servir les clients.
+Taking into account my experiences at CBC, I can say that CBC is an innovative company that improves its processes and products to better serve the customers.
+Lè m konsidere eksperyans mwen nan CBC, mwen ka di CBC se yon konpayi inovatè k ap amelyore pwosesis li yo ak pwodui li yo pou l pi byen sèvi kliyan yo.
+
+16 ans à la CBC
+16 years at CBC
+16 an nan CBC
+
+À la CBC, j'acquiers de nouvelles connaissances tous les jours, et je fais face à de nouveaux défis qui me permettent de m'améliorer sur le plan professionnel, ce qui me permet d'atteindre certains objectifs personnels. Aussi, j'aime beaucoup l'atmosphère de convivialité ; c'est une véritable équipe familiale. Merci CBC.
+At CBC, I am continuously learning and I face new challenges constantly that allow me to improve myself professionally and to attain certain personal goals. Also, I really like the friendly atmosphere; it is truly a family team. Thank you, CBC.
+Nan CBC, mwen aprann nouvo bagay chak jou, e mwen fè fas ak nouvo defi ki pèmèt mwen amelyore tèt mwen sou plan pwofesyonèl, sa ki pèmèt mwen atenn kèk objektif pèsonèl. Epitou, mwen renmen anpil atmosfè zanmitay la; se yon vrè ekip familyal. Mèsi CBC.
+
+12 ans à la CBC
+12 years at CBC
+12 an nan CBC
+
+Envie de nous rejoindre&nbsp;?
+Want to join us?
+Ou anvi vin jwenn nou?
+
+Voir les offres →
+See the job offers →
+Wè òf yo →
+
+Les vidéos de la Caribbean Bottling Company : qui nous sommes, entretiens avec notre équipe.
+Videos from the Caribbean Bottling Company: who we are, interviews with our team.
+Videyo Caribbean Bottling Company: kiyès nou ye, entèvyou ak ekip nou an.
+
+La Caribbean Bottling Company en vidéo.
+The Caribbean Bottling Company on video.
+Caribbean Bottling Company an videyo.
+
+Entretiens
+Interviews
+Entèvyou
+
+Rencontrez notre équipe
+Meet our team
+Rankontre ekip nou an
+
+Appuyez sur une vidéo pour la lancer.
+Press a video to play it.
+Peze sou yon videyo pou lanse l.
+
+Toutes nos vidéos sur notre chaîne YouTube
+All our videos on our YouTube channel
+Tout videyo nou yo sou chèn YouTube nou an
+
+Ouvrir YouTube ↗
+Open YouTube ↗
+Louvri YouTube ↗
+
+Contactez la Caribbean Bottling Company : adresses, téléphones et courriel.
+Contact the Caribbean Bottling Company: locations, phones and email.
+Kontakte Caribbean Bottling Company: adrès, telefòn ak imèl.
+
+Itinéraire ↗
+Directions ↗
+Wout pou rive ↗
+
+Site internet
+Website
+Sit entènèt
+
+Écrivez-nous
+Write to us
+Ekri nou
+
+Téléphone
+Phone
+Telefòn
+
+Commentaire ou message *
+Comment or Message *
+Kòmantè oswa mesaj *
+
+Envoyer →
+Send →
+Voye →
+
+Carte
+Map
+Kat
+
+Carte : Caribbean Bottling Company, 2 Rue Culligan, Santo 17, Croix-des-Bouquets
+Map: Caribbean Bottling Company, 2 Rue Culligan, Santo 17, Croix-des-Bouquets
+Kat: Caribbean Bottling Company, 2 Rue Culligan, Santo 17, Croix-des-Bouquets

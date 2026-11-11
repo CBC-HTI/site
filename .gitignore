@@ -1,5 +1,16 @@
+# CBC website repo (YGB Studios). Backed up: the site itself, the tools that build it, the saved cbc.ht texts.
+# Everything else in this folder (client photos, old versions, zips) stays on Yann's Mac only.
+/*
+!/.gitignore
+!/site/
+!/tools/
+!/research/
+!/FORM_SETUP.md
+# work files that must never go online
+site/screenshots/
+site/_v1_rejected/
+site/ygb-options/
+__pycache__/
 .DS_Store
 .env*
 .dev.vars*
-*.log
-screenshots/
