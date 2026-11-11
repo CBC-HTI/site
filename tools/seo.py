@@ -103,7 +103,7 @@ def head_block(lang, s, html):
         f'<meta property="og:title" content="{title}">',
         f'<meta property="og:description" content="{desc}">',
         f'<meta property="og:url" content="{BASE}{url(lang, s)}">',
-        f'<meta property="og:image" content="{BASE}/img/og-cbc.jpg">',
+        f'<meta property="og:image" content="{BASE}/img/og-cbc-v2.jpg">',
         '<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">',
         '<meta property="og:image:alt" content="Caribbean Bottling Company' + {'fr': ' : Culligan, Brizz, Frooty et Active', 'en': ': Culligan, Brizz, Frooty and Active', 'ht': ': Culligan, Brizz, Frooty ak Active'}[lang] + '">',
         f'<meta property="og:locale" content="{loc}">',
