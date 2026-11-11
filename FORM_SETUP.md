@@ -11,7 +11,7 @@ Nothing is stored on the site: each application only passes through to an e-mail
 Code: site/_worker.js (only /api/* runs it, see site/_routes.json). Checks: required fields, valid e-mail, CV PDF/Word max 5 MB,
 spam traps (hidden field + 3-second minimum). Tested Oct 26 (10 cases, all pass).
 
-## Settings (Cloudflare > Workers & Pages > cbc-ygb-review (the GitHub-connected project, since Nov 11) > Settings > Variables and Secrets > Production)
+## Settings (Cloudflare > Workers & Pages > cbc-review-ygb (the GitHub-connected project, since Nov 11) > Settings > Variables and Secrets > Production)
 - RESEND_API_KEY  type Secret. Yann pastes it himself (Claude never handles keys).
 - FROM_EMAIL      e.g. CBC Candidatures <candidatures@DOMAIN> where DOMAIN is verified in Resend.
 - TO_EMAIL        review link: ybarrau9@gmail.com (tests never reach CBC). At launch: ressourceshumaines@cbc.ht.
