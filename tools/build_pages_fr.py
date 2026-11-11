@@ -60,7 +60,7 @@ def header(R, cur):
             th = (f'<span class="th b" style="--c:{c}"><img src="{R}img/menu/{slug}.webp" alt="" width="84" height="300" loading="lazy"></span>' if c
                   else f'<span class="th"><img src="{R}img/menu/{slug}.webp" alt="" width="320" height="240" loading="lazy"></span>')
             sub += f'<a href="{href(k)}"' + (' aria-current="page"' if k == cur else '') + f'>{th}<span class="lb">{n}</span></a>'
-        more = f'<a class="all" href="{href(g)}">Voir tous les produits →</a>' if g == 'produits' else ''
+        more = f'<a class="all" href="{href(g)}">Voir tous les produits</a>' if g == 'produits' else ''
         tops += (f'<div class="dd"><a class="top" href="{href(g)}"{m(g)}>{label}</a>'
                  f'<button class="dd-t" type="button" aria-expanded="false" aria-label="{label} : afficher les pages">{chev}</button>'
                  f'<div class="dd-p pics" style="--n:{4 if len(cards) == 7 else len(cards)}">{sub}{more}</div></div>')
@@ -91,7 +91,7 @@ def footer(R):
       <h4 style="margin-top:26px"><a href="{R}media/">Média</a></h4></div>
     <div><h4><a href="{R}produits/">Produits</a></h4><ul><li><a href="{R}culligan/">Culligan</a></li><li><a href="{R}brizz/">Brizz</a></li><li><a href="{R}frooty/">Frooty</a></li><li><a href="{R}active/">Active</a></li></ul>
       <h4 style="margin-top:26px"><a href="{R}offre-d-emploi/">Carrières</a></h4><ul><li><a href="{R}offre-d-emploi/">Offre d'emploi</a></li><li><a href="{R}temoignages/">Témoignages</a></li></ul>
-      <p style="margin-top:26px"><a class="ft-cta" href="{R}contact/">Contactez-nous →</a></p></div>
+      <p style="margin-top:26px"><a class="ft-cta" href="{R}contact/">Contactez-nous</a></p></div>
   </div>
   <div class="wrap legal"><span>© 2026 Caribbean Bottling Company S.A.</span><span>Aperçu · YGB Studios</span></div>
 </footer>'''
@@ -140,7 +140,7 @@ def crumb(group, href, name):
 def nxt(href, label, c='var(--navy)', ink='#fff', img=''):
     im = f'<img src="../img/{img}" alt="" loading="lazy">' if img else ''
     # Oct 26 (Yann picked option A): plain link with a hairline above, no coloured block
-    return f'<div class="wrap"><a class="next" href="../{href}/"><div><span class="k">Page suivante</span><b>{label}</b></div><em>Lire la suite <i aria-hidden="true">→</i></em></a></div>'
+    return f'<div class="wrap"><a class="next" href="../{href}/"><div><span class="k">Page suivante</span><b>{label}</b></div><em>Lire la suite</em></a></div>'
 
 
 
@@ -280,9 +280,9 @@ P['monde-de-bien-etre'] = ('Monde de bien-être', "À la CBC, nous nous engageon
 
 <section class="wrap" style="padding-bottom:var(--sec)" aria-label="Pour aller plus loin">
   <div class="links">
-    <a href="../controle-de-qualite/" style="--c:var(--cul)"><div><b>Contrôle de qualité</b><span>Les plus hauts standards de qualité.</span></div><em aria-hidden="true">→</em></a>
-    <a href="../communaute/" style="--c:var(--green)"><div><b>Communauté</b><span>Création d'emploi et responsabilité sociale.</span></div><em aria-hidden="true">→</em></a>
-    <a href="../vision-et-mission/" style="--c:var(--frooty)"><div><b>Vision et mission</b><span>Nous aspirons à un monde de bien-être.</span></div><em aria-hidden="true">→</em></a>
+    <a href="../controle-de-qualite/" style="--c:var(--cul)"><div><b>Contrôle de qualité</b><span>Les plus hauts standards de qualité.</span></div></a>
+    <a href="../communaute/" style="--c:var(--green)"><div><b>Communauté</b><span>Création d'emploi et responsabilité sociale.</span></div></a>
+    <a href="../vision-et-mission/" style="--c:var(--frooty)"><div><b>Vision et mission</b><span>Nous aspirons à un monde de bien-être.</span></div></a>
   </div>
 </section>
 ''')
@@ -302,7 +302,7 @@ TEAM = [  # (photo, name as on cbc.ht, title, interview video id, colour)
 team_html = ''.join(
     f'<figure style="--c:{c}"><div class="ph"><img src="../img/team/{p}.webp" alt="{n}" width="720" height="900" loading="lazy"></div>'
     f'<figcaption><b>{n}</b><span>{t}</span>' +
-    (f'<a href="https://www.youtube.com/watch?v={v}" target="_blank" rel="noopener">Voir l\'entretien ↗</a>' if v else '') +
+    (f'<a href="https://www.youtube.com/watch?v={v}" target="_blank" rel="noopener">Voir l\'entretien</a>' if v else '') +
     '</figcaption></figure>' for p, n, t, v, c in TEAM)
 P['notre-equipe'] = ('Notre équipe', "La direction de la Caribbean Bottling Company.", f'''
 <section class="wrap phero">
@@ -316,7 +316,7 @@ P['notre-equipe'] = ('Notre équipe', "La direction de la Caribbean Bottling Com
 
 <a class="yt" href="../media/" style="margin-top:0">
   <div><div class="k" style="color:#7FD3A3">Média</div><b style="margin-top:12px">Rencontrez notre équipe en vidéo.</b></div>
-  <span class="pill">Voir les vidéos →</span>
+  <span class="pill">Voir les vidéos</span>
 </a>
 ''')
 
@@ -384,7 +384,7 @@ def ask():
     """v6 (Yann, Oct 23): closing block on every product page."""
     return ('<section class="wrap ask" aria-labelledby="h-ask"><div class="ask-in">'
             '<h2 class="h2" id="h-ask">Une question ou une commande&nbsp;?</h2>'
-            '<div class="ask-a"><a class="pill navy" href="../contact/">Contactez-nous →</a>'
+            '<div class="ask-a"><a class="pill navy" href="../contact/">Contactez-nous</a>'
             '<a class="ask-tel" href="tel:+50937021701"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z" fill="currentColor"/></svg>+509 3702-1701</a></div>'
             '</div></section>')
 
@@ -428,7 +428,7 @@ def product(key, cls, logo, lw, lh, kicker, h1, h1lang, lead, meta, btl, specs, 
     <h2 data-h1{lang} style="margin-top:16px">{h1}</h2>
     <p class="lead">{lead}</p>
     <div class="meta">{''.join(f'<span>{m}</span>' for m in meta)}</div>
-    <a class="pill go" href="../{key}/">Découvrir {title} →</a>
+    <a class="pill go" href="../{key}/">Découvrir {title}</a>
   </div>
   <a class="ph" href="../{key}/" tabindex="-1" aria-hidden="true"><div class="disc"></div><div class="bottles">{bottles(btl)}</div></a>
 </section>'''
@@ -551,7 +551,7 @@ P['temoignages'] = ('Témoignages', "Ce que nos collaborateurs disent de leur tr
 
 <a class="yt" href="../offre-d-emploi/" style="background:var(--green)">
   <div><div class="k" style="color:#C9F0D8">Offre d'emploi</div><b style="margin-top:12px">Envie de nous rejoindre&nbsp;?</b></div>
-  <span class="pill" style="background:#fff;color:var(--green)">Voir les offres →</span>
+  <span class="pill" style="background:#fff;color:var(--green)">Voir les offres</span>
 </a>
 ''')
 
@@ -597,7 +597,7 @@ P['offre-d-emploi'] = ("Offre d'emploi", "Les offres d'emploi de la Caribbean Bo
         <p class="note">PDF ou Word, 5 Mo maximum par fichier.</p>
         <label for="c-i">Informations complémentaires</label><textarea id="c-i" name="infos"></textarea>
         <div class="hp" aria-hidden="true"><label for="c-w">Site web</label><input id="c-w" name="site_web" tabindex="-1" autocomplete="off"></div>
-        <button class="pill navy" type="submit">Soumettre →</button>
+        <button class="pill navy" type="submit">Soumettre</button>
         <p class="msg" role="status" aria-live="polite"></p>
       </form>
     </div>
@@ -666,7 +666,7 @@ P['media'] = ('Média', "Les vidéos de la Caribbean Bottling Company : qui nous
 
 <a class="yt" href="{YT}" target="_blank" rel="noopener">
   <div><div class="k" style="color:#7FD3A3">YouTube · Caribbean Bottling Company Haiti</div><b style="margin-top:12px">Toutes nos vidéos sur notre chaîne YouTube.</b></div>
-  <span class="pill">Ouvrir YouTube ↗</span>
+  <span class="pill">Ouvrir YouTube</span>
 </a>
 ''')
 
@@ -680,7 +680,7 @@ P['contact'] = ('Contactez-nous', "Contactez la Caribbean Bottling Company : adr
   <div class="cgrid">
     <div class="dense ct">
       <div class="full tel"><h2>Téléphones</h2><ul><li><a href="tel:+50937021701">+509 3702-1701</a></li><li><a href="tel:+50937011704">+509 3701-1704</a></li></ul></div>
-      <div class="full adr"><h2>Adresses</h2><div class="adr2"><div><p class="a">2, Rue Culligan, Santo 17<br>Croix-des-Bouquets, Haïti</p><p class="it"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=18.5994389,-72.2555957" target="_blank" rel="noopener">Itinéraire ↗</a></p></div><div><p class="a">#5, Route de Meyotte, Peguy-Ville 26</p><p class="sm">(à côté de l'Église Divine Miséricorde)</p></div></div></div>
+      <div class="full adr"><h2>Adresses</h2><div class="adr2"><div><p class="a">2, Rue Culligan, Santo 17<br>Croix-des-Bouquets, Haïti</p><p class="it"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=18.5994389,-72.2555957" target="_blank" rel="noopener">Itinéraire</a></p></div><div><p class="a">#5, Route de Meyotte, Peguy-Ville 26</p><p class="sm">(à côté de l'Église Divine Miséricorde)</p></div></div></div>
       <div><h2>Courriel</h2><ul><li><a href="mailto:info@cbc.ht">info@cbc.ht</a></li><li><a href="mailto:marketing@cbc.ht">marketing@cbc.ht</a></li><li><a href="mailto:ressourceshumaines@cbc.ht">ressourceshumaines@cbc.ht</a></li></ul></div>
       <div><h2>Site internet</h2><p>www.cbc.ht</p></div>
     </div>
@@ -692,7 +692,7 @@ P['contact'] = ('Contactez-nous', "Contactez la Caribbean Bottling Company : adr
         <label for="f-t">Téléphone</label><input id="f-t" name="telephone" type="tel" autocomplete="tel">
         <label for="f-m">Commentaire ou message *</label><textarea id="f-m" name="message" required></textarea>
         <div class="hp" aria-hidden="true"><label for="f-w">Site web</label><input id="f-w" name="site_web" tabindex="-1" autocomplete="off"></div>
-        <button class="pill navy" type="submit">Envoyer →</button>
+        <button class="pill navy" type="submit">Envoyer</button>
         <p class="msg" role="status" aria-live="polite"></p>
       </form>
     </div>
@@ -702,14 +702,14 @@ P['contact'] = ('Contactez-nous', "Contactez la Caribbean Bottling Company : adr
 <!-- Oct 27 (Yann): map with a pin on the main site (Santo 17). Coordinates from Google Places "Caribbean Bottling Company", Santo 17, Croix-des-Bouquets -->
 <section class="wrap ct-map" aria-label="Carte">
   <div class="mapbox"><iframe src="https://maps.google.com/maps?q=18.5994389,-72.2555957&amp;z=15&amp;hl=fr&amp;output=embed" title="Carte : Caribbean Bottling Company, 2 Rue Culligan, Santo 17, Croix-des-Bouquets" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
-  <p class="mapcap"><b>Caribbean Bottling Company</b> · 2, Rue Culligan, Santo 17, Croix-des-Bouquets · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=18.5994389,-72.2555957" target="_blank" rel="noopener">Itinéraire ↗</a></p>
+  <p class="mapcap"><b>Caribbean Bottling Company</b> · 2, Rue Culligan, Santo 17, Croix-des-Bouquets · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=18.5994389,-72.2555957" target="_blank" rel="noopener">Itinéraire</a></p>
 </section>
 ''')
 
 # ---------------------------------------------------------------- OVERVIEW PAGES (Oct 23: top links open these, no dropdowns)
 def ov_cards(items):
     return '<div class="ov">' + ''.join(
-        f'<a href="../{k}/"><div class="ph"><img src="../img/{img}" alt="" loading="lazy"></div><div class="t"><b>{n}</b><span>{line}</span></div><em aria-hidden="true">→</em></a>'
+        f'<a href="../{k}/"><div class="ph"><img src="../img/{img}" alt="" loading="lazy"></div><div class="t"><b>{n}</b><span>{line}</span></div></a>'
         for k, n, img, line in items) + '</div>'
 
 

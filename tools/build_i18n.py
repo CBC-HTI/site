@@ -45,7 +45,7 @@ def load():
 PATTERNS = [  # (French pattern, English, Kreyol); {0} = the translated inner part
     (re.compile(r'^(.*) · Caribbean Bottling Company$'), '{0} · Caribbean Bottling Company', '{0} · Caribbean Bottling Company'),
     (re.compile(r'^(.*) : afficher les pages$'), '{0}: show pages', '{0}: montre paj yo'),
-    (re.compile(r'^Découvrir (.*) →$'), 'Discover {0} →', 'Dekouvri {0} →'),
+    (re.compile(r'^Découvrir (.*)$'), 'Discover {0}', 'Dekouvri {0}'),
     (re.compile(r'^(.*) sur (Facebook|Instagram) \(nouvel onglet\)$'), '{0} on {1} (new tab)', '{0} sou {1} (nouvo onglè)'),
     (re.compile(r"^Lire l'entretien avec (.*)$"), 'Play the interview with {0}', 'Jwe entèvyou ak {0}'),
     (re.compile(r'^Entretien avec (.*)$'), 'Interview with {0}', 'Entèvyou ak {0}'),

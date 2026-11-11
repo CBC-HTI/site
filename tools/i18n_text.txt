@@ -34,9 +34,9 @@ Produits
 Products
 Pwodui
 
-Voir tous les produits →
-See all products →
-Wè tout pwodui yo →
+Voir tous les produits
+See all products
+Wè tout pwodui yo
 
 Carrières
 Careers
@@ -94,9 +94,9 @@ Culligan, Brizz, Frooty et Active. Embouteillées en Haïti par la Caribbean Bot
 Culligan, Brizz, Frooty and Active. Bottled in Haiti by the Caribbean Bottling Company since 1973.
 Culligan, Brizz, Frooty ak Active. Caribbean Bottling Company ap mete yo nan boutèy an Ayiti depi 1973.
 
-Nos produits →
-Our products →
-Pwodui nou yo →
+Nos produits
+Our products
+Pwodui nou yo
 
 Notre histoire
 Our history
@@ -130,9 +130,9 @@ byennèt
 At CBC, we are working to promote a "World of Wellness". This mentality is reflected in our business culture as well as in the design of our healthy products. In our "World of Wellness," we abide by sustainable ecological practices, such as recycling.
 Nan CBC, nou angaje nou pou ankouraje yon «&nbsp;Mond Byennèt&nbsp;». Mantalite sa a parèt nan kilti antrepriz nou an ak nan fason nou kreye pwodui ki bon pou sante. Nan «&nbsp;Mond Byennèt&nbsp;» nou an, nou respekte pratik ekolojik ki dirab, tankou resiklaj.
 
-En savoir plus →
-Learn more →
-Aprann plis →
+En savoir plus
+Learn more
+Aprann plis
 
 Nos produits
 Our products
@@ -350,9 +350,9 @@ I like CBC so much. It allows me to take care of my family.
 · 19 years at CBC
 · 19 an nan CBC
 
-Lire les témoignages →
-Read the testimonials →
-Li temwayaj yo →
+Lire les témoignages
+Read the testimonials
+Li temwayaj yo
 
 Candidature spontanée
 Open application
@@ -402,9 +402,9 @@ Courriel
 Email
 Imèl
 
-Contactez-nous →
-Contact us →
-Kontakte nou →
+Contactez-nous
+Contact us
+Kontakte nou
 
 Aperçu · YGB Studios
 Preview · YGB Studios
@@ -754,9 +754,9 @@ Président Directeur Général
 Chairman and CEO
 Prezidan Direktè Jeneral
 
-Voir l'entretien ↗
-Watch the interview ↗
-Gade entèvyou a ↗
+Voir l'entretien
+Watch the interview
+Gade entèvyou a
 
 Directeur Technique
 Technical Director
@@ -794,9 +794,9 @@ Rencontrez notre équipe en vidéo
 Meet our team on video
 Rankontre ekip nou an an videyo
 
-Voir les vidéos →
-Watch the videos →
-Gade videyo yo →
+Voir les vidéos
+Watch the videos
+Gade videyo yo
 
 Les plus hauts standards de qualité : IBWA, AFAQ ISO 9001, ISO 22000.
 The highest standards of quality: IBWA, AFAQ ISO 9001, ISO 22000.
@@ -1434,9 +1434,9 @@ Site web
 Website
 Sit wèb
 
-Soumettre →
-Submit →
-Soumèt →
+Soumettre
+Submit
+Soumèt
 
 Ligne de production de jus Frooty à la CBC
 Frooty juice production line at CBC
@@ -1518,9 +1518,9 @@ Envie de nous rejoindre&nbsp;?
 Want to join us?
 Ou anvi vin jwenn nou?
 
-Voir les offres →
-See the job offers →
-Wè òf yo →
+Voir les offres
+See the job offers
+Wè òf yo
 
 Les vidéos de la Caribbean Bottling Company : qui nous sommes, entretiens avec notre équipe.
 Videos from the Caribbean Bottling Company: who we are, interviews with our team.
@@ -1546,17 +1546,17 @@ Toutes nos vidéos sur notre chaîne YouTube
 All our videos on our YouTube channel
 Tout videyo nou yo sou chèn YouTube nou an
 
-Ouvrir YouTube ↗
-Open YouTube ↗
-Louvri YouTube ↗
+Ouvrir YouTube
+Open YouTube
+Louvri YouTube
 
 Contactez la Caribbean Bottling Company : adresses, téléphones et courriel.
 Contact the Caribbean Bottling Company: locations, phones and email.
 Kontakte Caribbean Bottling Company: adrès, telefòn ak imèl.
 
-Itinéraire ↗
-Directions ↗
-Wout pou rive ↗
+Itinéraire
+Directions
+Wout pou rive
 
 Site internet
 Website
@@ -1574,9 +1574,9 @@ Commentaire ou message *
 Comment or Message *
 Kòmantè oswa mesaj *
 
-Envoyer →
-Send →
-Voye →
+Envoyer
+Send
+Voye
 
 Carte
 Map
