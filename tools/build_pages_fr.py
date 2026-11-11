@@ -481,7 +481,7 @@ product('brizz', 'p-brizz', 'logo-brizz.webp', 372, 200, 'Thé glacé · depuis 
         [('Conservation', "Gardez dans un endroit sec à l'abri du soleil. À consommer de préférence dans les 6 mois suivant la date de production inscrite sur la bouteille.")],
         'Paix et sérénité.',
         '''<p>En 2018, nous avons lancé un thé glacé, une catégorie de boisson relativement nouvelle sur le marché haïtien à l'époque.</p>
-<p>Un thé glacé léger à la saveur de «&nbsp;mango batis&nbsp;» du Cap-Haïtien, avec un extrait de thé naturel et de la vitamine C. La détente dont vous avez besoin dans votre journée.</p>
+<p>Un thé glacé léger à la saveur de «&nbsp;mango batis&nbsp;» du Cap&#8209;Haïtien, avec un extrait de thé naturel et de la vitamine C. La détente dont vous avez besoin dans votre journée.</p>
 <p><span lang="ht">Rafrechi lespriw ak yon te glase Brizz.</span></p>''',
         '',
         'Brizz', "Brizz, le thé glacé léger à la mangue de la CBC, avec de la vitamine C. Rafrechi lespriw ak yon te glase Brizz.")  # Nov 11 (Daina): Belo removed, no longer ambassador
