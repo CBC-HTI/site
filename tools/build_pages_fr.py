@@ -234,7 +234,18 @@ P['vision-et-mission'] = ('Vision et mission', "La vision et la mission de la Ca
   <h2 id="h-mis">Notre mission</h2>
   <p>« La mission de la CBC est d'améliorer la qualité de vie des populations en répondant aux besoins de chaque style de vie de s'hydrater, se nourrir, se rafraîchir et se détendre. Nous nous efforçons chaque jour d'être un modèle dans l'industrie et un partenaire de choix pour toutes les parties prenantes ».</p>
 
-  <h2 id=\"h-pdg\">Mot du PDG</h2>
+  <!-- Nov 11 (Yann): Daina meant the quality-system block; Nos valeurs stays -->
+  <h2 id="h-val">Nos valeurs</h2>
+  <p>Cet engagement repose sur des piliers fondamentaux :</p>
+  <ul>
+    <li>La satisfaction des clients</li>
+    <li>La qualité du produit et du service</li>
+    <li>L'intégrité</li>
+    <li>La responsabilité (une entreprise citoyenne)</li>
+    <li>L'amélioration continue et l'innovation</li>
+  </ul>
+
+  <h2 id="h-pdg">Mot du PDG</h2>
   <p>En tant que Président Directeur Général de CBC, je m'engage à fournir les ressources nécessaires pour la mise en place du Système de Management de la Qualité et de la Sécurité des Denrées Alimentaires.</p>
   <p>J'ai mis en place un département d'Assurance Qualité et Sécurité des Denrées Alimentaires qui est responsable de la mise en œuvre du système et qui me rend compte régulièrement de son état et de tout besoin d'amélioration.</p>
   <p>J'appelle l'ensemble de l'équipe à s'impliquer pour la réalisation de cette démarche afin que toutes nos parties intéressées soient satisfaites et que nous conservions notre image de marque en faisant preuve de proactivité, de fiabilité, de rapidité et d'écoute fidèle.</p>
