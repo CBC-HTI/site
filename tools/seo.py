@@ -20,7 +20,7 @@ EN = {'': '', 'cbc': 'about', 'histoire': 'history', 'vision-et-mission': 'visio
       'notre-equipe': 'our-team', 'controle-de-qualite': 'quality-control', 'communaute': 'community', 'produits': 'products',
       'culligan': 'culligan', 'brizz': 'brizz', 'frooty': 'frooty', 'active': 'active', 'offre-d-emploi': 'job-offer',
       'temoignages': 'testimonials', 'media': 'media', 'contact': 'contact'}
-LANGS = [('ht', 'KR', 'ht_HT'), ('fr', 'FR', 'fr_HT'), ('en', 'EN', 'en_US')]
+LANGS = [('fr', 'FR', 'fr_HT'), ('en', 'EN', 'en_US'), ('ht', 'KR', 'ht_HT')]  # switcher order FR / EN / KR (Yann, Nov 11)
 
 
 def url(lang, s):
