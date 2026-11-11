@@ -1043,5 +1043,5 @@ h1,.phero h1{line-height:1.1}.h2,h2{line-height:1.15}
 /* Nov 11 (Daina): in the Depuis 1973 strip each bottle sits right next to its own text (the 5 gallon looked like it belonged to Frooty) */
 @media (min-width:861px) and (prefers-reduced-motion:no-preference){
   .yr{flex-basis:clamp(340px,30vw,460px)}
-  .yr img{right:auto;left:0;height:46%}
+  .yr img{right:auto;left:0;height:38%}
 }
