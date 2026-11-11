@@ -83,8 +83,8 @@ def footer(R):
   <div class="stripe" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
   <div class="wrap ft">
     <div><img class="logo" src="{R}img/cbc-logo-white.svg" alt="Caribbean Bottling Company" width="108" height="64" loading="lazy"><p class="big">Un «&nbsp;Monde de bien-être&nbsp;».</p>
-      <div class="ft-soc">{''.join(f'<div><span>{t}</span>' + ''.join(f'<a href="{u}" target="_blank" rel="noopener" aria-label="{t} sur {n} (nouvel onglet)">{FB_SVG if n == "Facebook" else IG_SVG}</a>' for n, u in SOCIAL[k]) + '</div>' for k, t in [('culligan','Culligan'),('brizz','Brizz'),('frooty','Frooty'),('active','Active')])}</div></div>
-    <div><h4>Adresses</h4><p>2, Rue Culligan, Santo 17<br>Croix-des-Bouquets, Haïti</p><p style="margin-top:12px">#5, Route de Meyotte, Pèguy-Ville 26<br>(à côté de l'Église Divine Miséricorde)</p></div>
+      <div class="ft-soc">{''.join(f'<div><span>{t}</span>' + ''.join(f'<a href="{u}" target="_blank" rel="noopener" aria-label="{t} sur {n} (nouvel onglet)">{SOC_SVG[n]}</a>' for n, u in SOCIAL[k]) + '</div>' for k, t in [('cbc','CBC'),('culligan','Culligan'),('brizz','Brizz'),('frooty','Frooty'),('active','Active')])}</div></div>
+    <div><h4>Adresses</h4><p>2, Rue Culligan, Santo 17<br>Croix-des-Bouquets, Haïti</p><p style="margin-top:12px">#5, Route de Meyotte, Peguy-Ville 26<br>(à côté de l'Église Divine Miséricorde)</p></div>
     <div><h4>Téléphones</h4><ul><li><a href="tel:+50937021701">+509 3702-1701</a></li><li><a href="tel:+50937011704">+509 3701-1704</a></li></ul>
       <h4 style="margin-top:26px">Courriel</h4><ul><li><a href="mailto:info@cbc.ht">info@cbc.ht</a></li><li><a href="mailto:marketing@cbc.ht">marketing@cbc.ht</a></li><li><a href="mailto:ressourceshumaines@cbc.ht">ressourceshumaines@cbc.ht</a></li></ul></div>
     <div><h4><a href="{R}cbc/">À propos</a></h4><ul><li><a href="{R}histoire/">Histoire</a></li><li><a href="{R}vision-et-mission/">Vision et mission</a></li><li><a href="{R}monde-de-bien-etre/">Monde de bien-être</a></li><li><a href="{R}notre-equipe/">Notre équipe</a></li><li><a href="{R}controle-de-qualite/">Contrôle de qualité</a></li><li><a href="{R}communaute/">Communauté</a></li></ul>
@@ -208,8 +208,8 @@ P['histoire'] = ('Histoire', "Petite histoire de la Caribbean Bottling Company, 
 <section class="wrap" aria-label="Nos marques depuis 1973">
   <div class="stag" style="margin-top:0">
     <div class="st"><div class="tx"><div class="y">1973</div><div class="w">Culligan</div></div><div class="pic"><img src="../img/culligan-04367.webp" alt="Bonbonne Culligan de 5 gallons" loading="lazy"></div></div>
-    <div class="st"><div class="tx"><div class="y">2015</div><div class="w">Frooty</div></div><div class="pic"><img src="../img/frooty-04163.webp" alt="Jus Frooty" loading="lazy"></div></div>
-    <div class="st"><div class="tx"><div class="y">2018</div><div class="w">Brizz</div></div><div class="pic"><img src="../img/brizz-04252.webp" alt="Thé glacé Brizz" loading="lazy"></div></div>
+    <div class="st"><div class="tx"><div class="y">2015</div><div class="w">Frooty</div></div><div class="pic"><img src="../img/frooty-04323.webp" alt="Jus Frooty" loading="lazy"></div></div>
+    <div class="st"><div class="tx"><div class="y">2018</div><div class="w">Brizz</div></div><div class="pic"><img src="../img/brizz-04319.webp" alt="Thé glacé Brizz" loading="lazy"></div></div>
     <div class="st"><div class="tx"><div class="y">2022</div><div class="w">Active</div></div><div class="pic"><img src="../img/active-09382.webp" alt="Active" loading="lazy"></div></div>
   </div>
 </section>
@@ -233,39 +233,13 @@ P['vision-et-mission'] = ('Vision et mission', "La vision et la mission de la Ca
 
   <h2 id="h-mis">Notre mission</h2>
   <p>« La mission de la CBC est d'améliorer la qualité de vie des populations en répondant aux besoins de chaque style de vie de s'hydrater, se nourrir, se rafraîchir et se détendre. Nous nous efforçons chaque jour d'être un modèle dans l'industrie et un partenaire de choix pour toutes les parties prenantes ».</p>
-  <p>La mise en place du Système de Management de la Qualité (SMQ) et de la Sécurité des Denrées Alimentaires (SDA) s'articule autour des axes stratégiques suivants :</p>
-  <ul>
-    <li>Être à l'écoute et mesurer la satisfaction de nos clients.</li>
-    <li>Fidéliser et augmenter notre portefeuille de clients.</li>
-    <li>Être impliquée dans notre communauté tout en respectant les exigences légales, réglementaires et celles de nos clients et en demeurant un investissement intéressant pour nos actionnaires.</li>
-    <li>Maintenir un environnement sain, sécuritaire et stimulant afin que notre équipe puisse pleinement s'impliquer dans la réalisation des objectifs de l'organisme.</li>
-    <li>Maîtriser, optimiser et améliorer constamment notre Système de Management de la Qualité et de la Sécurité des Denrées Alimentaires.</li>
-    <li>Améliorer nos bonnes pratiques d'hygiène pour réaliser des produits sécuritaires dans les meilleures conditions.</li>
-    <li>Promouvoir la culture, la sensibilisation et le leadership de qualité au sein de l'entreprise, à travers l'éducation, la formation, la supervision et une communication (interne et externe) constante avec l'ensemble des parties prenantes de la chaîne de production alimentaire.</li>
-  </ul>
-  <p>En plus des axes cités plus haut, le Système de Management de la Sécurité des Denrées alimentaires vise également les objectifs généraux suivants :</p>
-  <ul>
-    <li>Prévenir les risques et maîtriser les dangers liés à la fabrication de nos produits, y compris se protéger contre la fraude alimentaire et les attaques malveillantes.</li>
-    <li>Innover et concevoir des produits dans le respect de la sécurité sanitaire des aliments et du principe de précaution.</li>
-  </ul>
-  <p>Ces objectifs globaux seront atteints et pérennisés avec l'implication de tous.</p>
 
-  <h2 id="h-val">Nos valeurs</h2>
-  <p>Cet engagement repose sur des piliers fondamentaux :</p>
-  <ul>
-    <li>La satisfaction des clients</li>
-    <li>La qualité du produit et du service</li>
-    <li>L'intégrité</li>
-    <li>La responsabilité (une entreprise citoyenne)</li>
-    <li>L'amélioration continue et l'innovation</li>
-  </ul>
-
-  <h2 id="h-pdg">Engagement du Président Directeur Général</h2>
+  <h2 id=\"h-pdg\">Mot du PDG</h2>
   <p>En tant que Président Directeur Général de CBC, je m'engage à fournir les ressources nécessaires pour la mise en place du Système de Management de la Qualité et de la Sécurité des Denrées Alimentaires.</p>
   <p>J'ai mis en place un département d'Assurance Qualité et Sécurité des Denrées Alimentaires qui est responsable de la mise en œuvre du système et qui me rend compte régulièrement de son état et de tout besoin d'amélioration.</p>
   <p>J'appelle l'ensemble de l'équipe à s'impliquer pour la réalisation de cette démarche afin que toutes nos parties intéressées soient satisfaites et que nous conservions notre image de marque en faisant preuve de proactivité, de fiabilité, de rapidité et d'écoute fidèle.</p>
   <p>J'attends aussi de chacun qu'il s'engage à améliorer durablement le niveau de qualité au sein de l'organisation et qu'il s'acquitte de ses responsabilités vis-à-vis de la sécurité des denrées alimentaires. Je demande à chaque responsable de décliner cette politique conformément aux axes cités ci-dessus et à l'ensemble de nos collaborateurs de suivre cette voie.</p>
-  <p class="sign"><b>Gaetan Barrau</b><br>Président Directeur Général · 12/10/21</p>
+  <p class="sign"><b>Gaetan Barrau</b><br>Président Directeur Général · 22/09/2026</p>
 </section>
 {nxt('monde-de-bien-etre', 'Monde de bien-être', 'var(--navy)')}
 ''')
@@ -316,7 +290,7 @@ TEAM = [  # (photo, name as on cbc.ht, title, interview video id, colour)
     ('gaetan-barrau', 'Gaetan Barrau', 'Président Directeur Général', 'NqqEG5CwD9s', 'var(--navy)'),  # Oct 26: layout 2 (Yann), all 9 together, PDG first
     ('israel-del-orbe', 'Israël Del Orbe', 'Directeur Technique', '', 'var(--cul)'),
     ('tamara-guerin-barrau', 'Tamara Guerin Barrau', 'Vice-Présidente Administration et Finances', 'LFdMkEyK0fQ', 'var(--frooty)'),
-    ('sagine-anglade-rolle', 'Sagine Anglade Rolle', 'Directrice des Ventes et Distributions', '', 'var(--brizz)'),
+    ('sagine-anglade-rolle', 'Sagine Anglade Rolle', 'Directrice des Ventes et Distribution', '', 'var(--brizz)'),
     ('balkiss-menuau', 'Balkiss Menuau', 'Vice-Présidente Ressources Humaines', '', 'var(--active)'),
     ('ketline-joseph', 'Ketline Joseph', 'Directrice Comptable', '', 'var(--green)'),
     ('ann-isabel-scott', 'Ann Isabel Scott', 'Vice-Présidente Assurance Qualité, Recherche et Développement', 'SaiRd-8rRdw', 'var(--cul)'),
@@ -331,8 +305,7 @@ team_html = ''.join(
 P['notre-equipe'] = ('Notre équipe', "La direction de la Caribbean Bottling Company.", f'''
 <section class="wrap phero">
   {crumb('CBC', 'histoire', 'Notre équipe')}
-  <h1>Notre <span class="g">équipe.</span></h1>
-  <p class="lead">Les femmes et les hommes qui dirigent la CBC.</p>
+  <h1>Équipe de direction</h1>
 </section>
 
 <section class="wrap sec tight" aria-label="La direction de la CBC">
@@ -346,7 +319,7 @@ P['notre-equipe'] = ('Notre équipe', "La direction de la Caribbean Bottling Com
 ''')
 
 # ---------------------------------------------------------------- QUALITE
-P['controle-de-qualite'] = ('Contrôle de qualité', "Les plus hauts standards de qualité : IBWA, AFAQ ISO 9001, ISO 22000.", f'''
+P['controle-de-qualite'] = ('Contrôle de qualité', "Les plus hauts standards de qualité : IBWA, AFAQ ISO 9001.", f'''
 <section class="fb" style="margin-top:clamp(16px,2vw,28px)">
   <img src="../img/line-production-2.webp" alt="Bouteilles de jus Frooty sur la ligne de production de la CBC" width="1012" height="570">
   <div class="in">
@@ -357,7 +330,7 @@ P['controle-de-qualite'] = ('Contrôle de qualité', "Les plus hauts standards d
 
 {tp('Notre laboratoire', 'Rigoureusement et régulièrement testés.', """<p>Ancrés dans notre désir de maintenir un « Monde de Bien-Être », nous nous efforçons d'avoir les plus hauts standards de qualité. Nos produits sont rigoureusement et régulièrement testés dans notre laboratoire pour assurer la sûreté.</p>
 <p>De plus, notre eau Culligan respecte les critères de qualité de la IBWA (International Bottled Water Association). Nos produits en formats 15 et 20 oz sont conçus et fabriqués sous système de management de la qualité certifié AFAQ ISO 9001.</p>
-<div class="chips"><span>IBWA</span><span>AFAQ ISO 9001</span><span>ISO 22000</span></div>""", 'lab-technicienne.webp', 'Une technicienne au laboratoire de contrôle de qualité de la CBC')}
+<div class="chips"><span>IBWA</span><span>AFAQ ISO 9001</span></div>""", 'lab-technicienne.webp', 'Une technicienne au laboratoire de contrôle de qualité de la CBC')}
 
 <section class="made-band"><p>Nous travaillons à ce que le concept «&nbsp;<span>Made in Haiti</span>&nbsp;» devienne symbole de qualité dans l'esprit des Haïtiens et à travers le monde.</p></section>
 
@@ -384,7 +357,7 @@ P['communaute'] = ('Communauté', "CBC emploie plus de 500 personnes et génère
   </div>
 </section>
 
-{tp('Responsabilité sociale', 'Conscients des besoins de notre communauté.', """<p>Conscients des besoins environnementaux de notre communauté, nous avons développé des programmes de responsabilité sociale en partenariat avec les municipalités ainsi que des organisations locales. Nous facilitons l'accès à l'eau dans les communautés défavorisées en creusant des puits. Nous investissons dans plusieurs activités écologiques, notamment dans divers programmes d'agroforesterie et de reboisement.</p>""", 'team-garden.webp', "L'équipe de direction de la CBC", hid='h-rs', pg='communaute')}
+{tp('Responsabilité sociale', 'Conscients des besoins de notre communauté.', """<p>Conscients des besoins environnementaux de notre communauté, nous avons développé des programmes de responsabilité sociale en partenariat avec les municipalités ainsi que des organisations locales. Nous facilitons l'accès à l'eau dans les communautés défavorisées en creusant des puits. Nous investissons dans plusieurs activités écologiques, notamment dans divers programmes d'agroforesterie et de reboisement.</p>""", 'communaute-distribution-2021.webp', "Distribution d'eau Culligan par l'équipe de la CBC", hid='h-rs', pg='communaute')}
 
 {tp('Environnement', 'Moins de plastique, plus de durabilité.', """<p>Notre unité de recyclage sur place déchiquète 300 000 livres de plastique chaque année que nous exportons. Nos investissements en appareils de pointe réduisent la pollution sonore, notre empreinte carbone et utilisent 30% moins de plastique. En parallèle, nous développons un projet solaire qui s'inscrit dans notre engagement à long terme pour une production plus responsable et durable.</p>""", '', '', pg='communaute')}
 {nxt('temoignages', 'Carrières', 'var(--navy)')}
@@ -397,8 +370,8 @@ def bottles(lst):
 
 
 def others(cur):
-    data = {'culligan': ('Eau purifiée', 'var(--cul)', '#fff', 'culligan-04293'), 'brizz': ('Thé glacé', 'var(--brizz)', 'var(--brizz-ink)', 'brizz-04252'),
-            'frooty': ('Jus', 'var(--frooty)', '#fff', 'frooty-09401'), 'active': ('Isotonique', 'var(--active)', 'var(--active-ink)', 'active-09461')}
+    data = {'culligan': ('Eau purifiée', 'var(--cul)', '#fff', 'culligan-04299'), 'brizz': ('Thé glacé', 'var(--brizz)', 'var(--brizz-ink)', 'brizz-04319'),
+            'frooty': ('Jus', 'var(--frooty)', '#fff', 'frooty-04302'), 'active': ('Isotonique', 'var(--active)', 'var(--active-ink)', 'active-09461')}
     names = dict((k, n) for k, n, _ in PRODUCTS)
     cards = ''.join(f'<a href="../{k}/" style="--c:{c};--ink:{ink}"><b><small>{cat}</small>{names[k]}</b><img src="../img/{img}.webp" alt="" loading="lazy"></a>'
                     for k, (cat, c, ink, img) in data.items() if k != cur)
@@ -427,12 +400,17 @@ FB_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" 
 IG_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 7.3A4.7 4.7 0 1 0 12 16.7 4.7 4.7 0 0 0 12 7.3zm0 7.7a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm6-7.9a1.1 1.1 0 1 1-2.2 0 1.1 1.1 0 0 1 2.2 0zM21 8.1c-.1-1.5-.4-2.8-1.5-3.9S17.1 2.8 15.6 2.7C14.1 2.6 9.9 2.6 8.4 2.7 6.9 2.8 5.6 3.1 4.5 4.2S3.1 6.6 3 8.1c-.1 1.5-.1 5.7 0 7.2.1 1.5.4 2.8 1.5 3.9s2.4 1.4 3.9 1.5c1.5.1 5.7.1 7.2 0 1.5-.1 2.8-.4 3.9-1.5s1.4-2.4 1.5-3.9c.1-1.5.1-5.7 0-7.2zm-2 9.1a3 3 0 0 1-1.7 1.7c-1.2.5-4 .4-5.3.4s-4.1.1-5.3-.4a3 3 0 0 1-1.7-1.7c-.5-1.2-.4-4-.4-5.3s-.1-4.1.4-5.3A3 3 0 0 1 6.7 4.9c1.2-.5 4-.4 5.3-.4s4.1-.1 5.3.4a3 3 0 0 1 1.7 1.7c.5 1.2.4 4 .4 5.3s.1 4.1-.4 5.3z"/></svg>'
 SOCIAL = {'culligan': [('Facebook', 'https://www.facebook.com/cbcculligan/'), ('Instagram', 'https://www.instagram.com/culligan_cbc/')],
           'brizz': [('Instagram', 'https://www.instagram.com/brizz_cbc/')],
-          'frooty': [('Facebook', 'https://www.facebook.com/frootycbc-102056144682749'), ('Instagram', 'https://www.instagram.com/frooty.cbc/')],
+          'frooty': [('Facebook', 'https://www.facebook.com/frooty.cbc/'), ('Instagram', 'https://www.instagram.com/frooty.cbc/'), ('TikTok', 'https://www.tiktok.com/@frooty.cbc')],
+          'cbc': [('LinkedIn', 'https://www.linkedin.com/company/caribbean-bottling-company-s-a/')],  # Nov 11 (Daina): Frooty TikTok + CBC LinkedIn
           'active': [('Instagram', 'https://www.instagram.com/active.cbc/')]}
 
 
+TT_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.6 3c.3 2.2 1.6 3.6 3.9 3.8v2.6c-1.4.1-2.6-.3-3.9-1.1v5.6c0 6.8-7.4 9-10.4 4.1-1.9-3.1-.7-8.6 5.5-8.8v2.7c-.5.1-1 .2-1.4.4-1.4.5-2.2 1.4-2 3 .4 3 6 3.9 5.5-2V3h2.8z"/></svg>'
+LI_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.9 8.8H3.6V20h3.3V8.8zM5.2 3.5a1.9 1.9 0 1 0 0 3.8 1.9 1.9 0 0 0 0-3.8zM20.4 13.6c0-3-.6-5.1-4.1-5.1-1.7 0-2.8.9-3.2 1.8h-.1V8.8H9.9V20h3.3v-5.5c0-1.5.3-2.9 2.1-2.9s1.8 1.7 1.8 3V20h3.3v-6.4z"/></svg>'
+SOC_SVG = {'Facebook': FB_SVG, 'Instagram': IG_SVG, 'TikTok': TT_SVG, 'LinkedIn': LI_SVG}
+
 def soc(key, title):
-    return '<div class="soc">' + ''.join(f'<a href="{u}" target="_blank" rel="noopener" aria-label="{title} sur {n} (nouvel onglet)">{FB_SVG if n == "Facebook" else IG_SVG}</a>' for n, u in SOCIAL[key]) + '</div>'
+    return '<div class="soc">' + ''.join(f'<a href="{u}" target="_blank" rel="noopener" aria-label="{title} sur {n} (nouvel onglet)">{SOC_SVG[n]}</a>' for n, u in SOCIAL[key]) + '</div>'
 
 
 def product(key, cls, logo, lw, lh, kicker, h1, h1lang, lead, meta, btl, specs, story_h, story, feature, title, desc, more=None):
@@ -480,7 +458,7 @@ CUL_P2 = """<p>L'eau Culligan est une eau purifiée qui provient de la nappe phr
 <p>L'eau Culligan suit les règlements et standards de IBWA (International Bottled Water Association) et de l'OMS (Organisation Mondiale de la Santé).</p>"""
 product('culligan', 'p-cul', 'logo-culligan-white.webp', 530, 160, 'Eau purifiée · depuis 1973', 'Pure et Simple.', '',
         "Depuis plus de 50 ans, Culligan est et demeure la meilleure eau.", ['20 oz', '1.5L', '5 gallons'],
-        [('culligan-04367', 'Bonbonne Culligan de 5 gallons', '360px', '-4deg', 463), ('culligan-04208', 'Bouteille Culligan de 1.5L', '640px', '0deg', 262), ('culligan-04293', 'Bouteille Culligan de 20 oz', '450px', '6deg', 254)],
+        [('culligan-04367', 'Bonbonne Culligan de 5 gallons', '640px', '-3deg', 463), ('culligan-04208', 'Bouteille Culligan de 1.5L', '430px', '0deg', 262), ('culligan-04299', 'Bouteille Culligan de 20 oz', '310px', '6deg', 263)],
         [('Conservation', "Gardez dans un endroit sec à l'abri du soleil. À consommer de préférence dans les 12 mois suivant la date de production inscrite sur la bouteille.")],
         'La meilleure eau, depuis 1973.', CUL_P1,
         '''<section class="inset panel navy" aria-labelledby="h-steps">
@@ -496,21 +474,19 @@ product('culligan', 'p-cul', 'logo-culligan-white.webp', 530, 160, 'Eau purifié
         more=('Purification', 'Une eau purifiée en profondeur.', CUL_P2, 'band-culligan.webp', 'Bouteille Culligan de 1.5L'))
 
 product('brizz', 'p-brizz', 'logo-brizz.webp', 372, 200, 'Thé glacé · depuis 2018', 'Rafrechi lespriw ak yon te glase Brizz.', 'ht',
-        "La détente dont vous avez besoin au milieu d'une journée.", ['Mangue', 'Vitamine C', '15 oz'],
-        [('brizz-04252', 'Bouteille de thé glacé Brizz à la mangue', '680px', '8deg', 252)],
+        "La détente dont vous avez besoin dans votre journée.", ['Mangue', 'Vitamine C', '15 oz'],
+        [('brizz-04319', 'Bouteille de thé glacé Brizz à la mangue', '680px', '8deg', 252)],
         [('Conservation', "Gardez dans un endroit sec à l'abri du soleil. À consommer de préférence dans les 6 mois suivant la date de production inscrite sur la bouteille.")],
         'Paix et sérénité.',
         '''<p>En 2018, nous avons lancé un thé glacé, une catégorie de boisson relativement nouvelle sur le marché haïtien à l'époque.</p>
-<p>Brizz est un thé glacé léger qui vous rafraîchit et vous laisse avec un sentiment ultime de paix et de sérénité. Il contient de la Vitamine C contenant des propriétés anti oxydantes. Brizz est présentement disponible en une seule saveur: Mango et ayant un extrait de thé naturel. Il est maintenant disponible en 15 oz.</p>
-<p>Brizz, c'est la détente dont vous avez besoin au milieu d'une journée… <span lang="ht">Rafrechi lespriw ak yon te glase Brizz.</span></p>''',
+<p>Un thé glacé léger à la saveur de «&nbsp;mango batis&nbsp;» du Cap-Haïtien, avec un extrait de thé naturel et de la vitamine C. La détente dont vous avez besoin dans votre journée.</p>
+<p><span lang="ht">Rafrechi lespriw ak yon te glase Brizz.</span></p>''',
         '',
-        'Brizz', "Brizz, le thé glacé léger à la mangue de la CBC, avec de la vitamine C. Rafrechi lespriw ak yon te glase Brizz.",
-        more=('Ambassadeur', 'Belo, la voix de Brizz.', '''<p><b>L'artiste Belo est devenu l'ambassadeur de notre marque Brizz.</b> Car à travers ses chansons et ses prises de positions pour la nature, pour une jeunesse mieux éduquée et plus consciente il véhicule l'essence même de la marque.</p>''',
-              'belo-brizz.webp', "L'artiste Belo avec une bouteille de Brizz"))
+        'Brizz', "Brizz, le thé glacé léger à la mangue de la CBC, avec de la vitamine C. Rafrechi lespriw ak yon te glase Brizz.")  # Nov 11 (Daina): Belo removed, no longer ambassador
 
 product('frooty', 'p-frooty', 'logo-frooty.webp', 422, 160, 'Jus · depuis 2015', 'Se Gou Fwi A Menm!', 'ht',
         "Frooty est une boisson qui excite le palais.", ['5 saveurs', 'Vitamines A et B12', '15 oz'],
-        [('frooty-09410', 'Frooty Citrus Punch', '470px', '-8deg', 248), ('frooty-04163', 'Frooty Punch Tropical', '600px', '-2deg', 256), ('frooty-09401', 'Frooty Raisin', '560px', '4deg', 258), ('frooty-04192', 'Frooty Goyave Ananas', '460px', '9deg', 257)],
+        [('frooty-04332', 'Frooty Citrus Punch', '470px', '-8deg', 261), ('frooty-04323', 'Frooty Punch Tropical', '600px', '-2deg', 255), ('frooty-04302', 'Frooty Raisin', '560px', '4deg', 252), ('frooty-04309', 'Frooty Goyave Ananas', '460px', '9deg', 250)],
         [('Conservation', "Gardez dans un endroit sec à l'abri du soleil. À consommer de préférence dans les 6 mois suivant la date de production inscrite sur la bouteille.")],
         'Le goût des fruits.',
         '''<p>Dans le souci d'élargir notre portefeuille de produits, nous avons entrepris depuis 2014 des recherches de marché qui ont permis d'aboutir au lancement en 2015 du jus Frooty.</p>
@@ -552,13 +528,13 @@ product('active', 'p-active', 'logo-active-white.webp', 396, 120, 'Isotonique ·
 # ---------------------------------------------------------------- TEMOIGNAGES
 Q = [
     ("<span lang=\"ht\">Tout bagay ap bien mache. M renmen CBC anpil. Li pèmèt mwen pran swen fanmi'm. Tout moun CBC respekte moun. Mwen la depi 2005 pèson poko fè'm anyen ki deranje'm.</span>", 'Manouchka Dermosier', '19 ans à la CBC', 'var(--green)', ''),
-    ("La CBC se distingue par l'importance qu'elle accorde à la famille et à l'équilibre entre la vie professionnelle et la vie personnelle. Je suis à la CBC depuis 7 ans ; je m'y sens motivée et valorisée. La culture conviviale crée un climat de confiance où l'on se sent engagé à donner le meilleur de nous-mêmes pour avancer ensemble. La CBC me permet ainsi de m'épanouir pleinement, tant sur le plan professionnel que personnel.", 'Daïna Prophète-Docteur', 'Directrice Marketing et Communication', 'var(--cul)', ''),
+    ("La CBC se distingue par l'importance qu'elle accorde à la famille et à l'équilibre entre la vie professionnelle et la vie personnelle. Je suis à la CBC depuis 7 ans ; je m'y sens motivée et valorisée. La culture conviviale crée un climat de confiance où l'on se sent engagé à donner le meilleur de nous-mêmes pour avancer ensemble. La CBC me permet ainsi de m'épanouir pleinement, tant sur le plan professionnel que personnel.", 'Daïna Prophète-Docteur', 'Directrice Marketing et Communication', 'var(--cul)', 'daina-prophete-docteur'),
     ("À la CBC j'ai eu l'opportunité de pousser mes limites professionnelles, d'apprendre de nouvelles choses sous la supervision de mes supérieurs hiérarchiques chevronnés et qualifiés, avec l'accompagnement des collègues géniaux. Comme nous le disons souvent, la CBC n'est pas seulement une compagnie mais une belle et grande famille dont je suis fière de faire partie.", 'Stéphanie Mathurin', '5 ans à la CBC', 'var(--frooty)', ''),
     ("Bientôt un an déjà que j'ai rejoint la Caribbean Bottling Company, et je suis ravie de faire partie de cette grande famille. Dès mes débuts, j'ai été accueillie dans un environnement de travail positif, motivant et collaboratif, où l'esprit d'équipe et le respect sont des valeurs vécues au quotidien.", 'Guiliani Di Antonella Bruno', 'Coordonnatrice Marketing et Communication', 'var(--active)', ''),
     ("En tenant compte de mes expériences à la CBC, je peux dire que la CBC est une compagnie innovatrice qui améliore ses processus et ses produits pour mieux servir les clients.", 'Dieunathan Augustin', '16 ans à la CBC', 'var(--green)', ''),
-    ("À la CBC, j'acquiers de nouvelles connaissances tous les jours, et je fais face à de nouveaux défis qui me permettent de m'améliorer sur le plan professionnel, ce qui me permet d'atteindre certains objectifs personnels. Aussi, j'aime beaucoup l'atmosphère de convivialité ; c'est une véritable équipe familiale. Merci CBC.", 'Marie Emmanuelle Lahens', '12 ans à la CBC', 'var(--brizz)', ''),
 ]
-tq = ''.join(f'<figure style="--c:{c}"><div class="qm" aria-hidden="true">«</div><blockquote>{t}</blockquote><figcaption><i></i><div><b>{n}</b><span>{r}</span></div></figcaption></figure>' for t, n, r, c, _ in Q)
+# Nov 11 (Daina): her testimonial uses her photo from the team page; others get photos when she sends them
+tq = ''.join(f'<figure style="--c:{c}"><div class="qm" aria-hidden="true">«</div><blockquote>{t}</blockquote><figcaption>' + (f'<img class="av" src="../img/team/{ph}.webp" alt="" width="64" height="64" loading="lazy">' if ph else '<i></i>') + f'<div><b>{n}</b><span>{r}</span></div></figcaption></figure>' for t, n, r, c, ph in Q)
 P['temoignages'] = ('Témoignages', "Ce que nos collaborateurs disent de leur travail à la Caribbean Bottling Company.", f'''
 <section class="wrap phero">
   {crumb('Travailler à la CBC', 'temoignages', 'Témoignages')}
@@ -643,6 +619,17 @@ IV = [('gaetan-barrau', 'Gaetan Barrau', 'Président Directeur Général', 'NqqE
       ('ann-isabel-scott', 'Ann Isabel Scott', 'Vice-Présidente Assurance Qualité, Recherche et Développement', 'SaiRd-8rRdw'),
       ('daina-prophete-docteur', 'Daïna Prophète-Docteur', 'Directrice Marketing et Communication', 'jsGvWphvFXo')]
 ivs = ''.join(f'<figure class="ivv"><div class="vid" data-embed="https://www.youtube-nocookie.com/embed/{v}?autoplay=1&amp;rel=0" data-title="Entretien avec {n}"><img class="poster" src="../img/team/{p}.webp" alt="" width="720" height="900" loading="lazy"><button class="play" type="button" aria-label="Lire l\'entretien avec {n}"><span></span></button></div><figcaption><b>{n}</b><span>{t}</span></figcaption></figure>' for p, n, t, v in IV)
+# Nov 11 (Daina + Yann): more videos from the CBC YouTube channel (filtration and Covid videos left out) + Instagram accounts
+VIDS = [('ZSG9N8RkeEI', 'Misyon, Vizyon, Valè', 'CBC · Jingle 2026'),
+        ('90Pc1HyMrTc', 'La Danse de la Mangue', 'Brizz · Pascale Durosier'),
+        ('vA1oMncE13w', 'Ti Koze sou Mango', 'Brizz · Rose Pascale Durosier et Ama Makeda'),
+        ('rX1CbMv-Mok', 'Une expertise et une expérience fiables', 'Culligan'),
+        ('eVfrmpKY9Qs', 'Mission humanitaire, août 2021', 'CBC · Communauté'),
+        ('HJJEJTTPgdc', 'Introduction', 'Caribbean Bottling Company')]
+vids = ''.join(f'<div class="vid vsm" data-embed="https://www.youtube-nocookie.com/embed/{v}?autoplay=1&amp;rel=0" data-title="{t}"><img class="poster" src="../img/yt/{v}.webp" alt="" width="960" height="540" loading="lazy"><button class="play" type="button" aria-label="Lire la vidéo : {t}"><span></span></button><div class="cap"><b>{t}</b><span>{c}</span></div></div>' for v, t, c in VIDS)
+IGS = [('Culligan', 'culligan_cbc', 'var(--cul)', '#fff'), ('Brizz', 'brizz_cbc', 'var(--brizz)', 'var(--brizz-ink)'),
+       ('Frooty', 'frooty.cbc', 'var(--frooty)', '#fff'), ('Active', 'active.cbc', 'var(--active)', 'var(--active-ink)')]
+igs = ''.join(f'<a class="ig" href="https://www.instagram.com/{h}/" target="_blank" rel="noopener" style="--c:{c};--ink:{ink}" aria-label="{n} sur Instagram (nouvel onglet)">{IG_SVG}<b>{n}</b><span>@{h}</span></a>' for n, h, c, ink in IGS)
 P['media'] = ('Média', "Les vidéos de la Caribbean Bottling Company : qui nous sommes, entretiens avec notre équipe.", f'''
 <section class="wrap phero" style="padding-bottom:clamp(40px,5vw,72px)">
   {crumb('CBC', 'histoire', 'Média')}
@@ -665,6 +652,16 @@ P['media'] = ('Média', "Les vidéos de la Caribbean Bottling Company : qui nous
   <div class="ivs ivs2">{ivs}</div>
 </section>
 
+<section class="wrap sec" aria-labelledby="h-vids" style="padding-top:0">
+  <div class="mhead"><div><div class="k" style="color:var(--green)">Vidéos</div><h2 class="h2" id="h-vids">Nos marques en vidéo.</h2></div></div>
+  <div class="vgrid">{vids}</div>
+</section>
+
+<section class="wrap sec" aria-labelledby="h-ig" style="padding-top:0">
+  <div class="mhead"><div><div class="k" style="color:var(--green)">Instagram</div><h2 class="h2" id="h-ig">Suivez nos marques.</h2></div></div>
+  <div class="igs">{igs}</div>
+</section>
+
 <a class="yt" href="{YT}" target="_blank" rel="noopener">
   <div><div class="k" style="color:#7FD3A3">YouTube · Caribbean Bottling Company Haiti</div><b style="margin-top:12px">Toutes nos vidéos sur notre chaîne YouTube.</b></div>
   <span class="pill">Ouvrir YouTube ↗</span>
@@ -681,7 +678,7 @@ P['contact'] = ('Contactez-nous', "Contactez la Caribbean Bottling Company : adr
   <div class="cgrid">
     <div class="dense ct">
       <div class="full tel"><h2>Téléphones</h2><ul><li><a href="tel:+50937021701">+509 3702-1701</a></li><li><a href="tel:+50937011704">+509 3701-1704</a></li></ul></div>
-      <div class="full adr"><h2>Adresses</h2><div class="adr2"><div><p class="a">2, Rue Culligan, Santo 17<br>Croix-des-Bouquets, Haïti</p><p class="it"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=18.5994389,-72.2555957" target="_blank" rel="noopener">Itinéraire ↗</a></p></div><div><p class="a">#5, Route de Meyotte, Pèguy-Ville 26</p><p class="sm">(à côté de l'Église Divine Miséricorde)</p></div></div></div>
+      <div class="full adr"><h2>Adresses</h2><div class="adr2"><div><p class="a">2, Rue Culligan, Santo 17<br>Croix-des-Bouquets, Haïti</p><p class="it"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=18.5994389,-72.2555957" target="_blank" rel="noopener">Itinéraire ↗</a></p></div><div><p class="a">#5, Route de Meyotte, Peguy-Ville 26</p><p class="sm">(à côté de l'Église Divine Miséricorde)</p></div></div></div>
       <div><h2>Courriel</h2><ul><li><a href="mailto:info@cbc.ht">info@cbc.ht</a></li><li><a href="mailto:marketing@cbc.ht">marketing@cbc.ht</a></li><li><a href="mailto:ressourceshumaines@cbc.ht">ressourceshumaines@cbc.ht</a></li></ul></div>
       <div><h2>Site internet</h2><p>www.cbc.ht</p></div>
     </div>
@@ -724,16 +721,16 @@ P['cbc'] = ('La CBC', "La Caribbean Bottling Company : histoire, vision et missi
     ('histoire', 'Histoire', 'hub-histoire.webp', 'De Sada et Debrosse à la CBC, depuis 1973.'),
     ('vision-et-mission', 'Vision et mission', 'hub-vision.webp', 'Nous aspirons à un monde de bien-être.'),
     ('monde-de-bien-etre', 'Monde de bien-être', 'hub-bien-etre.webp', 'Une mentalité qui se reflète dans notre culture et nos produits.'),
-    ('notre-equipe', 'Notre équipe', 'hub-equipe.webp', 'Les femmes et les hommes qui dirigent la CBC.'),
-    ('controle-de-qualite', 'Contrôle de qualité', 'hub-qualite.webp', 'IBWA, AFAQ ISO 9001 et ISO 22000.'),
+    ('notre-equipe', 'Notre équipe', 'hub-equipe.webp', 'Équipe de direction.'),
+    ('controle-de-qualite', 'Contrôle de qualité', 'hub-qualite.webp', 'IBWA et AFAQ ISO 9001.'),
     ('communaute', 'Communauté', 'hub-communaute.webp', 'Plus de 500 employés et 3 000 emplois indirects.'),
 ])}
 </section>
 ''')
 
-PCARDS = [('culligan', 'Culligan', 'Eau purifiée · depuis 1973', 'var(--cul)', '#fff', 'culligan-04293'),
-          ('brizz', 'Brizz', 'Thé glacé · depuis 2018', 'var(--brizz)', 'var(--brizz-ink)', 'brizz-04252'),
-          ('frooty', 'Frooty', 'Jus · depuis 2015', 'var(--frooty)', '#fff', 'frooty-09401'),
+PCARDS = [('culligan', 'Culligan', 'Eau purifiée · depuis 1973', 'var(--cul)', '#fff', 'culligan-04299'),
+          ('brizz', 'Brizz', 'Thé glacé · depuis 2018', 'var(--brizz)', 'var(--brizz-ink)', 'brizz-04319'),
+          ('frooty', 'Frooty', 'Jus · depuis 2015', 'var(--frooty)', '#fff', 'frooty-04302'),
           ('active', 'Active', 'Isotonique · depuis 2022', 'var(--active)', 'var(--active-ink)', 'active-09461')]
 pcards = ''.join(f'<a href="../{k}/" style="--c:{c};--ink:{ink}"><b><small>{cat}</small>{n}</b><img src="../img/{img}.webp" alt="" loading="lazy"></a>' for k, n, cat, c, ink, img in PCARDS)
 P['produits'] = ('Nos produits', "Les marques de la Caribbean Bottling Company : Culligan, Brizz, Frooty et Active.", f'''

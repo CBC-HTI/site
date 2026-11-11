@@ -21,7 +21,7 @@ KEEP = {'Menu', 'Culligan', 'Brizz', 'Frooty', 'Active', 'CBC', 'IBWA', 'AFAQ IS
         'Caribbean Bottling Company', 'Caribbean Bottling Company.', 'YouTube · Caribbean Bottling Company Haiti', 'International Bottled Water Association',
         'Rafrechi lespriw ak yon te glase Brizz', 'Se Gou Fwi A Menm!', 'Tropical Punch', 'Tangerine', 'Frooty Citrus Punch', 'Active Tropical Punch',
         'Active Tangerine', '20 oz', '15 oz', '1.5L', 'A', 'B12', 'B1, B3, B6, B12', 'Ans', 'oz',
-        '2, Rue Culligan, Santo 17', '#5, Route de Meyotte, Pèguy-Ville 26', '· 2, Rue Culligan, Santo 17, Croix-des-Bouquets ·',
+        '2, Rue Culligan, Santo 17', '#5, Route de Meyotte, Peguy-Ville 26', '· 2, Rue Culligan, Santo 17, Croix-des-Bouquets ·',
         'info@cbc.ht', 'marketing@cbc.ht', 'ressourceshumaines@cbc.ht', 'www.cbc.ht', '© 2026 Caribbean Bottling Company S.A.',
         'Gaetan Barrau', 'Israël Del Orbe', 'Tamara Guerin Barrau', 'Sagine Anglade Rolle', 'Balkiss Menuau', 'Ketline Joseph', 'Ann Isabel Scott',
         'Emmanuel Sainvil', 'Daïna Prophète-Docteur', 'Manouchka Dermosier', 'Stéphanie Mathurin', 'Guiliani Di Antonella Bruno',

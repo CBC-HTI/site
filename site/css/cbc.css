@@ -1239,3 +1239,27 @@ nav.main{font-size:16px}nav.main .top,nav.main>a{font-weight:600}
 
 /* Oct 28: 404 page */
 .e404{padding-top:clamp(56px,9vw,120px);padding-bottom:clamp(72px,10vw,140px)}.e404 .lead{max-width:640px}.e404-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+/* Nov 11 (Daina): testimonial photo (from the team page) */
+.tq figcaption img.av{flex:0 0 64px;width:64px;height:64px;border-radius:50%;object-fit:cover;object-position:50% 18%;box-shadow:0 0 0 3px #fff,0 0 0 4px var(--c)}
+/* Nov 11: Média page, more videos + Instagram accounts */
+.vgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,28px)}
+.vid.vsm{aspect-ratio:16/10;border-radius:14px}
+.vid.vsm .poster{opacity:.75}
+.vid.vsm .play{width:56px}
+.vid.vsm .play span{border-left-width:16px;border-top-width:10px;border-bottom-width:10px;margin-left:4px}
+.vid.vsm .cap{left:18px;right:18px;bottom:16px}
+.vid.vsm .cap b{font-size:clamp(16px,1.3vw,19px);line-height:1.15;letter-spacing:-.01em}
+.vid.vsm .cap span{margin-top:4px;font-size:13px}
+.igs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,1.6vw,22px)}
+.ig{display:flex;flex-direction:column;gap:4px;padding:22px;border-radius:14px;background:var(--c);color:var(--ink);transition:transform .3s}
+.ig:hover{transform:translateY(-3px)}
+.ig svg{width:26px;height:26px;margin-bottom:14px}
+.ig b{font-size:20px;font-weight:800;letter-spacing:-.02em}
+.ig span{font-size:14px;opacity:.85}
+@media (max-width:900px){.vgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.igs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.vgrid{grid-template-columns:1fr}.vid.vsm{aspect-ratio:16/10}}
+/* Nov 11 (Daina): in the Depuis 1973 strip each bottle sits right next to its own text (the 5 gallon looked like it belonged to Frooty) */
+@media (min-width:861px) and (prefers-reduced-motion:no-preference){
+  .yr{flex-basis:clamp(340px,30vw,460px)}
+  .yr img{right:auto;left:0;height:46%}
+}
