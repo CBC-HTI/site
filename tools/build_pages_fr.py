@@ -522,7 +522,7 @@ product('active', 'p-active', 'logo-active-white.webp', 396, 120, 'Isotonique ·
         [('active-09461', 'Active Tropical Punch', '560px', '-7deg', 251), ('active-09382', 'Active Tangerine', '640px', '6deg', 251)],
         [],
         'Le boost pour une journée productive.',
-        '''<p>En 2022 la Caribbean Bottling Company est fière de lancer une nouvelle boisson, résultant d'actives recherches auprès de ses fidèles clients et consommateurs.</p>
+        '''<p>En 2022, la Caribbean Bottling Company a fièrement lancé une nouvelle boisson, fruit de recherches approfondies menées auprès de ses fidèles clients et consommateurs.</p>
 <p>ACTIVE est une boisson isotonique, un remontant qui contient des propriétés hydratantes et qui est fortifiée avec les vitamines et minéraux ci-dessous.</p>''',
         '''<section class="inset panel navy" aria-labelledby="h-min">
   <div class="k" style="color:#FFB25C">Vitamines et minéraux</div><h2 class="h2" id="h-min">Fortifiée pour l'effort.</h2>
@@ -535,7 +535,7 @@ product('active', 'p-active', 'logo-active-white.webp', 396, 120, 'Isotonique ·
 </section>''',
         'Active', "Active, la boisson isotonique de la CBC, fortifiée en vitamines et minéraux. Tropical Punch et Tangerine.",
         more=('Pour tous', 'Hydraté, en santé et actif.', '''<p>Active a pour but, de favoriser l'apport d'eau, de minéraux et de nutriments pour faciliter le remplacement de ce que l'organisme utilise pendant l'effort. Elle facilite la réhydratation tout en contribuant à une bonne assimilation des particules nécessaires pour soutenir l'effort.</p>
-<p>Elle est disponible en deux saveurs (Tropical Punch, Tangerine) et en format 15 oz. C'est un produit destiné aux sportifs comme aux non sportifs et tout un chacun y trouvera le boost nécessaire pour une journée productive.</p>
+<p>Disponible en deux saveurs (Tropical Punch et Tangerine) en format 15 oz. C'est un produit destiné aux sportifs comme aux non sportifs et tout un chacun y trouvera le boost nécessaire pour une journée productive.</p>
 <p><b>ACTIVE vous garde hydraté, en santé et actif !</b></p>''',
               'active-pair.webp', 'Bouteilles Active Tropical Punch et Tangerine'))
 
