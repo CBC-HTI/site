@@ -203,7 +203,7 @@ P['histoire'] = ('Histoire', "Petite histoire de la Caribbean Bottling Company, 
 </section>
 
 {tp('Depuis 1973', 'Une réputation solide en Haïti.', """<p>La Caribbean Bottling Company S.A. (CBC), antérieurement Sada et Debrosse, existe depuis 1973. La CBC s'est forgé une réputation solide en Haïti grâce à l'embouteillage de l'eau sous la marque mondiale Culligan.</p>
-<p>Nous sommes fiers d'être reconnus pour un produit ayant capté la confiance et la fidélité du consommateur Haïtien. En 2015, nous lançons notre projet de diversification de portefeuille de produits en introduisant le jus Frooty. En 2018, le thé glacé Brizz et 2022, l'isotonique Active.</p>""", 'band-culligan-5gal.webp', 'Bonbonne Culligan de 5 gallons', pg='histoire')}
+<p>Nous sommes fiers d'être reconnus pour un produit ayant capté la confiance et la fidélité du consommateur Haïtien. En 2015, nous lançons notre projet de diversification de portefeuille de produits en introduisant le jus Frooty. En 2018, le thé glacé Brizz et 2022, l'isotonique Active.</p>""", 'band-culligan-5gal-full.webp', 'Bonbonne Culligan de 5 gallons', pg='histoire')}
 
 <section class="wrap" aria-label="Nos marques depuis 1973">
   <div class="stag" style="margin-top:0">
