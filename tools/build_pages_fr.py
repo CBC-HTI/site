@@ -300,11 +300,11 @@ P['monde-de-bien-etre'] = ('Monde de bien-être', "À la CBC, nous nous engageon
 TEAM = [  # (photo, name as on cbc.ht, title, interview video id, colour)
     ('gaetan-barrau', 'Gaetan Barrau', 'Président Directeur Général', 'NqqEG5CwD9s', 'var(--navy)'),  # Oct 26: layout 2 (Yann), all 9 together, PDG first
     ('ann-isabel-scott', 'Ann Isabel Scott', 'Vice-Présidente Assurance Qualité, Recherche et Développement', 'SaiRd-8rRdw', 'var(--cul)'),
-    ('tamara-guerin-barrau-v3', 'Tamara Guérin Barrau', 'Vice-Présidente Administration et Finances', 'LFdMkEyK0fQ', 'var(--frooty)'),
+    ('tamara-guerin-barrau-v4', 'Tamara Guérin Barrau', 'Vice-Présidente Administration et Finances', 'LFdMkEyK0fQ', 'var(--frooty)'),
     ('sagine-anglade-rolle', 'Sagine Anglade Rolle', 'Directrice des Ventes et Distribution', '', 'var(--brizz)'),
-    ('balkiss-menuau', 'Balkiss Menuau', 'Vice-Présidente Ressources Humaines', '', 'var(--active)'),
+    ('balkiss-menuau-v2', 'Balkiss Menuau', 'Vice-Présidente Ressources Humaines', '', 'var(--active)'),
     ('kettelyne-joseph', 'Kettelyne Joseph', 'Directrice Comptable', '', 'var(--green)'),
-    ('israel-del-orbe-v2', 'Israël Del Orbe', 'Directeur Technique', '', 'var(--cul)'),
+    ('israel-del-orbe-v3', 'Israël Del Orbe', 'Directeur Technique', '', 'var(--cul)'),
     ('emmanuel-sainvil', 'Emmanuel Sainvil', 'Directeur des Opérations', '', 'var(--frooty)'),
     ('daina-prophete-docteur', 'Daïna Prophète-Docteur', 'Directrice Marketing et Communication', 'jsGvWphvFXo', 'var(--brizz)'),
 ]
@@ -629,7 +629,7 @@ P['offre-d-emploi'] = ("Offre d'emploi", "Les offres d'emploi de la Caribbean Bo
 
 # ---------------------------------------------------------------- MEDIA
 IV = [('gaetan-barrau', 'Gaetan Barrau', 'Président Directeur Général', 'NqqEG5CwD9s'),
-      ('tamara-guerin-barrau-v3', 'Tamara Guérin Barrau', 'Vice-Présidente Administration et Finances', 'LFdMkEyK0fQ'),
+      ('tamara-guerin-barrau-v4', 'Tamara Guérin Barrau', 'Vice-Présidente Administration et Finances', 'LFdMkEyK0fQ'),
       ('ann-isabel-scott', 'Ann Isabel Scott', 'Vice-Présidente Assurance Qualité, Recherche et Développement', 'SaiRd-8rRdw'),
       ('daina-prophete-docteur', 'Daïna Prophète-Docteur', 'Directrice Marketing et Communication', 'jsGvWphvFXo')]
 ivs = ''.join(f'<figure class="ivv"><div class="vid" data-embed="https://www.youtube-nocookie.com/embed/{v}?autoplay=1&amp;rel=0" data-title="Entretien avec {n}"><img class="poster" src="../img/team/{p}.webp" alt="" width="720" height="900" loading="lazy"><button class="play" type="button" aria-label="Lire l\'entretien avec {n}"><span></span></button></div><figcaption><b>{n}</b><span>{t}</span></figcaption></figure>' for p, n, t, v in IV)
