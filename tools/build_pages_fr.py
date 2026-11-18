@@ -299,19 +299,19 @@ P['monde-de-bien-etre'] = ('Monde de bien-être', "À la CBC, nous nous engageon
 # ---------------------------------------------------------------- EQUIPE
 TEAM = [  # (photo, name as on cbc.ht, title, interview video id, colour)
     ('gaetan-barrau', 'Gaetan Barrau', 'Président Directeur Général', 'NqqEG5CwD9s', 'var(--navy)'),  # Oct 26: layout 2 (Yann), all 9 together, PDG first
-    ('israel-del-orbe', 'Israël Del Orbe', 'Directeur Technique', '', 'var(--cul)'),
-    ('tamara-guerin-barrau', 'Tamara Guerin Barrau', 'Vice-Présidente Administration et Finances', 'LFdMkEyK0fQ', 'var(--frooty)'),
+    ('ann-isabel-scott', 'Ann Isabel Scott', 'Vice-Présidente Assurance Qualité, Recherche et Développement', 'SaiRd-8rRdw', 'var(--cul)'),
+    ('tamara-guerin-barrau', 'Tamara Guérin Barrau', 'Vice-Présidente Administration et Finances', 'LFdMkEyK0fQ', 'var(--frooty)'),
     ('sagine-anglade-rolle', 'Sagine Anglade Rolle', 'Directrice des Ventes et Distribution', '', 'var(--brizz)'),
     ('balkiss-menuau', 'Balkiss Menuau', 'Vice-Présidente Ressources Humaines', '', 'var(--active)'),
-    ('ketline-joseph', 'Ketline Joseph', 'Directrice Comptable', '', 'var(--green)'),
-    ('ann-isabel-scott', 'Ann Isabel Scott', 'Vice-Présidente Assurance Qualité, Recherche et Développement', 'SaiRd-8rRdw', 'var(--cul)'),
+    ('ketline-joseph', 'Kettelyne Joseph', 'Directrice Comptable', '', 'var(--green)'),
+    ('israel-del-orbe', 'Israël Del Orbe', 'Directeur Technique', '', 'var(--cul)'),
     ('emmanuel-sainvil', 'Emmanuel Sainvil', 'Directeur des Opérations', '', 'var(--frooty)'),
     ('daina-prophete-docteur', 'Daïna Prophète-Docteur', 'Directrice Marketing et Communication', 'jsGvWphvFXo', 'var(--brizz)'),
 ]
 team_html = ''.join(
     f'<figure style="--c:{c}"><div class="ph"><img src="../img/team/{p}.webp" alt="{n}" width="720" height="900" loading="lazy"></div>'
     f'<figcaption><b>{n}</b><span>{t}</span>' +
-    (f'<a href="https://www.youtube.com/watch?v={v}" target="_blank" rel="noopener">Voir l\'entretien</a>' if v else '') +
+    # Nov 18 (Tamara): no interview links on the team page (not everyone has one)
     '</figcaption></figure>' for p, n, t, v, c in TEAM)
 P['notre-equipe'] = ('Notre équipe', "La direction de la Caribbean Bottling Company.", f'''
 <section class="wrap phero">
@@ -346,12 +346,12 @@ P['controle-de-qualite'] = ('Contrôle de qualité', "Les plus hauts standards d
 <section class="made-band"><p>Nous travaillons à ce que le concept «&nbsp;<span>Made in Haiti</span>&nbsp;» devienne symbole de qualité dans l'esprit des Haïtiens et à travers le monde.</p></section>
 
 {tp('Notre politique', 'Politique Qualité et Sécurité des Denrées Alimentaires', """<p>Caribbean Bottling Company (CBC) S.A. est une entreprise haïtienne qui fabrique et commercialise de l'eau traitée et des boissons aromatisées depuis plus de 50 ans. Soucieux de satisfaire et de dépasser les attentes de nos clients et parties intéressées, nous restons à l'écoute de leurs besoins et leur offrons des boissons saines, en intégrant le management de la qualité et de la sécurité alimentaire au cœur de notre stratégie. La CBC est certifiée ISO 9001 et travaille à obtenir la certification ISO 22000, dont 60&nbsp;% des exigences sont déjà remplies.</p>
-<p>Nous nous engageons donc à la bonne mise en œuvre et à l'amélioration continue de notre Système de Management de la Qualité et de la Sécurité des Denrées Alimentaires qui est constamment révisé et évalué sur la base d'indicateurs de performance afin d'en assurer l'efficacité.</p>""", '', '', hid='h-pol')}
+<p>Nous nous engageons donc à la bonne mise en œuvre et à l'amélioration continue de notre Système de Management de la Qualité et de la Sécurité des Denrées Alimentaires qui est constamment monitoré et évalué sur la base d'indicateurs de performance afin d'en assurer l'efficacité.</p>""", '', '', hid='h-pol')}
 {nxt('communaute', 'Communauté', 'var(--green)')}
 ''')
 
 # ---------------------------------------------------------------- COMMUNAUTE
-P['communaute'] = ('Communauté', "CBC emploie plus de 500 personnes et génère plus de 3 000 emplois indirects.", f'''
+P['communaute'] = ('Communauté', "CBC emploie plus de 600 personnes et génère plus de 3 000 emplois indirects.", f'''
 <section class="wrap phero">
   {crumb('CBC', 'histoire', 'Communauté')}
   <h1>Gagner sa vie de manière <span class="g">durable et digne.</span></h1>
@@ -360,10 +360,10 @@ P['communaute'] = ('Communauté', "CBC emploie plus de 500 personnes et génère
 <section class="inset panel green" aria-labelledby="h-emp">
   <div class="ed">
     <div><div class="k" style="color:#C9F0D8">Création d'emploi</div><h2 class="h2" id="h-emp" style="font-size:clamp(34px,3.4vw,52px)">L'impact positif de notre entreprise.</h2></div>
-    <p class="muted" style="font-size:19px">À la CBC, nous sommes témoins de l'impact positif de notre entreprise sur la communauté. La compagnie permet à beaucoup de gens de gagner leur vie de manière durable et digne. CBC emploie plus de 500 personnes et génère plus de 3 000 emplois indirects grâce à son réseau de distribution.</p>
+    <p class="muted" style="font-size:19px">À la CBC, nous sommes témoins de l'impact positif de notre entreprise sur la communauté. La compagnie permet à beaucoup de gens de gagner leur vie de manière durable et digne. CBC emploie plus de 600 personnes et génère plus de 3 000 emplois indirects grâce à son réseau de distribution.</p>
   </div>
   <div class="figs2">
-    <div><b data-n="500" data-s="+">500+</b><span>personnes employées par la CBC</span></div>
+    <div><b data-n="600" data-s="+">600+</b><span>personnes employées par la CBC</span></div>
     <div><b data-n="3000" data-s="+">3 000+</b><span>emplois indirects grâce à notre réseau de distribution</span></div>
   </div>
 </section>
@@ -541,11 +541,11 @@ product('active', 'p-active', 'logo-active-white.webp', 396, 120, 'Isotonique ·
 
 # ---------------------------------------------------------------- TEMOIGNAGES
 Q = [
-    ("<span lang=\"ht\">Tout bagay ap bien mache. M renmen CBC anpil. Li pèmèt mwen pran swen fanmi'm. Tout moun CBC respekte moun. Mwen la depi 2005 pèson poko fè'm anyen ki deranje'm.</span>", 'Manouchka Dermosier', '19 ans à la CBC', 'var(--green)', ''),
+    ("<span lang=\"ht\">Tout bagay ap bien mache. M renmen CBC anpil. Li pèmèt mwen pran swen fanmi'm. Tout moun CBC respekte moun. Mwen la depi 2005 pèson poko fè'm anyen ki deranje'm.</span>", 'Manouchka Dermosier', '21 ans à la CBC', 'var(--green)', 'testi-manouchka-dermosier'),
     ("La CBC se distingue par l'importance qu'elle accorde à la famille et à l'équilibre entre la vie professionnelle et la vie personnelle. Je suis à la CBC depuis 7 ans ; je m'y sens motivée et valorisée. La culture conviviale crée un climat de confiance où l'on se sent engagé à donner le meilleur de nous-mêmes pour avancer ensemble. La CBC me permet ainsi de m'épanouir pleinement, tant sur le plan professionnel que personnel.", 'Daïna Prophète-Docteur', 'Directrice Marketing et Communication', 'var(--cul)', 'daina-prophete-docteur'),
-    ("À la CBC j'ai eu l'opportunité de pousser mes limites professionnelles, d'apprendre de nouvelles choses sous la supervision de mes supérieurs hiérarchiques chevronnés et qualifiés, avec l'accompagnement des collègues géniaux. Comme nous le disons souvent, la CBC n'est pas seulement une compagnie mais une belle et grande famille dont je suis fière de faire partie.", 'Stéphanie Mathurin', '5 ans à la CBC', 'var(--frooty)', ''),
+    ("À la CBC j'ai eu l'opportunité de pousser mes limites professionnelles, d'apprendre de nouvelles choses sous la supervision de mes supérieurs hiérarchiques chevronnés et qualifiés, avec l'accompagnement des collègues géniaux. Comme nous le disons souvent, la CBC n'est pas seulement une compagnie mais une belle et grande famille dont je suis fière de faire partie.", 'Stéphanie Mathurin', '5 ans à la CBC', 'var(--frooty)', 'testi-stephanie-mathurin'),
     ("Bientôt un an déjà que j'ai rejoint la Caribbean Bottling Company, et je suis ravie de faire partie de cette grande famille. Dès mes débuts, j'ai été accueillie dans un environnement de travail positif, motivant et collaboratif, où l'esprit d'équipe et le respect sont des valeurs vécues au quotidien.", 'Guiliani Di Antonella Bruno', 'Coordonnatrice Marketing et Communication', 'var(--active)', ''),
-    ("En tenant compte de mes expériences à la CBC, je peux dire que la CBC est une compagnie innovatrice qui améliore ses processus et ses produits pour mieux servir les clients.", 'Dieunathan Augustin', '16 ans à la CBC', 'var(--green)', ''),
+    ("En tenant compte de mes expériences à la CBC, je peux dire que la CBC est une compagnie innovatrice qui améliore ses processus et ses produits pour mieux servir les clients.", 'Dieunathan Augustin', '16 ans à la CBC', 'var(--green)', 'testi-dieunathan-augustin'),
 ]
 # Nov 11 (Daina): her testimonial uses her photo from the team page; others get photos when she sends them
 tq = ''.join(f'<figure style="--c:{c}"><div class="qm" aria-hidden="true">«</div><blockquote>{t}</blockquote><figcaption>' + (f'<img class="av" src="../img/team/{ph}.webp" alt="" width="64" height="64" loading="lazy">' if ph else '<i></i>') + f'<div><b>{n}</b><span>{r}</span></div></figcaption></figure>' for t, n, r, c, ph in Q)
@@ -620,8 +620,8 @@ P['offre-d-emploi'] = ("Offre d'emploi", "Les offres d'emploi de la Caribbean Bo
   <div class="split">
     <div class="rph" style="aspect-ratio:16/10"><img src="../img/line-production-2.webp" alt="Ligne de production de jus Frooty à la CBC" width="1012" height="570" loading="lazy"></div>
     <div><div class="k" style="color:var(--green)">Rejoindre l'équipe</div>
-      <h2 class="h2" id="h-team"><span data-n="500" data-s="+">500+</span> personnes.</h2>
-      <p class="muted" style="margin-top:22px;font-size:18px">CBC emploie plus de 500 personnes et génère plus de 3 000 emplois indirects grâce à son réseau de distribution.</p></div>
+      <h2 class="h2" id="h-team"><span data-n="600" data-s="+">600+</span> personnes.</h2>
+      <p class="muted" style="margin-top:22px;font-size:18px">CBC emploie plus de 600 personnes et génère plus de 3 000 emplois indirects grâce à son réseau de distribution.</p></div>
   </div>
 </section>
 {nxt('temoignages', 'Témoignages', 'var(--brizz)', 'var(--brizz-ink)')}
@@ -629,7 +629,7 @@ P['offre-d-emploi'] = ("Offre d'emploi", "Les offres d'emploi de la Caribbean Bo
 
 # ---------------------------------------------------------------- MEDIA
 IV = [('gaetan-barrau', 'Gaetan Barrau', 'Président Directeur Général', 'NqqEG5CwD9s'),
-      ('tamara-guerin-barrau', 'Tamara Guerin Barrau', 'Vice-Présidente Administration et Finances', 'LFdMkEyK0fQ'),
+      ('tamara-guerin-barrau', 'Tamara Guérin Barrau', 'Vice-Présidente Administration et Finances', 'LFdMkEyK0fQ'),
       ('ann-isabel-scott', 'Ann Isabel Scott', 'Vice-Présidente Assurance Qualité, Recherche et Développement', 'SaiRd-8rRdw'),
       ('daina-prophete-docteur', 'Daïna Prophète-Docteur', 'Directrice Marketing et Communication', 'jsGvWphvFXo')]
 ivs = ''.join(f'<figure class="ivv"><div class="vid" data-embed="https://www.youtube-nocookie.com/embed/{v}?autoplay=1&amp;rel=0" data-title="Entretien avec {n}"><img class="poster" src="../img/team/{p}.webp" alt="" width="720" height="900" loading="lazy"><button class="play" type="button" aria-label="Lire l\'entretien avec {n}"><span></span></button></div><figcaption><b>{n}</b><span>{t}</span></figcaption></figure>' for p, n, t, v in IV)
@@ -737,7 +737,7 @@ P['cbc'] = ('La CBC', "La Caribbean Bottling Company : histoire, vision et missi
     ('monde-de-bien-etre', 'Monde de bien-être', 'hub-bien-etre.webp', 'Une mentalité qui se reflète dans notre culture et nos produits.'),
     ('notre-equipe', 'Notre équipe', 'hub-equipe.webp', 'Équipe de direction.'),
     ('controle-de-qualite', 'Contrôle de qualité', 'hub-qualite.webp', 'IBWA et AFAQ ISO 9001.'),
-    ('communaute', 'Communauté', 'hub-communaute.webp', 'Plus de 500 employés et 3 000 emplois indirects.'),
+    ('communaute', 'Communauté', 'hub-communaute.webp', 'Plus de 600 employés et 3 000 emplois indirects.'),
 ])}
 </section>
 ''')
@@ -758,7 +758,7 @@ P['produits'] = ('Nos produits', "Les marques de la Caribbean Bottling Company :
 P['travailler-a-la-cbc'] = ('Travailler à la CBC', "Travailler à la Caribbean Bottling Company : témoignages et offres d'emploi.", f'''
 <section class="wrap phero">
   <h1>Travailler <span class="g">à la CBC.</span></h1>
-  <p class="lead">CBC emploie plus de 500 personnes et génère plus de 3 000 emplois indirects grâce à son réseau de distribution.</p>
+  <p class="lead">CBC emploie plus de 600 personnes et génère plus de 3 000 emplois indirects grâce à son réseau de distribution.</p>
 </section>
 <section class="wrap" style="padding-bottom:var(--sec)" aria-label="Pages">
 {ov_cards([

@@ -23,7 +23,7 @@ KEEP = {'Menu', 'Culligan', 'Brizz', 'Frooty', 'Active', 'CBC', 'IBWA', 'AFAQ IS
         'Active Tangerine', '20 oz', '15 oz', '1.5 L', 'A', 'B12', 'B1, B3, B6, B12', 'Ans', 'oz',
         'Angle Rue Culligan et Santo 17', '#5, Route de Meyotte, Peguy-Ville', 'Pétion-Ville, Haïti', '· Angle Rue Culligan et Santo 17, Croix-des-Bouquets ·',
         'info@cbc.ht', 'marketing@cbc.ht', 'ressourceshumaines@cbc.ht', 'www.cbc.ht', '© 2026 Caribbean Bottling Company S.A.',
-        'Gaetan Barrau', 'Israël Del Orbe', 'Tamara Guerin Barrau', 'Sagine Anglade Rolle', 'Balkiss Menuau', 'Ketline Joseph', 'Ann Isabel Scott',
+        'Gaetan Barrau', 'Israël Del Orbe', 'Tamara Guérin Barrau', 'Sagine Anglade Rolle', 'Balkiss Menuau', 'Kettelyne Joseph', 'Ann Isabel Scott',
         'Emmanuel Sainvil', 'Daïna Prophète-Docteur', 'Manouchka Dermosier', 'Stéphanie Mathurin', 'Guiliani Di Antonella Bruno',
         'Dieunathan Augustin', 'Marie Emmanuelle Lahens'}
 
