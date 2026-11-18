@@ -303,7 +303,7 @@ TEAM = [  # (photo, name as on cbc.ht, title, interview video id, colour)
     ('tamara-guerin-barrau', 'Tamara Guérin Barrau', 'Vice-Présidente Administration et Finances', 'LFdMkEyK0fQ', 'var(--frooty)'),
     ('sagine-anglade-rolle', 'Sagine Anglade Rolle', 'Directrice des Ventes et Distribution', '', 'var(--brizz)'),
     ('balkiss-menuau', 'Balkiss Menuau', 'Vice-Présidente Ressources Humaines', '', 'var(--active)'),
-    ('ketline-joseph', 'Kettelyne Joseph', 'Directrice Comptable', '', 'var(--green)'),
+    ('kettelyne-joseph', 'Kettelyne Joseph', 'Directrice Comptable', '', 'var(--green)'),
     ('israel-del-orbe', 'Israël Del Orbe', 'Directeur Technique', '', 'var(--cul)'),
     ('emmanuel-sainvil', 'Emmanuel Sainvil', 'Directeur des Opérations', '', 'var(--frooty)'),
     ('daina-prophete-docteur', 'Daïna Prophète-Docteur', 'Directrice Marketing et Communication', 'jsGvWphvFXo', 'var(--brizz)'),
@@ -737,7 +737,7 @@ P['cbc'] = ('La CBC', "La Caribbean Bottling Company : histoire, vision et missi
     ('monde-de-bien-etre', 'Monde de bien-être', 'hub-bien-etre.webp', 'Une mentalité qui se reflète dans notre culture et nos produits.'),
     ('notre-equipe', 'Notre équipe', 'hub-equipe.webp', 'Équipe de direction.'),
     ('controle-de-qualite', 'Contrôle de qualité', 'hub-qualite.webp', 'IBWA et AFAQ ISO 9001.'),
-    ('communaute', 'Communauté', 'hub-communaute.webp', 'Plus de 600 employés et 3 000 emplois indirects.'),
+    ('communaute', 'Communauté', 'hub-communaute-v2.webp', 'Plus de 600 employés et 3 000 emplois indirects.'),
 ])}
 </section>
 ''')
