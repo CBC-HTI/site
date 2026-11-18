@@ -513,8 +513,8 @@ product('frooty', 'p-frooty', 'logo-frooty.webp', 422, 160, 'Jus · depuis 2015'
   </div>
 </section>''',
         'Frooty', "Frooty, la boisson à saveur de fruits de la CBC, avec des vitamines ajoutées. Cinq saveurs. Se Gou Fwi A Menm!",
-        more=('Cinq saveurs', "Préparé avec de l'eau purifiée.", '''<p>Le jus Frooty est préparé avec de l'eau traitée et purifiée et débarrassée de toutes bactéries grâce à un traitement ultraviolet.</p>
-<p>Elle est disponible en cinq saveurs (Citrus Punch, Goyave Ananas, Pomme Rouge, Punch Tropical, Raisin) et en format 15 oz. Frooty est une boisson qui excite le palais… <span lang="ht">Se Gou Fwi A Menm!</span></p>''',
+        more=('Cinq saveurs', "Préparé selon les plus hauts standards de qualité.", '''<p>Le jus Frooty est préparé selon les normes de qualité les plus rigoureuses, avec une eau traitée, purifiée et exempte de toute bactérie grâce à un traitement par ultraviolets.</p>
+<p>Disponible en cinq saveurs (Citrus Punch, Goyave Ananas, Pomme Rouge, Punch Tropical, Raisin) en format 15 oz. Frooty est une boisson qui excite le palais… <span lang="ht">Se Gou Fwi A Menm!</span></p>''',
               'shelf-frooty.webp', 'Bouteille de Frooty'))
 
 product('active', 'p-active', 'logo-active-white.webp', 396, 120, 'Isotonique · depuis 2022', 'Hydraté, en santé et actif&nbsp;!', '',
