@@ -304,7 +304,7 @@ TEAM = [  # (photo, name as on cbc.ht, title, interview video id, colour)
     ('sagine-anglade-rolle', 'Sagine Anglade Rolle', 'Directrice des Ventes et Distribution', '', 'var(--brizz)'),
     ('balkiss-menuau', 'Balkiss Menuau', 'Vice-Présidente Ressources Humaines', '', 'var(--active)'),
     ('kettelyne-joseph', 'Kettelyne Joseph', 'Directrice Comptable', '', 'var(--green)'),
-    ('israel-del-orbe', 'Israël Del Orbe', 'Directeur Technique', '', 'var(--cul)'),
+    ('israel-del-orbe-v2', 'Israël Del Orbe', 'Directeur Technique', '', 'var(--cul)'),
     ('emmanuel-sainvil', 'Emmanuel Sainvil', 'Directeur des Opérations', '', 'var(--frooty)'),
     ('daina-prophete-docteur', 'Daïna Prophète-Docteur', 'Directrice Marketing et Communication', 'jsGvWphvFXo', 'var(--brizz)'),
 ]
