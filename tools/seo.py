@@ -115,7 +115,7 @@ def head_block(lang, s, html):
             'legalName': 'Caribbean Bottling Company S.A.', 'alternateName': 'CBC', 'url': BASE + '/',
             'logo': BASE + '/img/icons/icon-512.png', 'foundingDate': '1973', 'email': 'info@cbc.ht',
             'telephone': ['+509 3702-1701', '+509 3701-1704'],
-            'address': {'@type': 'PostalAddress', 'streetAddress': '2, Rue Culligan, Santo 17', 'addressLocality': 'Croix-des-Bouquets', 'addressCountry': 'HT'},
+            'address': {'@type': 'PostalAddress', 'streetAddress': 'Angle Rue Culligan et Santo 17', 'addressLocality': 'Croix-des-Bouquets', 'addressCountry': 'HT'},
             'brand': [{'@type': 'Brand', 'name': n} for n in ('Culligan', 'Brizz', 'Frooty', 'Active')],
             'sameAs': ['https://www.youtube.com/channel/UCh5tGLdWnLr0PYVb_5qY3xg'],
         }

@@ -84,7 +84,7 @@ def footer(R):
   <div class="wrap ft">
     <div><img class="logo" src="{R}img/cbc-logo-white.svg" alt="Caribbean Bottling Company" width="108" height="64" loading="lazy"><p class="big">Un «&nbsp;Monde de bien-être&nbsp;».</p>
       <div class="ft-soc">{''.join(f'<div><span>{t}</span>' + ''.join(f'<a href="{u}" target="_blank" rel="noopener" aria-label="{t} sur {n} (nouvel onglet)">{SOC_SVG[n]}</a>' for n, u in SOCIAL[k]) + '</div>' for k, t in [('cbc','CBC'),('culligan','Culligan'),('brizz','Brizz'),('frooty','Frooty'),('active','Active')])}</div></div>
-    <div><h4>Adresses</h4><p>2, Rue Culligan, Santo 17<br>Croix-des-Bouquets, Haïti</p><p style="margin-top:12px">#5, Route de Meyotte, Peguy-Ville 26<br>(à côté de l'Église Divine Miséricorde)</p></div>
+    <div><h4>Adresses</h4><p>Angle Rue Culligan et Santo 17<br>Croix-des-Bouquets, Haïti</p><p style="margin-top:12px">#5, Route de Meyotte, Peguy-Ville<br>Pétion-Ville, Haïti<br>(à côté de l'Église Divine Miséricorde)</p></div>
     <div><h4>Téléphones</h4><ul><li><a href="tel:+50937021701">+509 3702-1701</a></li><li><a href="tel:+50937011704">+509 3701-1704</a></li></ul>
       <h4 style="margin-top:26px">Courriel</h4><ul><li><a href="mailto:info@cbc.ht">info@cbc.ht</a></li><li><a href="mailto:marketing@cbc.ht">marketing@cbc.ht</a></li><li><a href="mailto:ressourceshumaines@cbc.ht">ressourceshumaines@cbc.ht</a></li></ul></div>
     <div><h4><a href="{R}cbc/">À propos</a></h4><ul><li><a href="{R}histoire/">Histoire</a></li><li><a href="{R}vision-et-mission/">Vision et mission</a></li><li><a href="{R}monde-de-bien-etre/">Monde de bien-être</a></li><li><a href="{R}notre-equipe/">Notre équipe</a></li><li><a href="{R}controle-de-qualite/">Contrôle de qualité</a></li><li><a href="{R}communaute/">Communauté</a></li></ul>
@@ -203,7 +203,7 @@ P['histoire'] = ('Histoire', "Petite histoire de la Caribbean Bottling Company, 
 </section>
 
 {tp('Depuis 1973', 'Une réputation solide en Haïti.', """<p>La Caribbean Bottling Company S.A. (CBC), antérieurement Sada et Debrosse, existe depuis 1973. La CBC s'est forgé une réputation solide en Haïti grâce à l'embouteillage de l'eau sous la marque mondiale Culligan.</p>
-<p>Nous sommes fiers d'être reconnus pour un produit ayant capté la confiance et la fidélité du consommateur Haïtien. En 2015, nous lançons notre projet de diversification de portefeuille de produits en introduisant le jus Frooty. En 2018, le thé glacé Brizz et 2022, l'isotonique Active.</p>""", 'band-frooty.webp', "Bouteilles de jus Frooty", 'band-culligan-5gal.webp', 'Bonbonne Culligan de 5 gallons', pg='histoire')}
+<p>Nous sommes fiers d'être reconnus pour un produit ayant capté la confiance et la fidélité du consommateur Haïtien. En 2015, nous lançons notre projet de diversification de portefeuille de produits en introduisant le jus Frooty. En 2018, le thé glacé Brizz et 2022, l'isotonique Active.</p>""", 'band-culligan-5gal.webp', 'Bonbonne Culligan de 5 gallons', pg='histoire')}
 
 <section class="wrap" aria-label="Nos marques depuis 1973">
   <div class="stag" style="margin-top:0">
@@ -211,13 +211,12 @@ P['histoire'] = ('Histoire', "Petite histoire de la Caribbean Bottling Company, 
     <div class="st"><div class="tx"><div class="y">2015</div><div class="w">Frooty</div></div><div class="pic"><img src="../img/frooty-04323.webp" alt="Jus Frooty" loading="lazy"></div></div>
     <div class="st"><div class="tx"><div class="y">2018</div><div class="w">Brizz</div></div><div class="pic"><img src="../img/brizz-04319.webp" alt="Thé glacé Brizz" loading="lazy"></div></div>
     <div class="st"><div class="tx"><div class="y">2022</div><div class="w">Active</div></div><div class="pic"><img src="../img/active-09382.webp" alt="Active" loading="lazy"></div></div>
-    <div class="st"><div class="tx"><div class="y">2026</div><div class="w">Culligan</div></div><div class="pic"><img src="../img/culligan-04299.webp" alt="Bouteille Culligan transparente" loading="lazy"></div></div>
   </div>
 </section>
 
 {tp('Notre futur', 'Et le meilleur reste à venir', """<p>Nos projets d'avenir dans notre « Monde de Bien-Être » prennent en compte la satisfaction continue de nos consommateurs, nos collaborateurs, nos parties prenantes et notre communauté. Notre vision est d'aspirer à un monde de bien-être.</p>
-<p>Nos plans d'expansion visent à développer chez nos employés de nouvelles capacités qui leur permettront de grandir à la CBC.</p>
-<p>Toutes les parties prenantes continueront à bénéficier de marques solides et d'un système de distribution fiable. Tout au long de notre expansion, nous établirons des partenariats avec des organismes afin de contribuer davantage au développement de la communauté.</p>
+<p>Nos plans d'expansion prévoient de passer d'une énergie 100 % fossile à un mix énergétique composé de 80 % d'énergie solaire et de 20 % d'énergie fossile. Nous comptons également accroître notre capacité de production et diversifier nos marques, tout en explorant des moyens innovants de desservir les marchés à l'étranger. Cette expansion est conçue de manière holistique : les membres de notre équipe sont pleinement impliqués dans la croissance de l'entreprise et se voient offrir des opportunités de grandir avec la CBC.</p>
+<p>Toutes les parties prenantes continueront à bénéficier de marques solides et d'un système de distribution fiable.</p>
 <p><b>Nous sommes reconnaissants envers nos consommateurs, clients et partenaires pour leur confiance, leur soutien et collaboration continus. Nous sommes très fiers du travail que nous avons accompli. Et le meilleur reste à venir.</b></p>""", 'team-courtyard.webp', "L'équipe de direction de la CBC", 'line-production-2.webp', 'Ligne de production de jus Frooty', rev=True, pg='histoire')}
 {nxt('vision-et-mission', 'Vision et mission', 'var(--green)')}
 ''')
@@ -269,7 +268,7 @@ P['monde-de-bien-etre'] = ('Monde de bien-être', "À la CBC, nous nous engageon
 </section>
 
 {tp('Notre engagement', 'Une mentalité, une culture.', """<p>À la CBC, nous nous engageons à promouvoir un « Monde de Bien-Être ». Cette mentalité se reflète dans notre culture d'entreprise ainsi que dans la conception de nos produits sains.</p>
-<p>Dans notre « Monde de Bien-Être » nous respectons des pratiques écologiques et durables, telles que le recyclage.</p>
+<p>Dans notre « Monde de Bien-Être » nous respectons des pratiques écologiques et durables, telles que le recyclage et notre projet solaire.</p>
 <p><b>Avec assurance, nous affirmons que « Monde de Bien-Être » assoit notre conviction que nous faisons la différence et contribuons au développement du pays.</b></p>""", 'team-garden.webp', "L'équipe de direction de la CBC", 'band-brizz.webp', 'Bouteille de thé glacé Brizz')}
 
 
@@ -282,7 +281,7 @@ P['monde-de-bien-etre'] = ('Monde de bien-être', "À la CBC, nous nous engageon
       <li>La satisfaction continue de nos consommateurs.</li>
       <li>Les boissons de qualité.</li>
       <li>Un système de distribution fiable.</li>
-      <li>Une chaîne d'approvisionnement durable utilisant 35&nbsp;% moins de plastique et d'énergie.</li>
+      <li>Une chaîne d'approvisionnement durable utilisant 35&nbsp;% moins de plastique, et une énergie qui viendra en majorité du solaire.</li>
       <li>Le développement de la communauté.</li>
     </ol>
   </div>
@@ -346,7 +345,7 @@ P['controle-de-qualite'] = ('Contrôle de qualité', "Les plus hauts standards d
 
 <section class="made-band"><p>Nous travaillons à ce que le concept «&nbsp;<span>Made in Haiti</span>&nbsp;» devienne symbole de qualité dans l'esprit des Haïtiens et à travers le monde.</p></section>
 
-{tp('Notre politique', 'Politique Qualité et Sécurité des Denrées Alimentaires', """<p>Caribbean Bottling Company (CBC) S.A. est une entreprise haïtienne qui fabrique et commercialise de l'eau traitée et des boissons aromatisées depuis plus de 50 ans. Soucieux de satisfaire et de dépasser les attentes de nos clients et parties intéressées, nous restons à l'écoute de leurs besoins et leur offrons des boissons saines, en intégrant le management de la qualité et de la sécurité alimentaire (ISO 9001 et ISO 22000) au cœur de notre stratégie.</p>
+{tp('Notre politique', 'Politique Qualité et Sécurité des Denrées Alimentaires', """<p>Caribbean Bottling Company (CBC) S.A. est une entreprise haïtienne qui fabrique et commercialise de l'eau traitée et des boissons aromatisées depuis plus de 50 ans. Soucieux de satisfaire et de dépasser les attentes de nos clients et parties intéressées, nous restons à l'écoute de leurs besoins et leur offrons des boissons saines, en intégrant le management de la qualité et de la sécurité alimentaire au cœur de notre stratégie. La CBC est certifiée ISO 9001 et travaille à obtenir la certification ISO 22000, dont 60&nbsp;% des exigences sont déjà remplies.</p>
 <p>Nous nous engageons donc à la bonne mise en œuvre et à l'amélioration continue de notre Système de Management de la Qualité et de la Sécurité des Denrées Alimentaires qui est constamment révisé et évalué sur la base d'indicateurs de performance afin d'en assurer l'efficacité.</p>""", '', '', hid='h-pol')}
 {nxt('communaute', 'Communauté', 'var(--green)')}
 ''')
@@ -464,26 +463,29 @@ def product(key, cls, logo, lw, lh, kicker, h1, h1lang, lead, meta, btl, specs, 
 ''')
 
 
-CUL_P1 = """<p>En 1973, Sada et Debrosse, devenue plus tard Caribbean Bottling Company S.A. (CBC), est la première société en dehors des États-Unis ayant reçu la licence pour embouteiller de l'eau sous le label Culligan. La franchise accordée à la CBC permet de distribuer l'eau de Culligan, un leader mondial dans le traitement de l'eau.</p>
-<p>Depuis plus de 50 ans, Culligan est et demeure la meilleure eau. Pure et Simple. Nous embouteillons l'eau Culligan pour toutes occasions de consommations : 20 oz., 1.5L et 5 gallons.</p>"""
+CUL_P1 = """<p>En 1973, Sada et Debrosse, devenue plus tard Caribbean Bottling Company S.A. (CBC), est la première société en dehors des États-Unis ayant reçu la licence pour embouteiller de l'eau sous le label Culligan, leader mondial dans le traitement de l'eau.</p>
+<p>Depuis plus de 50 ans, Culligan est et demeure la meilleure eau. Pure et Simple. Nous embouteillons l'eau Culligan pour toutes occasions de consommations : en format 20 oz., 1.5 L et 5 gallons.</p>"""
 CUL_P2 = """<p>L'eau Culligan est une eau purifiée qui provient de la nappe phréatique profonde et qui subit un traitement par osmose inverse. Ce traitement est effectué par des systèmes de filtration Culligan de haute qualité qui permettent d'enlever 99% des matières en suspension et ozonée pour prévenir tout risque de contamination microbienne.</p>
 <p>L'eau Culligan suit les règlements et standards de IBWA (International Bottled Water Association) et de l'OMS (Organisation Mondiale de la Santé).</p>"""
 product('culligan', 'p-cul', 'logo-culligan-white.webp', 530, 160, 'Eau purifiée · depuis 1973', 'Pure et Simple.', '',
-        "Depuis plus de 50 ans, Culligan est et demeure la meilleure eau.", ['20 oz', '1.5L', '5 gallons'],
-        [('culligan-04367', 'Bonbonne Culligan de 5 gallons', '640px', '-3deg', 463), ('culligan-04208', 'Bouteille Culligan de 1.5L', '430px', '0deg', 262), ('culligan-04299', 'Bouteille Culligan de 20 oz', '310px', '6deg', 263)],
+        "Depuis plus de 50 ans, Culligan est et demeure la meilleure eau.", ['20 oz', '1.5 L', '5 gallons'],
+        [('culligan-04367', 'Bonbonne Culligan de 5 gallons', '640px', '-3deg', 463), ('culligan-04208', 'Bouteille Culligan de 1.5 L', '430px', '0deg', 262), ('culligan-04299', 'Bouteille Culligan de 20 oz', '310px', '6deg', 263)],
         [('Conservation', "Gardez dans un endroit sec à l'abri du soleil. À consommer de préférence dans les 12 mois suivant la date de production inscrite sur la bouteille.")],
         'La meilleure eau, depuis 1973.', CUL_P1,
         '''<section class="inset panel navy" aria-labelledby="h-steps">
   <div class="k" style="color:#8FC3FF">Du sous-sol à la bouteille</div><h2 class="h2" id="h-steps">Comment l'eau Culligan est purifiée.</h2>
-  <div class="steps">
-    <div><b>Nappe phréatique profonde</b><span>L'eau Culligan provient de la nappe phréatique profonde.</span></div>
-    <div><b>Osmose inverse</b><span>Effectuée par des systèmes de filtration Culligan de haute qualité.</span></div>
-    <div><b>99&nbsp;%</b><span>des matières en suspension enlevées.</span></div>
-    <div><b>Ozonée</b><span>Pour prévenir tout risque de contamination microbienne.</span></div>
+  <div class="steps s7">
+    <div><b>Nappe phréatique</b><span>L'eau Culligan provient de la nappe phréatique profonde.</span></div>
+    <div><b>Filtres à sable</b><span>Retiennent les particules et les impuretés.</span></div>
+    <div><b>Filtres à charbon</b><span>Retirent le chlore, les odeurs et les goûts indésirables.</span></div>
+    <div><b>Injection antiscalant</b><span>Empêche le calcaire de se déposer sur les membranes.</span></div>
+    <div><b>Osmose inverse</b><span>Enlève 99&nbsp;% des matières en suspension.</span></div>
+    <div><b>Ultra violet</b><span>La lumière UV élimine les bactéries et les virus.</span></div>
+    <div><b>Ozonation</b><span>Pour prévenir tout risque de contamination microbienne.</span></div>
   </div>
 </section>''',
-        'Culligan', "L'eau Culligan, embouteillée en Haïti par la CBC depuis 1973. Pure et Simple. 20 oz, 1.5L et 5 gallons.",
-        more=('Purification', 'Une eau purifiée en profondeur.', CUL_P2, 'band-culligan.webp', 'Bouteille Culligan de 1.5L'))
+        'Culligan', "L'eau Culligan, embouteillée en Haïti par la CBC depuis 1973. Pure et Simple. 20 oz, 1.5 L et 5 gallons.",
+        more=('Purification', 'Une eau purifiée qui respecte les standards de qualité.', CUL_P2, 'band-culligan.webp', 'Bouteille Culligan de 1.5 L'))
 
 product('brizz', 'p-brizz', 'logo-brizz.webp', 372, 200, 'Thé glacé · depuis 2018', 'Rafrechi lespriw ak yon te glase Brizz.', 'ht',
         "La détente dont vous avez besoin dans votre journée.", ['Mangue', 'Vitamine C', '15 oz'],
@@ -690,7 +692,7 @@ P['contact'] = ('Contactez-nous', "Contactez la Caribbean Bottling Company : adr
   <div class="cgrid">
     <div class="dense ct">
       <div class="full tel"><h2>Téléphones</h2><ul><li><a href="tel:+50937021701">+509 3702-1701</a></li><li><a href="tel:+50937011704">+509 3701-1704</a></li></ul></div>
-      <div class="full adr"><h2>Adresses</h2><div class="adr2"><div><p class="a">2, Rue Culligan, Santo 17<br>Croix-des-Bouquets, Haïti</p><p class="it"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=18.5994389,-72.2555957" target="_blank" rel="noopener">Itinéraire</a></p></div><div><p class="a">#5, Route de Meyotte, Peguy-Ville 26</p><p class="sm">(à côté de l'Église Divine Miséricorde)</p></div></div></div>
+      <div class="full adr"><h2>Adresses</h2><div class="adr2"><div><p class="a">Angle Rue Culligan et Santo 17<br>Croix-des-Bouquets, Haïti</p><p class="it"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=18.5994389,-72.2555957" target="_blank" rel="noopener">Itinéraire</a></p></div><div><p class="a">#5, Route de Meyotte, Peguy-Ville<br>Pétion-Ville, Haïti</p><p class="sm">(à côté de l'Église Divine Miséricorde)</p></div></div></div>
       <div><h2>Courriel</h2><ul><li><a href="mailto:info@cbc.ht">info@cbc.ht</a></li><li><a href="mailto:marketing@cbc.ht">marketing@cbc.ht</a></li><li><a href="mailto:ressourceshumaines@cbc.ht">ressourceshumaines@cbc.ht</a></li></ul></div>
       <div><h2>Site internet</h2><p>www.cbc.ht</p></div>
     </div>
@@ -711,8 +713,8 @@ P['contact'] = ('Contactez-nous', "Contactez la Caribbean Bottling Company : adr
 
 <!-- Oct 27 (Yann): map with a pin on the main site (Santo 17). Coordinates from Google Places "Caribbean Bottling Company", Santo 17, Croix-des-Bouquets -->
 <section class="wrap ct-map" aria-label="Carte">
-  <div class="mapbox"><iframe src="https://maps.google.com/maps?q=18.5994389,-72.2555957&amp;z=15&amp;hl=fr&amp;output=embed" title="Carte : Caribbean Bottling Company, 2 Rue Culligan, Santo 17, Croix-des-Bouquets" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
-  <p class="mapcap"><b>Caribbean Bottling Company</b> · 2, Rue Culligan, Santo 17, Croix-des-Bouquets · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=18.5994389,-72.2555957" target="_blank" rel="noopener">Itinéraire</a></p>
+  <div class="mapbox"><iframe src="https://maps.google.com/maps?q=18.5994389,-72.2555957&amp;z=15&amp;hl=fr&amp;output=embed" title="Carte : Caribbean Bottling Company, Angle Rue Culligan et Santo 17, Croix-des-Bouquets" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+  <p class="mapcap"><b>Caribbean Bottling Company</b> · Angle Rue Culligan et Santo 17, Croix-des-Bouquets · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=18.5994389,-72.2555957" target="_blank" rel="noopener">Itinéraire</a></p>
 </section>
 ''')
 
