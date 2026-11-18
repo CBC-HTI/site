@@ -298,15 +298,15 @@ P['monde-de-bien-etre'] = ('Monde de bien-être', "À la CBC, nous nous engageon
 
 # ---------------------------------------------------------------- EQUIPE
 TEAM = [  # (photo, name as on cbc.ht, title, interview video id, colour)
-    ('gaetan-barrau', 'Gaetan Barrau', 'Président Directeur Général', 'NqqEG5CwD9s', 'var(--navy)'),  # Oct 26: layout 2 (Yann), all 9 together, PDG first
-    ('ann-isabel-scott', 'Ann Isabel Scott', 'Vice-Présidente Assurance Qualité, Recherche et Développement', 'SaiRd-8rRdw', 'var(--cul)'),
-    ('tamara-guerin-barrau-v4', 'Tamara Guérin Barrau', 'Vice-Présidente Administration et Finances', 'LFdMkEyK0fQ', 'var(--frooty)'),
-    ('sagine-anglade-rolle', 'Sagine Anglade Rolle', 'Directrice des Ventes et Distribution', '', 'var(--brizz)'),
-    ('balkiss-menuau-v2', 'Balkiss Menuau', 'Vice-Présidente Ressources Humaines', '', 'var(--active)'),
-    ('kettelyne-joseph', 'Kettelyne Joseph', 'Directrice Comptable', '', 'var(--green)'),
-    ('israel-del-orbe-v3', 'Israël Del Orbe', 'Directeur Technique', '', 'var(--cul)'),
-    ('emmanuel-sainvil', 'Emmanuel Sainvil', 'Directeur des Opérations', '', 'var(--frooty)'),
-    ('daina-prophete-docteur', 'Daïna Prophète-Docteur', 'Directrice Marketing et Communication', 'jsGvWphvFXo', 'var(--brizz)'),
+    ('gaetan-barrau-v9', 'Gaetan Barrau', 'Président Directeur Général', 'NqqEG5CwD9s', 'var(--navy)'),  # Oct 26: layout 2 (Yann), all 9 together, PDG first
+    ('ann-isabel-scott-v9', 'Ann Isabel Scott', 'Vice-Présidente Assurance Qualité, Recherche et Développement', 'SaiRd-8rRdw', 'var(--cul)'),
+    ('tamara-guerin-barrau-v9', 'Tamara Guérin Barrau', 'Vice-Présidente Administration et Finances', 'LFdMkEyK0fQ', 'var(--frooty)'),
+    ('sagine-anglade-rolle-v9', 'Sagine Anglade Rolle', 'Directrice des Ventes et Distribution', '', 'var(--brizz)'),
+    ('balkiss-menuau-v9', 'Balkiss Menuau', 'Vice-Présidente Ressources Humaines', '', 'var(--active)'),
+    ('kettelyne-joseph-v9', 'Kettelyne Joseph', 'Directrice Comptable', '', 'var(--green)'),
+    ('israel-del-orbe-v9', 'Israël Del Orbe', 'Directeur Technique', '', 'var(--cul)'),
+    ('emmanuel-sainvil-v9', 'Emmanuel Sainvil', 'Directeur des Opérations', '', 'var(--frooty)'),
+    ('daina-prophete-docteur-v9', 'Daïna Prophète-Docteur', 'Directrice Marketing et Communication', 'jsGvWphvFXo', 'var(--brizz)'),
 ]
 team_html = ''.join(
     f'<figure style="--c:{c}"><div class="ph"><img src="../img/team/{p}.webp" alt="{n}" width="720" height="900" loading="lazy"></div>'
