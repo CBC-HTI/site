@@ -79,7 +79,7 @@ Caribbean Bottling Company · A World of Wellness
 Caribbean Bottling Company · Yon mond byennèt
 
 Caribbean Bottling Company S.A., depuis 1973 en Haïti. Eau Culligan, thé glacé Brizz, jus Frooty et Active.
-Caribbean Bottling Company S.A., in Haiti since 1973. Culligan water, Brizz iced tea, Frooty juice and Active.
+Caribbean Bottling Company S.A., in Haiti since 1973. Culligan water, Brizz iced tea, Frooty juice drinks and Active.
 Caribbean Bottling Company S.A., depi 1973 an Ayiti. Dlo Culligan, te glase Brizz, ji Frooty ak Active.
 
 Quatre marques
@@ -115,7 +115,7 @@ Brizz iced tea
 Te glase Brizz
 
 Jus Frooty
-Frooty juice
+Frooty juice drinks
 Ji Frooty
 
 Un monde de
@@ -247,7 +247,7 @@ The first group outside of the United States to receive a license to bottle wate
 Premye sosyete andeyò Etazini ki resevwa lisans pou mete dlo Culligan nan boutèy.
 
 Lancement du jus Frooty, après des recherches de marché commencées en 2014.
-Frooty juice is launched, following market research begun in 2014.
+Frooty juice drinks are launched, following market research begun in 2014.
 Lansman ji Frooty, apre rechèch sou mache a ki te kòmanse an 2014.
 
 Le thé glacé Brizz, une catégorie encore nouvelle sur le marché haïtien.
@@ -479,11 +479,11 @@ Show less
 Fèmen
 
 Nous sommes fiers d'être reconnus pour un produit ayant capté la confiance et la fidélité du consommateur Haïtien. En 2015, nous lançons notre projet de diversification de portefeuille de produits en introduisant le jus Frooty. En 2018, le thé glacé Brizz et 2022, l'isotonique Active.
-We are proud to be known for a product that has the trust and loyalty of our Haitian consumers. In 2015, we expanded our product portfolio by introducing Frooty juice. In 2018 came Brizz iced tea, and in 2022, the Active isotonic drink.
+We are proud to be known for a product that has the trust and loyalty of our Haitian consumers. In 2015, we expanded our product portfolio by introducing Frooty juice drinks. In 2018 came Brizz iced tea, and in 2022, the Active isotonic drink.
 Nou fyè dèske yo rekonèt nou pou yon pwodui ki genyen konfyans ak fidelite konsomatè ayisyen an. An 2015, nou lanse pwojè pou divèsifye pwodui nou yo ak ji Frooty. An 2018, te glase Brizz, epi an 2022, izotonik Active.
 
 Bouteilles de jus Frooty
-Bottles of Frooty juice
+Bottles of Frooty juice drinks
 Boutèy ji Frooty
 
 Nos marques depuis 1973
@@ -803,7 +803,7 @@ The highest standards of quality: IBWA, AFAQ ISO 9001, ISO 22000.
 Pi wo estanda kalite yo: IBWA, AFAQ ISO 9001, ISO 22000.
 
 Bouteilles de jus Frooty sur la ligne de production de la CBC
-Bottles of Frooty juice on CBC's production line
+Bottles of Frooty juice drinks on CBC's production line
 Boutèy ji Frooty sou liy pwodiksyon CBC a
 
 Notre laboratoire
@@ -975,7 +975,7 @@ the best water. Pure and Simple.
 pi bon dlo a. Pure et Simple.
 
 En 1973, Sada et Debrosse, devenue plus tard Caribbean Bottling Company S.A. (CBC), est la première société en dehors des États-Unis ayant reçu la licence pour embouteiller de l'eau sous le label Culligan, leader mondial dans le traitement de l'eau.
-In 1973, Sada and Debrosse who later became Caribbean Bottling Company (CBC) was the first group outside of the United States to receive a license to bottle water under the Culligan label, a world leader in the treatment of water.
+In 1973, Sada S.A. and Debrosse S.A., which later became Caribbean Bottling Company (CBC) S.A., were the first group outside the United States to receive a license to bottle water under the label of Culligan, a world leader in water treatment.
 An 1973, Sada et Debrosse, ki vin tounen Caribbean Bottling Company S.A. (CBC) pita, se premye sosyete andeyò Etazini ki resevwa lisans pou mete dlo nan boutèy anba mak Culligan, lidè mondyal nan tretman dlo.
 
 Depuis plus de 50 ans, Culligan est et demeure la meilleure eau. Pure et Simple. Nous embouteillons l'eau Culligan pour toutes occasions de consommations : en format 20 oz., 1.5 L et 5 gallons.
@@ -1003,11 +1003,11 @@ World Health Organization
 Òganizasyon Mondyal Lasante
 
 L'eau Culligan est une eau purifiée qui provient de la nappe phréatique profonde et qui subit un traitement par osmose inverse. Ce traitement est effectué par des systèmes de filtration Culligan de haute qualité qui permettent d'enlever 99% des matières en suspension et ozonée pour prévenir tout risque de contamination microbienne.
-Culligan water is a purified water that comes from the deep water table and undergoes treatment by reverse osmosis. This treatment is performed by high quality Culligan filtration systems that allow for the removal of 99% of suspended matter and ozone to prevent any risk of microbial contamination.
+Culligan water is purified water drawn from a deep aquifer and treated by reverse osmosis. This process uses high-quality Culligan filtration systems that remove 99% of suspended matter, followed by ozonation to prevent any risk of microbial contamination.
 Dlo Culligan se yon dlo pirifye ki soti nan nap dlo ki fon anba tè a, epi ki pase nan yon tretman pa osmoz envès. Se sistèm filtrasyon Culligan bon kalite ki fè tretman sa a: yo retire 99% matyè ki an sispansyon yo, epi dlo a ozonize pou anpeche tout risk kontaminasyon mikwòb.
 
 L'eau Culligan suit les règlements et standards de IBWA (International Bottled Water Association) et de l'OMS (Organisation Mondiale de la Santé).
-Culligan water follows the regulations and standards of the IBWA (International Bottled Water Association) and the WHO (World Health Organization).
+Culligan water meets the standards of the International Bottled Water Association (IBWA) and the guidelines of the World Health Organization (WHO).
 Dlo Culligan suiv règleman ak estanda IBWA (International Bottled Water Association) ak OMS (Òganizasyon Mondyal Lasante).
 
 Gardez dans un endroit sec à l'abri du soleil. À consommer de préférence dans les 12 mois suivant la date de production inscrite sur la bouteille.
@@ -1027,11 +1027,11 @@ How Culligan water is purified
 Kijan yo pirifye dlo Culligan
 
 Nappe phréatique
-Water table
+Deep aquifer
 Nap dlo
 
 L'eau Culligan provient de la nappe phréatique profonde.
-Culligan water comes from the deep water table.
+Culligan water is drawn from deep underground.
 Dlo Culligan soti nan nap dlo ki fon anba tè a.
 
 Osmose inverse
@@ -1055,7 +1055,7 @@ Ozone
 Ozonize
 
 Pour prévenir tout risque de contamination microbienne.
-To prevent any risk of microbial contamination.
+Prevents any risk of microbial contamination.
 Pou anpeche tout risk kontaminasyon mikwòb.
 
 Une question ou une commande&nbsp;?
@@ -1127,7 +1127,7 @@ The taste of real fruit
 Gou fwi a menm
 
 Dans le souci d'élargir notre portefeuille de produits, nous avons entrepris depuis 2014 des recherches de marché qui ont permis d'aboutir au lancement en 2015 du jus Frooty.
-In 2014, for the sake of enlarging our product portfolio, we began conducting market research allowing us to successfully launch Frooty juice in 2015.
+In 2014, to expand our product portfolio, we began conducting market research that led to the successful launch of Frooty juice drinks in 2015.
 Paske nou te vle elaji pòtfèy pwodui nou an, depi 2014 nou te kòmanse fè rechèch sou mache a, ki te pèmèt nou lanse ji Frooty an 2015.
 
 Frooty est une boisson à saveur de fruits avec une faible teneur en sucre auxquelles des vitamines ont été ajoutées.
@@ -1135,7 +1135,7 @@ Frooty is a low-sugar, fruit flavored drink with added vitamins.
 Frooty se yon bwason ak gou fwi, ki pa gen anpil sik, e ki gen vitamin ajoute.
 
 Ligne de production de jus Frooty
-Frooty juice production line
+Frooty juice drinks production line
 Liy pwodiksyon ji Frooty
 
 Cinq saveurs
@@ -1147,7 +1147,7 @@ Made to the highest quality standards
 Prepare dapre pi wo estanda kalite yo
 
 Le jus Frooty est préparé selon les normes de qualité les plus rigoureuses, avec une eau traitée, purifiée et exempte de toute bactérie grâce à un traitement par ultraviolets.
-Frooty juice is made to the strictest quality standards, with treated, purified water that is free of all bacteria thanks to ultraviolet treatment.
+Frooty juice drinks are made to the strictest standards of quality, using purified water treated with ultraviolet light to eliminate bacteria.
 Ji Frooty prepare dapre nòm kalite ki pi sevè yo, ak yon dlo trete, pirifye, ki pa gen okenn bakteri gras ak yon tretman iltravyolèt.
 
 Disponible en cinq saveurs (Citrus Punch, Goyave Ananas, Pomme Rouge, Punch Tropical, Raisin) en format 15 oz. Frooty est une boisson qui excite le palais…
@@ -1167,7 +1167,7 @@ What Frooty contains
 Sa Frooty genyen
 
 La vitamine A, contenue dans le Jus Frooty, est essentielle à la vision, à la croissance des bronches, des intestins ou encore de la peau. Elle intervient également dans la croissance osseuse et dans les mécanismes immunitaires.
-Vitamin A, contained in Frooty juice, is essential for vision, lung health, the intestines, and also the skin. It is equally helpful for bone health and the immune system.
+Vitamin A, contained in Frooty juice drinks, is essential for vision, lung health, the intestines, and also the skin. It is equally helpful for bone health and the immune system.
 Vitamin A, ki nan ji Frooty a, esansyèl pou vizyon, pou kwasans bwonch yo, trip yo ak po a. Li jwe yon wòl tou nan kwasans zo yo ak nan mekanis iminitè yo.
 
 La vitamine B12 est une vitamine hydrosoluble essentielle au fonctionnement normal du cerveau, du système nerveux et à la formation du sang.
@@ -1439,7 +1439,7 @@ Submit
 Soumèt
 
 Ligne de production de jus Frooty à la CBC
-Frooty juice production line at CBC
+Frooty juice drinks production line at CBC
 Liy pwodiksyon ji Frooty nan CBC
 
 Rejoindre l'équipe
@@ -1592,7 +1592,7 @@ A light iced tea with the flavor of Cap&#8209;Haïtien's "mango batis," with nat
 Yon te glase lejè ak gou «&nbsp;mango batis&nbsp;» Okap, ak ekstrè te natirèl ak vitamin C. Detant ou bezwen nan jounen ou.
 
 Lancement du jus Frooty.
-Frooty juice is launched.
+Frooty juice drinks are launched.
 Lansman ji Frooty.
 
 Le thé glacé Brizz est lancé&nbsp;; une catégorie encore nouvelle sur le marché haïtien.
