@@ -19,7 +19,7 @@ norm = lambda s: WS.sub(' ', s).strip()
 # text that stays the same in every language (names, brands, addresses, units)
 KEEP = {'Menu', 'Culligan', 'Brizz', 'Frooty', 'Active', 'CBC', 'IBWA', 'AFAQ ISO 9001', 'ISO 22000', 'Made in Haiti', 'KR', 'FR', 'EN',
         'Caribbean Bottling Company', 'Caribbean Bottling Company.', 'YouTube · Caribbean Bottling Company Haiti', 'International Bottled Water Association',
-        'Rafrechi lespriw ak yon te glase Brizz', 'Se Gou Fwi A Menm!', 'Tropical Punch', 'Tangerine', 'Frooty Citrus Punch', 'Active Tropical Punch',
+        'Tropical Punch', 'Tangerine', 'Frooty Citrus Punch', 'Active Tropical Punch',
         'Active Tangerine', '20 oz', '15 oz', '1.5 L', 'A', 'B12', 'B1, B3, B6, B12', 'Ans', 'oz',
         'Angle Rue Culligan et Santo 17', '#5, Route de Meyotte, Peguy-Ville', 'Pétion-Ville, Haïti', '· Angle Rue Culligan et Santo 17, Croix-des-Bouquets ·',
         'info@cbc.ht', 'marketing@cbc.ht', 'ressourceshumaines@cbc.ht', 'www.cbc.ht', '© 2026 Caribbean Bottling Company S.A.',

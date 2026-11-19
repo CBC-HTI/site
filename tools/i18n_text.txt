@@ -1067,7 +1067,7 @@ The other brands
 Lòt mak yo
 
 Brizz, le thé glacé léger à la mangue de la CBC, avec de la vitamine C. Rafrechi lespriw ak yon te glase Brizz.
-Brizz, CBC's light mango iced tea, with Vitamin C. Rafrechi lespriw ak yon te glase Brizz.
+Brizz, CBC's light mango iced tea, with Vitamin C. Refresh your spirit with a Brizz iced tea.
 Brizz, te glase lejè CBC a ak gou mango, ak vitamin C. Rafrechi lespriw ak yon te glase Brizz.
 
 Paix et sérénité
@@ -1087,7 +1087,7 @@ Brizz is the break that you need in the middle of the day…
 Brizz, se detant ou bezwen nan mitan jounen an…
 
 Rafrechi lespriw ak yon te glase Brizz.
-Refresh your mind with a Brizz iced tea.
+Refresh your spirit with a Brizz iced tea.
 =
 
 Bouteille de thé glacé Brizz
@@ -1119,7 +1119,7 @@ The artist Belo with a bottle of Brizz
 Atis Belo ak yon boutèy Brizz
 
 Frooty, la boisson à saveur de fruits de la CBC, avec des vitamines ajoutées. Cinq saveurs. Se Gou Fwi A Menm!
-Frooty, CBC's fruit flavored drink with added vitamins. Five flavors. Se Gou Fwi A Menm!
+Frooty, CBC's fruit flavored drink with added vitamins. Five flavors. The true taste of fruit!
 Frooty, bwason CBC a ak gou fwi, ak vitamin ajoute. Senk gou. Se Gou Fwi A Menm!
 
 Le goût des fruits
@@ -1791,3 +1791,12 @@ Limyè UV a elimine bakteri ak viris.
 Ozonation
 Ozonation
 Ozonizasyon
+
+# Nov 19 (Tamara): slogans in English on the English site, Kreyol stays on FR and KR
+Rafrechi lespriw ak yon te glase Brizz
+Refresh your spirit with a Brizz iced tea
+=
+
+Se Gou Fwi A Menm!
+The true taste of fruit!
+=
