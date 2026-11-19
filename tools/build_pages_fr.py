@@ -150,7 +150,7 @@ LIGHT = {'culligan', 'histoire'}
 FACTS = {
     ('culligan', 0): [('1<sup>re</sup>', "société hors des États-Unis à embouteiller l'eau Culligan"), ('50+ ans', "la meilleure eau. Pure et Simple.")],
     ('culligan', 1): [('IBWA', "International Bottled Water Association"), ('OMS', "Organisation Mondiale de la Santé")],
-    ('communaute', 1): [('300 000', "livres de plastique déchiquetées chaque année"), ('30&nbsp;%', "moins de plastique")],
+    ('communaute', 1): [('300 000', "livres de plastique déchiquetées chaque année"), ('35&nbsp;%', "moins de plastique")],
 }
 _PRE = re.compile(r'<p[ >].*?</p>', re.S)
 
@@ -370,7 +370,7 @@ P['communaute'] = ('Communauté', "CBC emploie plus de 600 personnes et génère
 
 {tp('Responsabilité sociale', 'Conscients des besoins de notre communauté.', """<p>Conscients des besoins environnementaux de notre communauté, nous avons développé des programmes de responsabilité sociale en partenariat avec les municipalités ainsi que des organisations locales. Nous facilitons l'accès à l'eau dans les communautés défavorisées en creusant des puits. Nous investissons dans plusieurs activités écologiques, notamment dans divers programmes d'agroforesterie et de reboisement.</p>""", 'communaute-distribution-2021.webp', "Distribution d'eau Culligan par l'équipe de la CBC", hid='h-rs', pg='communaute')}
 
-{tp('Environnement', 'Moins de plastique, plus de durabilité.', """<p>Notre unité de recyclage sur place déchiquète 300 000 livres de plastique chaque année que nous exportons. Nos investissements en appareils de pointe réduisent la pollution sonore, notre empreinte carbone et utilisent 30% moins de plastique. En parallèle, nous développons un projet solaire qui s'inscrit dans notre engagement à long terme pour une production plus responsable et durable.</p>""", '', '', pg='communaute')}
+{tp('Environnement', 'Moins de plastique, plus de durabilité.', """<p>Notre unité de recyclage sur place déchiquète 300 000 livres de plastique chaque année que nous exportons. Nos investissements en appareils de pointe réduisent la pollution sonore, notre empreinte carbone et utilisent 35% moins de plastique. En parallèle, nous développons un projet solaire qui s'inscrit dans notre engagement à long terme pour une production plus responsable et durable.</p>""", '', '', pg='communaute')}
 {nxt('temoignages', 'Carrières', 'var(--navy)')}
 ''')
 
