@@ -150,7 +150,8 @@ def translate(html, T, lang, s):
             lead = tok[:len(tok) - len(tok.lstrip())]
             trail = tok[len(tok.rstrip()):]
             toks[i] = lead + v + trail
-    return ''.join(toks), tr.missing
+    out = ''.join(toks).replace('hub-communaute-v2.webp', f'hub-communaute-{lang}.webp')  # Nov 19 (Tamara): card picture in the page's language
+    return out, tr.missing
 
 
 def run():
