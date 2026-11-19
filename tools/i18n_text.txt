@@ -1183,7 +1183,7 @@ The boost for a productive day
 Boost la pou yon jounen pwodiktif
 
 En 2022, la Caribbean Bottling Company a fièrement lancé une nouvelle boisson, fruit de recherches approfondies menées auprès de ses fidèles clients et consommateurs.
-In 2022, Caribbean Bottling Company proudly launched a new drink, the result of in-depth research with its loyal customers and consumers.
+In 2022, Caribbean Bottling Company proudly launched a new drink, developed through in-depth research with our loyal customers and consumers.
 An 2022, Caribbean Bottling Company te lanse ak fyète yon nouvo bwason, ki soti nan rechèch apwofondi li fè bò kote kliyan ak konsomatè fidèl li yo.
 
 ACTIVE est une boisson isotonique, un remontant qui contient des propriétés hydratantes et qui est fortifiée avec les vitamines et minéraux ci-dessous.
@@ -1271,15 +1271,15 @@ Job application form
 Fòm pou depoze kandidati
 
 Rejoignez CBC, leader dans la distribution de boissons en Haïti, et contribuez à notre mission d'offrir des produits de qualité tout en respectant l'environnement. Nous recherchons des talents passionnés pour divers postes dans des domaines tels que la production, la distribution, la gestion de la qualité et le développement durable.
-Join CBC, a leader in beverage distribution in Haiti, and contribute to our mission of offering quality products while respecting the environment. We are looking for passionate talent for various positions in areas such as production, distribution, quality management and sustainable development.
+Join CBC, one of Haiti’s leading beverage companies, and help us fulfill our mission of offering quality products while respecting the environment. We open positions as our needs arise, in areas such as production, distribution, quality management, and sustainable development.
 Vin jwenn CBC, lidè nan distribisyon bwason an Ayiti, epi kontribye nan misyon nou: ofri pwodui bon kalite pandan n ap respekte anviwònman an. N ap chèche moun ki gen talan e ki pasyone pou divès pòs nan domèn tankou pwodiksyon, distribisyon, jesyon kalite ak devlopman dirab.
 
 Si vous souhaitez participer à des projets innovants et faire partie d'une équipe dynamique, envoyez-nous votre candidature spontanée avec votre CV et lettre de motivation. Ensemble, nous ferons une différence !
-If you would like to take part in innovative projects and be part of a dynamic team, send us your open application with your CV and cover letter. Together, we will make a difference!
+If you’d like to work on innovative projects within a dynamic team, fill out the form below and attach your CV and cover letter. If your profile matches one of our needs, we’ll be in touch. Together, we can make a difference!
 Si ou ta renmen patisipe nan pwojè inovatè epi fè pati yon ekip dinamik, voye kandidati espontane w ban nou ak CV w ak lèt motivasyon w. Ansanm, n ap fè yon diferans!
 
 Veuillez remplir le formulaire pour postuler. Nous avons hâte de découvrir votre profil et d'échanger sur les opportunités qui s'offrent à vous.
-Please fill out the form to apply. We look forward to discovering your profile and discussing the opportunities available to you.
+@@DROP@@
 Tanpri ranpli fòm nan pou w aplike. Nou anvi dekouvri pwofil ou epi pale sou opòtinite ki genyen pou ou.
 
 Nom complet *
@@ -1749,7 +1749,7 @@ Boutèy Culligan transparan
 
 
 Nos plans d'expansion visent à développer chez nos employés de nouvelles capacités qui leur permettront de grandir à la CBC.
-Our expansion plans aim to develop new skills in our employees that will allow them to grow at CBC.
+Our expansion plans also aim to help our employees develop new skills and grow within CBC.
 Plan ekspansyon nou yo vize devlope nouvo kapasite kay anplwaye nou yo, pou yo ka grandi nan CBC.
 
 Filtres à sable
