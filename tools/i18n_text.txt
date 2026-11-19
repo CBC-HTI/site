@@ -359,11 +359,11 @@ Open application
 Kandidati espontane
 
 Qui nous sommes&nbsp;?
-Who we are?
+Who are we?
 Kiyès nou ye?
 
 Qui nous sommes ?
-Who we are?
+Who are we?
 Kiyès nou ye?
 
 Découvrez la Caribbean Bottling Company en vidéo.
@@ -371,7 +371,7 @@ Discover the Caribbean Bottling Company on video.
 Dekouvri Caribbean Bottling Company an videyo.
 
 Lire la vidéo : Qui nous sommes ?
-Play the video: Who we are?
+Play the video: Who are we?
 Jwe videyo a: Kiyès nou ye?
 
 Vidéo · YouTube
@@ -1539,7 +1539,7 @@ Meet our team
 Rankontre ekip nou an
 
 Appuyez sur une vidéo pour la lancer.
-Press a video to play it.
+Click on a video to play it.
 Peze sou yon videyo pou lanse l.
 
 Toutes nos vidéos sur notre chaîne YouTube
