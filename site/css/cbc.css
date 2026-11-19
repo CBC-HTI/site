@@ -1271,3 +1271,13 @@ nav.main{font-size:16px}nav.main .top,nav.main>a{font-weight:600}
 .steps.s7 span{font-size:15px}
 @media (max-width:1100px){.steps.s7{grid-template-columns:repeat(4,1fr);gap:44px 0}}
 @media (max-width:700px){.steps.s7{grid-template-columns:1fr 1fr;gap:40px 20px}}
+
+/* Nov 19 (Yann: dropdowns felt glitchy, opened and snapped shut). Desktop only:
+   short open delay, 0.25s close delay, bigger invisible bridge between the word and the panel,
+   and the panel you leave closes at once when you move onto another menu word */
+@media (min-width:861px){
+  .dd-p{transition:opacity .18s ease .25s,transform .18s ease .25s,visibility 0s linear .43s}
+  .dd:hover .dd-p,.dd:focus-within .dd-p,.dd.open .dd-p{transition:opacity .16s ease .05s,transform .16s ease .05s,visibility 0s linear 0s;z-index:61}
+  .dd-p:before{top:-28px;height:28px;left:-24px;right:-24px}
+  nav:has(.dd:hover) .dd:not(:hover):not(.open) .dd-p{transition-delay:0s,0s,0s;visibility:hidden;opacity:0}
+}
