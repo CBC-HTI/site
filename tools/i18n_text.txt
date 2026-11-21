@@ -884,7 +884,7 @@ Nou konsyan de bezwen kominote nou an
 
 Conscients des besoins environnementaux de notre communauté, nous avons développé des programmes de responsabilité sociale en partenariat avec les municipalités ainsi que des organisations locales. Nous facilitons l'accès à l'eau dans les communautés défavorisées en creusant des puits. Nous investissons dans plusieurs activités écologiques, notamment dans divers programmes d'agroforesterie et de reboisement.
 Aware of the environmental needs of our community, we have developed social responsibility programs partnering with corporations as well as local organizations. We facilitate access to water in disadvantaged communities by digging wells. We invest in several ecological activities, most notably in various agroforestry and reforestation programs.
-Paske nou konsyan de bezwen anviwònmantal kominote nou an, nou devlope pwogram responsablite sosyal an patenarya ak meri yo ansanm ak òganizasyon lokal. Nou fasilite aksè a dlo nan kominote ki defavorize yo lè nou fouye pi. Nou envesti nan plizyè aktivite ekolojik, sitou nan divès pwogram agwoforestri ak rebwazman.
+Paske nou konsyan de bezwen anviwònmantal kominote nou an, nou devlope pwogram responsablite sosyal an patenarya ak meri yo ansanm ak òganizasyon lokal. Nou ede kominote yo jwenn dlo potab lè nou konstwi ak fouye pwi pou yo. Nou envesti nan plizyè aktivite ekolojik, sitou nan divès pwogram agwoforestri ak rebwazman.
 
 Environnement
 Environment
@@ -1800,3 +1800,8 @@ Boutèy Culligan 20 oz la vin transparan&nbsp;: pi fasil pou resikle e pi bon po
 Bouteille Culligan 20 oz transparente
 Clear Culligan 20 oz bottle
 Boutèy Culligan 20 oz transparan
+
+# Nov 21 (Daina Nov 19 + Tamara): clear 20 oz note on the Culligan page (timeline entry removed)
+Notre bouteille de 20 oz est maintenant transparente&nbsp;: plus facile à recycler et plus respectueuse de l'environnement.
+Our 20 oz bottle is now clear: easier to recycle and better for the environment.
+Boutèy 20 oz nou an transparan kounye a&nbsp;: li pi fasil pou resikle e li pi bon pou anviwònman an.

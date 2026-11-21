@@ -211,7 +211,6 @@ P['histoire'] = ('Histoire', "Petite histoire de la Caribbean Bottling Company, 
     <div class="st"><div class="tx"><div class="y">2015</div><div class="w">Frooty</div></div><div class="pic"><img src="../img/frooty-04323.webp" alt="Jus Frooty" loading="lazy"></div></div>
     <div class="st"><div class="tx"><div class="y">2018</div><div class="w">Brizz</div></div><div class="pic"><img src="../img/brizz-04319.webp" alt="Thé glacé Brizz" loading="lazy"></div></div>
     <div class="st"><div class="tx"><div class="y">2022</div><div class="w">Active</div></div><div class="pic"><img src="../img/active-09382.webp" alt="Active" loading="lazy"></div></div>
-    <div class="st"><div class="tx"><div class="y">2026</div><div class="w">Culligan</div></div><div class="pic"><img src="../img/culligan-04299.webp" alt="Bouteille Culligan 20 oz transparente" loading="lazy"></div></div>
   </div>
 </section>
 
@@ -383,7 +382,7 @@ def bottles(lst):
 
 def others(cur):
     data = {'culligan': ('Eau purifiée', 'var(--cul)', '#fff', 'culligan-04299'), 'brizz': ('Thé glacé', 'var(--brizz)', 'var(--brizz-ink)', 'brizz-04319'),
-            'frooty': ('Jus', 'var(--frooty)', '#fff', 'frooty-04302'), 'active': ('Isotonique', 'var(--active)', 'var(--active-ink)', 'active-09461')}
+            'frooty': ('Jus', 'var(--frooty)', '#fff', 'frooty-04302'), 'active': ('Isotonique', 'var(--active)', '#fff', 'active-09461')}
     names = dict((k, n) for k, n, _ in PRODUCTS)
     cards = ''.join(f'<a href="../{k}/" style="--c:{c};--ink:{ink}"><b><small>{cat}</small>{names[k]}</b><img src="../img/{img}.webp" alt="" loading="lazy"></a>'
                     for k, (cat, c, ink, img) in data.items() if k != cur)
@@ -401,7 +400,7 @@ def ask():
 
 PHOTOS = {'culligan': ('plant-line.webp', "Bouteilles Culligan sur la ligne d'embouteillage de la CBC", 'band-culligan-5gal.webp', 'Bonbonne Culligan de 5 gallons'),
           'brizz': ('shelf-brizz.webp', 'Bouteille de thé glacé Brizz', 'shelf-brizz.webp', 'Bouteille de Brizz'),
-          'frooty': ('line-production-1.webp', 'Ligne de production de jus Frooty', 'shelf-frooty.webp', 'Bouteille de Frooty'),
+          'frooty': ('line-production-1-v2.webp', 'Ligne de production de jus Frooty', 'shelf-frooty.webp', 'Bouteille de Frooty'),
           'active': ('shelf-active.webp', 'Bouteille Active', '', '')}
 
 
@@ -465,7 +464,8 @@ def product(key, cls, logo, lw, lh, kicker, h1, h1lang, lead, meta, btl, specs, 
 
 
 CUL_P1 = """<p>En 1973, Sada et Debrosse, devenue plus tard Caribbean Bottling Company S.A. (CBC), est la première société en dehors des États-Unis ayant reçu la licence pour embouteiller de l'eau sous le label Culligan, leader mondial dans le traitement de l'eau.</p>
-<p>Depuis plus de 50 ans, Culligan est et demeure la meilleure eau. Pure et Simple. Nous embouteillons l'eau Culligan pour toutes occasions de consommations : en format 20 oz., 1.5 L et 5 gallons.</p>"""
+<p>Depuis plus de 50 ans, Culligan est et demeure la meilleure eau. Pure et Simple. Nous embouteillons l'eau Culligan pour toutes occasions de consommations : en format 20 oz., 1.5 L et 5 gallons.</p>
+<p>Notre bouteille de 20 oz est maintenant transparente&nbsp;: plus facile à recycler et plus respectueuse de l'environnement.</p>"""
 CUL_P2 = """<p>L'eau Culligan est une eau purifiée qui provient de la nappe phréatique profonde et qui subit un traitement par osmose inverse. Ce traitement est effectué par des systèmes de filtration Culligan de haute qualité qui permettent d'enlever 99% des matières en suspension et ozonée pour prévenir tout risque de contamination microbienne.</p>
 <p>L'eau Culligan suit les règlements et standards de IBWA (International Bottled Water Association) et de l'OMS (Organisation Mondiale de la Santé).</p>"""
 product('culligan', 'p-cul', 'logo-culligan-white.webp', 530, 160, 'Eau purifiée · depuis 1973', 'Pure et Simple.', '',
@@ -655,7 +655,7 @@ P['media'] = ('Média', "Les vidéos de la Caribbean Bottling Company : qui nous
 <section class="wrap" aria-labelledby="h-who">
   <h2 class="sr" id="h-who" style="position:absolute;left:-9999px">Qui nous sommes ?</h2>
   <div class="vid" data-embed="https://www.youtube-nocookie.com/embed/xxM6IDSEXr0?autoplay=1&amp;rel=0" data-title="Qui nous sommes ? · Caribbean Bottling Company">
-    <img class="poster" src="../img/line-production-1.webp" alt="" loading="lazy">
+    <img class="poster" src="../img/line-production-1-v2.webp" alt="" loading="lazy">
     <img class="mark" src="../img/cbc-logo-white.svg" alt="" width="108" height="64">
     <button class="play" type="button" aria-label="Lire la vidéo : Qui nous sommes ?"><span></span></button>
     <div class="cap"><b>Qui nous sommes&nbsp;?</b><span>Vidéo · YouTube</span></div>
@@ -746,7 +746,7 @@ P['cbc'] = ('La CBC', "La Caribbean Bottling Company : histoire, vision et missi
 PCARDS = [('culligan', 'Culligan', 'Eau purifiée · depuis 1973', 'var(--cul)', '#fff', 'culligan-04299'),
           ('brizz', 'Brizz', 'Thé glacé · depuis 2018', 'var(--brizz)', 'var(--brizz-ink)', 'brizz-04319'),
           ('frooty', 'Frooty', 'Jus · depuis 2015', 'var(--frooty)', '#fff', 'frooty-04302'),
-          ('active', 'Active', 'Isotonique · depuis 2022', 'var(--active)', 'var(--active-ink)', 'active-09461')]
+          ('active', 'Active', 'Isotonique · depuis 2022', 'var(--active)', '#fff', 'active-09461')]
 pcards = ''.join(f'<a href="../{k}/" style="--c:{c};--ink:{ink}"><b><small>{cat}</small>{n}</b><img src="../img/{img}.webp" alt="" loading="lazy"></a>' for k, n, cat, c, ink, img in PCARDS)
 P['produits'] = ('Nos produits', "Les marques de la Caribbean Bottling Company : Culligan, Brizz, Frooty et Active.", f'''
 <section class="wrap phero">
