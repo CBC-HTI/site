@@ -546,7 +546,7 @@ Q = [
     ("<span lang=\"ht\">Tout bagay ap bien mache. M renmen CBC anpil. Li pèmèt mwen pran swen fanmi'm. Tout moun CBC respekte moun. Mwen la depi 2005 pèson poko fè'm anyen ki deranje'm.</span>", 'Manouchka Dermosier', '21 ans à la CBC', 'var(--green)', 'testi-manouchka-dermosier'),
     ("La CBC se distingue par l'importance qu'elle accorde à la famille et à l'équilibre entre la vie professionnelle et la vie personnelle. Je suis à la CBC depuis 7 ans ; je m'y sens motivée et valorisée. La culture conviviale crée un climat de confiance où l'on se sent engagé à donner le meilleur de nous-mêmes pour avancer ensemble. La CBC me permet ainsi de m'épanouir pleinement, tant sur le plan professionnel que personnel.", 'Daïna Prophète-Docteur', 'Directrice Marketing et Communication', 'var(--cul)', 'daina-prophete-docteur'),
     ("À la CBC j'ai eu l'opportunité de pousser mes limites professionnelles, d'apprendre de nouvelles choses sous la supervision de mes supérieurs hiérarchiques chevronnés et qualifiés, avec l'accompagnement des collègues géniaux. Comme nous le disons souvent, la CBC n'est pas seulement une compagnie mais une belle et grande famille dont je suis fière de faire partie.", 'Stéphanie Mathurin', '7 ans à la CBC', 'var(--frooty)', 'testi-stephanie-mathurin'),
-    ("Bientôt un an déjà que j'ai rejoint la Caribbean Bottling Company, et je suis ravie de faire partie de cette grande famille. Dès mes débuts, j'ai été accueillie dans un environnement de travail positif, motivant et collaboratif, où l'esprit d'équipe et le respect sont des valeurs vécues au quotidien.", 'Guiliani Di Antonella Bruno', 'Coordonnatrice Marketing et Communication', 'var(--active)', ''),
+    ("Bientôt un an déjà que j'ai rejoint la Caribbean Bottling Company, et je suis ravie de faire partie de cette grande famille. Dès mes débuts, j'ai été accueillie dans un environnement de travail positif, motivant et collaboratif, où l'esprit d'équipe et le respect sont des valeurs vécues au quotidien.", 'Guiliani Di Antonella Bruno', 'Coordonnatrice Marketing et Communication', 'var(--active)', 'testi-antonella-bruno'),
     ("En tenant compte de mes expériences à la CBC, je peux dire que la CBC est une compagnie innovatrice qui améliore ses processus et ses produits pour mieux servir les clients.", 'Dieunathan Augustin', '16 ans à la CBC', 'var(--green)', 'testi-dieunathan-augustin'),
 ]
 # Nov 11 (Daina): her testimonial uses her photo from the team page; others get photos when she sends them
@@ -643,6 +643,10 @@ VIDS = [('ZSG9N8RkeEI', 'Misyon, Vizyon, Valè', 'CBC · Jingle 2026'),
         ('eVfrmpKY9Qs', 'Mission humanitaire, août 2021', 'CBC · Communauté'),
         ('HJJEJTTPgdc', 'Introduction', 'Caribbean Bottling Company')]
 vids = ''.join(f'<div class="vid vsm" data-embed="https://www.youtube-nocookie.com/embed/{v}?autoplay=1&amp;rel=0" data-title="{t}"><img class="poster" src="../img/yt/{v}.webp" alt="" width="960" height="540" loading="lazy"><button class="play" type="button" aria-label="Lire la vidéo : {t}"><span></span></button><div class="cap"><b>{t}</b><span>{c}</span></div></div>' for v, t, c in VIDS)
+# Nov 23 (Tamara): 4 well-being videos (YouTube playlist 'Un monde de bien-etre', uploaded by Thierry Prinston), her order + intro text
+WB = [('m4lsvqLES2U', 'Respire ak bon dispozisyon mantal'), ('o5OWWQWtFSw', 'Kohérans aktif'),
+      ('hvHdU6jkjag', 'Respiration konsantre sou kè nou'), ('qxlu6eqjTm8', 'Meditasyon gide')]
+wbv = ''.join(f'<div class="vid vsm" data-embed="https://www.youtube-nocookie.com/embed/{v}?autoplay=1&amp;rel=0" data-title="{t}"><img class="poster" src="../img/yt/{v}.webp" alt="" width="960" height="540" loading="lazy"><button class="play" type="button" aria-label="Lire la vidéo : {t}"><span></span></button><div class="cap"><b>{t}</b><span>Un monde de bien-être</span></div></div>' for v, t in WB)
 IGS = [('Culligan', 'culligan_cbc', 'var(--cul)', '#fff'), ('Brizz', 'brizz_cbc', 'var(--brizz)', 'var(--brizz-ink)'),
        ('Frooty', 'frooty.cbc', 'var(--frooty)', '#fff'), ('Active', 'active.cbc', 'var(--active)', 'var(--active-ink)')]
 igs = ''.join(f'<a class="ig" href="https://www.instagram.com/{h}/" target="_blank" rel="noopener" style="--c:{c};--ink:{ink}" aria-label="{n} sur Instagram (nouvel onglet)">{IG_SVG}<b>{n}</b><span>@{h}</span></a>' for n, h, c, ink in IGS)
@@ -666,6 +670,11 @@ P['media'] = ('Média', "Les vidéos de la Caribbean Bottling Company : qui nous
 <section class="wrap sec" aria-labelledby="h-iv">
   <div class="mhead"><div><div class="k" style="color:var(--green)">Entretiens</div><h2 class="h2" id="h-iv">Rencontrez notre équipe.</h2></div><p class="muted">Appuyez sur une vidéo pour la lancer.</p></div>
   <div class="ivs ivs2">{ivs}</div>
+</section>
+
+<section class="wrap sec" aria-labelledby="h-wb" style="padding-top:0">
+  <div class="mhead"><div><div class="k" style="color:var(--green)">Bien-être</div><h2 class="h2" id="h-wb">Un monde de bien-être.</h2></div><p class="muted">Avec le soutien de professionnels locaux, CBC a développé des outils pour aider sa grande famille à réduire le stress du quotidien. Nous sommes heureux de partager ces outils avec vous, dans l'espoir qu'ils contribueront à bâtir notre monde de bien-être.</p></div>
+  <div class="vgrid">{wbv}</div>
 </section>
 
 <section class="wrap sec" aria-labelledby="h-vids" style="padding-top:0">
