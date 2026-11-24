@@ -635,10 +635,15 @@ IV = [('gaetan-barrau', 'Gaetan Barrau', 'Président Directeur Général', 'NqqE
       ('ann-isabel-scott', 'Ann Isabel Scott', 'Vice-Présidente Assurance Qualité, Recherche et Développement', 'SaiRd-8rRdw'),
       ('daina-prophete-docteur', 'Daïna Prophète-Docteur', 'Directrice Marketing et Communication', 'jsGvWphvFXo')]
 ivs = ''.join(f'<figure class="ivv"><div class="vid" data-embed="https://www.youtube-nocookie.com/embed/{v}?autoplay=1&amp;rel=0" data-title="Entretien avec {n}"><img class="poster" src="../img/team/{p}.webp" alt="" width="720" height="900" loading="lazy"><button class="play" type="button" aria-label="Lire l\'entretien avec {n}"><span></span></button></div><figcaption><b>{n}</b><span>{t}</span></figcaption></figure>' for p, n, t, v in IV)
+# Nov 24 (Tamara): + Culligan Expert episodes 1-4 after Ti Koze sou Mango
 # Nov 11 (Daina + Yann): more videos from the CBC YouTube channel (filtration and Covid videos left out) + Instagram accounts
 VIDS = [('ZSG9N8RkeEI', 'Misyon, Vizyon, Valè', 'CBC · Jingle 2026'),
         ('90Pc1HyMrTc', 'La Danse de la Mangue', 'Brizz · Pascale Durosier'),
         ('vA1oMncE13w', 'Ti Koze sou Mango', 'Brizz · Rose Pascale Durosier et Ama Makeda'),
+        ('1BMSVrIywfc', 'Culligan Expert · Épisode 1', 'Culligan'),
+        ('UKjp-fZc5QM', 'Culligan Expert · Épisode 2', 'Culligan'),
+        ('kLMWfVdA-as', 'Culligan Expert · Épisode 3', 'Culligan'),
+        ('IPjgX0zkIzw', 'Culligan Expert · Épisode 4', 'Culligan'),
         ('rX1CbMv-Mok', 'Une expertise et une expérience fiables', 'Culligan'),
         ('eVfrmpKY9Qs', 'Mission humanitaire, août 2021', 'CBC · Communauté'),
         ('HJJEJTTPgdc', 'Introduction', 'Caribbean Bottling Company')]
