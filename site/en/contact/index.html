@@ -65,9 +65,11 @@
         <div class="row2"><div><label for="f-p">First name *</label><input id="f-p" name="prenom" required autocomplete="given-name"></div><div><label for="f-n">Last name *</label><input id="f-n" name="nom" required autocomplete="family-name"></div></div>
         <label for="f-e">Email *</label><input id="f-e" name="courriel" type="email" required autocomplete="email">
         <label for="f-t">Phone</label><input id="f-t" name="telephone" type="tel" autocomplete="tel">
+        <label for="f-s">Subject *</label><select id="f-s" name="sujet" required><option value="general">General information</option><option value="marketing">Marketing and communication</option><option value="rh">Human resources</option></select>
         <label for="f-m">Comment or Message *</label><textarea id="f-m" name="message" required></textarea>
         <div class="hp" aria-hidden="true"><label for="f-w">Website</label><input id="f-w" name="site_web" tabindex="-1" autocomplete="off"></div>
         
+        <p class="note">Your details are sent by email to CBC, only to reply to your message. They are not stored on this website.</p>
         <button class="pill navy" type="submit">Send</button>
         <p class="msg" role="status" aria-live="polite"></p>
       </form>
@@ -96,7 +98,7 @@
       <h4 style="margin-top:26px"><a href="../job-offer/">Careers</a></h4><ul><li><a href="../job-offer/">Job Offers</a></li><li><a href="../testimonials/">Testimonials</a></li></ul>
       <p style="margin-top:26px"><a class="ft-cta" href="./">Contact us</a></p></div>
   </div>
-  <div class="wrap legal"><span>© 2026 Caribbean Bottling Company S.A.</span><span>Preview · YGB Studios</span></div>
+  <div class="wrap legal"><span>© 2026 Caribbean Bottling Company S.A.</span></div>
 </footer>
 <script src="../../js/cbc.js" defer></script>
 </body>

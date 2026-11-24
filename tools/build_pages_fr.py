@@ -93,7 +93,7 @@ def footer(R):
       <h4 style="margin-top:26px"><a href="{R}offre-d-emploi/">Carrières</a></h4><ul><li><a href="{R}offre-d-emploi/">Offre d'emploi</a></li><li><a href="{R}temoignages/">Témoignages</a></li></ul>
       <p style="margin-top:26px"><a class="ft-cta" href="{R}contact/">Contactez-nous</a></p></div>
   </div>
-  <div class="wrap legal"><span>© 2026 Caribbean Bottling Company S.A.</span><span>Aperçu · YGB Studios</span></div>
+  <div class="wrap legal"><span>© 2026 Caribbean Bottling Company S.A.</span></div>
 </footer>'''
 
 
@@ -617,6 +617,7 @@ P['offre-d-emploi'] = ("Offre d'emploi", "Les offres d'emploi de la Caribbean Bo
         <label for="c-i">Informations complémentaires</label><textarea id="c-i" name="infos"></textarea>
         <div class="hp" aria-hidden="true"><label for="c-w">Site web</label><input id="c-w" name="site_web" tabindex="-1" autocomplete="off"></div>
         {TS_DIV}
+        <p class="note">Vos informations et votre CV sont envoyés par courriel au service des ressources humaines de la CBC, uniquement pour étudier votre candidature. Ils ne sont pas conservés sur ce site.</p>
         <button class="pill navy" type="submit">Soumettre</button>
         <p class="msg" role="status" aria-live="polite"></p>
       </form>
@@ -724,9 +725,11 @@ P['contact'] = ('Contactez-nous', "Contactez la Caribbean Bottling Company : adr
         <div class="row2"><div><label for="f-p">Prénom *</label><input id="f-p" name="prenom" required autocomplete="given-name"></div><div><label for="f-n">Nom *</label><input id="f-n" name="nom" required autocomplete="family-name"></div></div>
         <label for="f-e">Courriel *</label><input id="f-e" name="courriel" type="email" required autocomplete="email">
         <label for="f-t">Téléphone</label><input id="f-t" name="telephone" type="tel" autocomplete="tel">
+        <label for="f-s">Sujet *</label><select id="f-s" name="sujet" required><option value="general">Information générale</option><option value="marketing">Marketing et communication</option><option value="rh">Ressources humaines</option></select>
         <label for="f-m">Commentaire ou message *</label><textarea id="f-m" name="message" required></textarea>
         <div class="hp" aria-hidden="true"><label for="f-w">Site web</label><input id="f-w" name="site_web" tabindex="-1" autocomplete="off"></div>
         {TS_DIV}
+        <p class="note">Vos informations sont envoyées par courriel à la CBC, uniquement pour répondre à votre message. Elles ne sont pas conservées sur ce site.</p>
         <button class="pill navy" type="submit">Envoyer</button>
         <p class="msg" role="status" aria-live="polite"></p>
       </form>

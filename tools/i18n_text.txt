@@ -1886,3 +1886,28 @@ Meditasyon gide
 Lire la vidéo : Meditasyon gide
 Play the video: Meditasyon gide
 Jwe videyo a: Meditasyon gide
+
+# Nov 24: privacy lines under the forms + contact topic choice (Yann OK; CBC to approve wording)
+Vos informations et votre CV sont envoyés par courriel au service des ressources humaines de la CBC, uniquement pour étudier votre candidature. Ils ne sont pas conservés sur ce site.
+Your details and CV are sent by email to CBC's human resources department, only to review your application. They are not stored on this website.
+Enfòmasyon ou yo ak CV ou a ale pa imèl bay sèvis resous imèn CBC a, sèlman pou yo etidye kandidati ou. Yo pa kenbe yo sou sit sa a.
+
+Vos informations sont envoyées par courriel à la CBC, uniquement pour répondre à votre message. Elles ne sont pas conservées sur ce site.
+Your details are sent by email to CBC, only to reply to your message. They are not stored on this website.
+Enfòmasyon ou yo ale pa imèl bay CBC, sèlman pou yo reponn mesaj ou. Yo pa kenbe yo sou sit sa a.
+
+Sujet *
+Subject *
+Sijè *
+
+Information générale
+General information
+Enfòmasyon jeneral
+
+Marketing et communication
+Marketing and communication
+Maketing ak kominikasyon
+
+Ressources humaines
+Human resources
+Resous imèn

@@ -6,6 +6,8 @@
 //   FROM_EMAIL      e.g.  CBC Candidatures <candidatures@VERIFIED-DOMAIN>
 //   TO_EMAIL        review link: Yann's address. At launch: ressourceshumaines@cbc.ht (comma-separate for several)
 //   CONTACT_TO      optional, Contact page messages (falls back to TO_EMAIL). At launch: the address Daina picks (e.g. info@cbc.ht)
+//   MARKETING_TO    optional, contact messages with topic Marketing (Daina: marketing@cbc.ht). Falls back to CONTACT_TO.
+//   HR_TO           optional, contact messages with topic Ressources humaines (ressourceshumaines@cbc.ht). Falls back to TO_EMAIL.
 //   TURNSTILE_SECRET secret, Cloudflare Turnstile (Nov 24, security review M1). Without it the forms do NOT send (fail closed).
 // No application is stored on the site: it only passes through to the e-mail.
 
@@ -125,7 +127,9 @@ async function candidature(request, env) {
 
 // POST /api/contact (Oct 28): the Contact page form. Same Resend settings as the job form.
 // Goes to CONTACT_TO if set (at launch: the address Daina picks, e.g. info@cbc.ht), otherwise TO_EMAIL.
-const C_LABELS = [['prenom', 'Prénom'], ['nom', 'Nom'], ['courriel', 'Courriel'], ['telephone', 'Téléphone'], ['message', 'Message']];
+const C_LABELS = [['prenom', 'Prénom'], ['nom', 'Nom'], ['courriel', 'Courriel'], ['telephone', 'Téléphone'], ['sujet', 'Sujet'], ['message', 'Message']];
+// Nov 24 (Daina's routing): topic chosen on the form -> fixed address from the settings, never from the request
+const TOPICS = { general: 'Information générale', marketing: 'Marketing et communication', rh: 'Ressources humaines' };
 const C_REQUIRED = ['prenom', 'nom', 'courriel', 'message'];
 
 async function contact(request, env) {
@@ -139,10 +143,14 @@ async function contact(request, env) {
   if (clean(form.get('site_web')) || Number(form.get('ms') || 0) < 3000) return json({ ok: true });
 
   const v = Object.fromEntries(C_LABELS.map(([k]) => [k, clean(form.get(k), k === 'message' ? 5000 : 200)]));
+  const topic = TOPICS[v.sujet] ? v.sujet : 'general';
+  v.sujet = TOPICS[topic];
   for (const k of C_REQUIRED) if (!v[k]) return json({ ok: false, error: 'Merci de remplir tous les champs marqués *.' }, 400);
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.courriel)) return json({ ok: false, error: 'Adresse courriel invalide.' }, 400);
 
-  const to = env.CONTACT_TO || env.TO_EMAIL;
+  const to = topic === 'marketing' ? (env.MARKETING_TO || env.CONTACT_TO || env.TO_EMAIL)
+    : topic === 'rh' ? (env.HR_TO || env.TO_EMAIL)
+    : (env.CONTACT_TO || env.TO_EMAIL);
   if (!env.RESEND_API_KEY || !env.FROM_EMAIL || !to || !env.TURNSTILE_SECRET) {
     return json({ ok: false, error: "L'envoi en ligne n'est pas encore activé. Écrivez-nous à info@cbc.ht ou appelez le +509 3702-1701." }, 503);
   }
@@ -162,7 +170,7 @@ async function contact(request, env) {
       from: env.FROM_EMAIL,
       to: to.split(',').map((s) => s.trim()).filter(Boolean),
       reply_to: v.courriel,
-      subject: `Message du site : ${v.prenom} ${v.nom}`.slice(0, 200),
+      subject: `Message du site (${v.sujet}) : ${v.prenom} ${v.nom}`.slice(0, 200),
       html,
     }),
   });
