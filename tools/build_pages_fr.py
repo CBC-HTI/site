@@ -656,7 +656,7 @@ VIDS = [('ZSG9N8RkeEI', 'Misyon, Vizyon, Valè', 'CBC · Jingle 2026'),
 vids = ''.join(f'<div class="vid vsm" data-embed="https://www.youtube-nocookie.com/embed/{v}?autoplay=1&amp;rel=0" data-title="{t}"><img class="poster" src="../img/yt/{v}.webp" alt="" width="960" height="540" loading="lazy"><button class="play" type="button" aria-label="Lire la vidéo : {t}"><span></span></button><div class="cap"><b>{t}</b><span>{c}</span></div></div>' for v, t, c in VIDS)
 # Nov 23 (Tamara): 4 well-being videos (YouTube playlist 'Un monde de bien-etre', uploaded by Thierry Prinston), her order + intro text
 WB = [('m4lsvqLES2U', 'Respire ak bon dispozisyon mantal'), ('o5OWWQWtFSw', 'Kohérans aktif'),
-      ('hvHdU6jkjag', 'Respiration konsantre sou kè nou'), ('qxlu6eqjTm8', 'Meditasyon gide')]
+      ('hvHdU6jkjag', 'Respiration konsantre sou kè nou'), ('SKV9Jy7VmVg', 'Meditasyon gide')]
 wbv = ''.join(f'<div class="vid vsm" data-embed="https://www.youtube-nocookie.com/embed/{v}?autoplay=1&amp;rel=0" data-title="{t}"><img class="poster" src="../img/yt/{v}.webp" alt="" width="960" height="540" loading="lazy"><button class="play" type="button" aria-label="Lire la vidéo : {t}"><span></span></button><div class="cap"><b>{t}</b><span>Un monde de bien-être</span></div></div>' for v, t in WB)
 IGS = [('Culligan', 'culligan_cbc', 'var(--cul)', '#fff'), ('Brizz', 'brizz_cbc', 'var(--brizz)', 'var(--brizz-ink)'),
        ('Frooty', 'frooty.cbc', 'var(--frooty)', '#fff'), ('Active', 'active.cbc', 'var(--active)', 'var(--active-ink)')]
