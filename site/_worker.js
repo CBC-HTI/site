@@ -6,6 +6,7 @@
 //   FROM_EMAIL      e.g.  CBC Candidatures <candidatures@VERIFIED-DOMAIN>
 //   TO_EMAIL        review link: Yann's address. At launch: ressourceshumaines@cbc.ht (comma-separate for several)
 //   CONTACT_TO      optional, Contact page messages (falls back to TO_EMAIL). At launch: the address Daina picks (e.g. info@cbc.ht)
+//   TURNSTILE_SECRET secret, Cloudflare Turnstile (Nov 24, security review M1). Without it the forms do NOT send (fail closed).
 // No application is stored on the site: it only passes through to the e-mail.
 
 const MAX_FILE = 5 * 1024 * 1024;
@@ -22,6 +23,35 @@ const json = (body, status = 200) =>
   new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' } });
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const clean = (v, max = 2000) => (typeof v === 'string' ? v.trim().slice(0, max) : '');
+// Origin check that never crashes ('Origin: null' used to give a 500)
+function badOrigin(request) {
+  const o = request.headers.get('origin');
+  if (!o) return false;
+  try { return new URL(o).host !== new URL(request.url).host; } catch { return true; }
+}
+// Nov 24 (security review M1): Cloudflare Turnstile, checked here on the server. Token field: cf-turnstile-response.
+async function humanOk(form, request, env) {
+  const token = clean(form.get('cf-turnstile-response'), 2048);
+  if (!token) return false;
+  const body = new FormData();
+  body.append('secret', env.TURNSTILE_SECRET);
+  body.append('response', token);
+  const ip = request.headers.get('cf-connecting-ip');
+  if (ip) body.append('remoteip', ip);
+  try {
+    const r = await fetch('https://challenges.cloudflare.com/turnstile/v0/siteverify', { method: 'POST', body });
+    const j = await r.json();
+    return j.success === true;
+  } catch { return false; }
+}
+// Nov 24 (security review M2): check what the file really is, not only its name
+function realType(buf, ext) {
+  const b = new Uint8Array(buf.slice(0, 8));
+  const pdf = b[0] === 0x25 && b[1] === 0x50 && b[2] === 0x44 && b[3] === 0x46; // %PDF
+  const zip = b[0] === 0x50 && b[1] === 0x4b && b[2] === 0x03 && b[3] === 0x04; // PK.. (docx)
+  const ole = b[0] === 0xd0 && b[1] === 0xcf && b[2] === 0x11 && b[3] === 0xe0; // old .doc
+  return (ext === 'pdf' && pdf) || (ext === 'docx' && zip) || (ext === 'doc' && ole);
+}
 
 function b64(buf) {
   const bytes = new Uint8Array(buf);
@@ -31,9 +61,7 @@ function b64(buf) {
 }
 
 async function candidature(request, env) {
-  const url = new URL(request.url);
-  const origin = request.headers.get('origin');
-  if (origin && new URL(origin).host !== url.host) return json({ ok: false, error: 'Requête refusée.' }, 403);
+  if (badOrigin(request)) return json({ ok: false, error: 'Requête refusée.' }, 403);
   if (!(request.headers.get('content-type') || '').includes('multipart/form-data')) return json({ ok: false, error: 'Formulaire invalide.' }, 400);
   if (Number(request.headers.get('content-length') || 0) > 12 * 1024 * 1024) return json({ ok: false, error: 'Les fichiers sont trop lourds (5 Mo maximum chacun).' }, 413);
 
@@ -57,13 +85,16 @@ async function candidature(request, env) {
     if (!OK_EXT.test(file.name)) return json({ ok: false, error: `${label} : envoyez un fichier PDF ou Word.` }, 400);
     if (file.size > MAX_FILE) return json({ ok: false, error: `${label} : 5 Mo maximum.` }, 400);
     const ext = file.name.split('.').pop().toLowerCase();
+    const buf = await file.arrayBuffer();
+    if (!realType(buf, ext)) return json({ ok: false, error: `${label} : envoyez un fichier PDF ou Word.` }, 400);
     const who = `${v.prenom}-${v.nom}`.normalize('NFD').replace(/[^\w-]+/g, '').slice(0, 60);
-    attachments.push({ filename: `${key === 'cv' ? 'CV' : 'Lettre'}_${who}.${ext}`, content: b64(await file.arrayBuffer()) });
+    attachments.push({ filename: `${key === 'cv' ? 'CV' : 'Lettre'}_${who}.${ext}`, content: b64(buf) });
   }
 
-  if (!env.RESEND_API_KEY || !env.FROM_EMAIL || !env.TO_EMAIL) {
+  if (!env.RESEND_API_KEY || !env.FROM_EMAIL || !env.TO_EMAIL || !env.TURNSTILE_SECRET) {
     return json({ ok: false, error: "L'envoi en ligne n'est pas encore activé. Écrivez à ressourceshumaines@cbc.ht avec votre CV." }, 503);
   }
+  if (!(await humanOk(form, request, env))) return json({ ok: false, error: 'La vérification anti-robot a échoué. Rechargez la page et réessayez.' }, 400);
 
   const rows = LABELS.filter(([k]) => v[k]).map(([k, l]) =>
     `<tr><td style="padding:6px 14px 6px 0;color:#555;vertical-align:top;white-space:nowrap">${esc(l)}</td><td style="padding:6px 0">${esc(v[k]).replace(/\n/g, '<br>')}</td></tr>`).join('');
@@ -98,9 +129,7 @@ const C_LABELS = [['prenom', 'Prénom'], ['nom', 'Nom'], ['courriel', 'Courriel'
 const C_REQUIRED = ['prenom', 'nom', 'courriel', 'message'];
 
 async function contact(request, env) {
-  const url = new URL(request.url);
-  const origin = request.headers.get('origin');
-  if (origin && new URL(origin).host !== url.host) return json({ ok: false, error: 'Requête refusée.' }, 403);
+  if (badOrigin(request)) return json({ ok: false, error: 'Requête refusée.' }, 403);
   if (Number(request.headers.get('content-length') || 0) > 64 * 1024) return json({ ok: false, error: 'Message trop long.' }, 413);
 
   let form;
@@ -114,9 +143,10 @@ async function contact(request, env) {
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.courriel)) return json({ ok: false, error: 'Adresse courriel invalide.' }, 400);
 
   const to = env.CONTACT_TO || env.TO_EMAIL;
-  if (!env.RESEND_API_KEY || !env.FROM_EMAIL || !to) {
+  if (!env.RESEND_API_KEY || !env.FROM_EMAIL || !to || !env.TURNSTILE_SECRET) {
     return json({ ok: false, error: "L'envoi en ligne n'est pas encore activé. Écrivez-nous à info@cbc.ht ou appelez le +509 3702-1701." }, 503);
   }
+  if (!(await humanOk(form, request, env))) return json({ ok: false, error: 'La vérification anti-robot a échoué. Rechargez la page et réessayez.' }, 400);
 
   const rows = C_LABELS.filter(([k]) => v[k]).map(([k, l]) =>
     `<tr><td style="padding:6px 14px 6px 0;color:#555;vertical-align:top;white-space:nowrap">${esc(l)}</td><td style="padding:6px 0">${esc(v[k]).replace(/\n/g, '<br>')}</td></tr>`).join('');

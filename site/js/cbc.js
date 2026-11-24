@@ -1,3 +1,5 @@
+/* Nov 24: Cloudflare Turnstile (anti-robot) loads only on pages with a form widget */
+if(document.querySelector('.cf-turnstile')){const s=document.createElement('script');s.src='https://challenges.cloudflare.com/turnstile/v0/api.js';s.async=true;s.defer=true;document.head.appendChild(s)}
 (()=>{
 const b=document.querySelector('.burger'),n=document.getElementById('nav');
 if(b)b.addEventListener('click',()=>{const o=n.classList.toggle('open');b.setAttribute('aria-expanded',o)});
@@ -24,7 +26,7 @@ if(f){const msg=f.querySelector('.msg'),btn=f.querySelector('button[type=submit]
       if(r.ok&&j.ok){f.reset();say(T[1])}
       else say((L==='fr'&&j.error)||T[2],1)}
     catch(_){say(T[3],1)}
-    btn.disabled=false})}
+    if(window.turnstile)try{turnstile.reset()}catch(_){};btn.disabled=false})}
 })();
 /* v5.2 dropdowns: chevron toggles (touch + keyboard), Esc and outside click close */
 document.querySelectorAll('.dd-t').forEach(t=>t.addEventListener('click',e=>{e.stopPropagation();const d=t.parentElement,o=!d.classList.contains('open');document.querySelectorAll('.dd.open').forEach(x=>{x.classList.remove('open');x.querySelector('.dd-t').setAttribute('aria-expanded','false')});d.classList.toggle('open',o);t.setAttribute('aria-expanded',o)}));
@@ -50,5 +52,5 @@ f.addEventListener('submit',async e=>{e.preventDefault();
     if(r.ok&&j.ok){f.reset();say(T[3])}
     else say((L==='fr'&&j.error)||T[4],1)}
   catch(_){say(T[5],1)}
-  btn.disabled=false});
+  if(window.turnstile)try{turnstile.reset()}catch(_){};btn.disabled=false});
 })();

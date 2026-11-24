@@ -188,8 +188,8 @@ def sitemap():
         '# Review link: kept out of Google until launch (a CBC_LAUNCH=1 build switches this)\nUser-agent: *\nDisallow: /\n')
 
 
-CSP = ("default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.ytimg.com; "
-       "font-src 'self'; connect-src 'self'; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://maps.google.com https://www.google.com; "
+CSP = ("default-src 'self'; script-src 'self' 'unsafe-inline' https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.ytimg.com; "
+       "font-src 'self'; connect-src 'self'; frame-src https://challenges.cloudflare.com https://www.youtube-nocookie.com https://www.youtube.com https://maps.google.com https://www.google.com; "
        "form-action 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'self'")
 
 

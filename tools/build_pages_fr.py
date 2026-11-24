@@ -570,6 +570,11 @@ P['temoignages'] = ('Témoignages', "Ce que nos collaborateurs disent de leur tr
 ''')
 
 # ---------------------------------------------------------------- OFFRE D'EMPLOI
+# Nov 24 (security review M1): Cloudflare Turnstile on both forms. Paste the PUBLIC site key here (Cloudflare > Turnstile, hostnames
+# cbc-review-ygb.pages.dev, cbc.ht, www.cbc.ht). The secret key goes in Cloudflare Pages as TURNSTILE_SECRET. Empty = no widget, forms do not send.
+TURNSTILE_SITEKEY = ''
+TS_DIV = f'<div class="cf-turnstile" data-sitekey="{TURNSTILE_SITEKEY}" data-language="auto" style="margin:14px 0"></div>' if TURNSTILE_SITEKEY else ''
+
 P['offre-d-emploi'] = ("Offre d'emploi", "Les offres d'emploi de la Caribbean Bottling Company. Candidature spontanée.", f'''
 <section class="wrap phero">
   {crumb('Travailler à la CBC', 'temoignages', "Offre d'emploi")}
@@ -611,6 +616,7 @@ P['offre-d-emploi'] = ("Offre d'emploi", "Les offres d'emploi de la Caribbean Bo
         <p class="note">PDF ou Word, 5 Mo maximum par fichier.</p>
         <label for="c-i">Informations complémentaires</label><textarea id="c-i" name="infos"></textarea>
         <div class="hp" aria-hidden="true"><label for="c-w">Site web</label><input id="c-w" name="site_web" tabindex="-1" autocomplete="off"></div>
+        {TS_DIV}
         <button class="pill navy" type="submit">Soumettre</button>
         <p class="msg" role="status" aria-live="polite"></p>
       </form>
@@ -720,6 +726,7 @@ P['contact'] = ('Contactez-nous', "Contactez la Caribbean Bottling Company : adr
         <label for="f-t">Téléphone</label><input id="f-t" name="telephone" type="tel" autocomplete="tel">
         <label for="f-m">Commentaire ou message *</label><textarea id="f-m" name="message" required></textarea>
         <div class="hp" aria-hidden="true"><label for="f-w">Site web</label><input id="f-w" name="site_web" tabindex="-1" autocomplete="off"></div>
+        {TS_DIV}
         <button class="pill navy" type="submit">Envoyer</button>
         <p class="msg" role="status" aria-live="polite"></p>
       </form>

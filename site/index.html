@@ -297,7 +297,7 @@ f.addEventListener('submit',async e=>{e.preventDefault();
     if(r.ok&&j.ok){f.reset();say(T[3])}
     else say((L==='fr'&&j.error)||T[4],1)}
   catch(_){say(T[5],1)}
-  btn.disabled=false});
+  if(window.turnstile)try{turnstile.reset()}catch(_){};btn.disabled=false});
 })();</script>
 </body>
 </html>
