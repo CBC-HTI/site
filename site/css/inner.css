@@ -1063,3 +1063,12 @@ h1,.phero h1{line-height:1.1}.h2,h2{line-height:1.15}
   .dd-p:before{top:-28px;height:28px;left:-24px;right:-24px}
   nav:has(.dd:hover) .dd:not(:hover):not(.open) .dd-p{transition-delay:0s,0s,0s;visibility:hidden;opacity:0}
 }
+
+/* ===== Nov 25 (Tamara via Yann): titles in serif, descriptions in sans serif.
+   Titles keep Libertinus Serif, quotes keep Ovo. Text, menus, buttons, labels -> Instrument Sans. ===== */
+body,button,input,select,textarea{font-family:Ins,system-ui,-apple-system,"Segoe UI",sans-serif;font-weight:400}
+body{font-size:17px;line-height:1.6}
+b,strong{font-family:inherit}
+.pill,nav.main .top,nav.main>a,.k,.bt span,.yr .w,.meta span,.chips span,.txt,.mbe-t .txt,.ft h4,.form label,.job-form legend,.next em,.lang a{font-family:Ins,system-ui,-apple-system,"Segoe UI",sans-serif}
+:is(h1,h2[data-h1]),h2,h3,h4,.h2,.statement,.blk h3,.next b,.yt b,.made-band p,.links a b,.figs b,.figs2 b,.yr .y,.st .y,.ov b,.team figcaption b,.tq figcaption b,.pgrid b,.ask-tel,.mbe h2,.ft .big,.vid .cap b,.others b,.job b,.ct .tel a,.ivv figcaption b{font-family:Lib,Georgia,"Times New Roman",serif}
+.voice blockquote,.tq blockquote{font-family:Ovo,Georgia,serif}
