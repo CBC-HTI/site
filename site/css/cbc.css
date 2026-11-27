@@ -1290,3 +1290,9 @@ b,strong{font-family:inherit}
 .pill,nav.main .top,nav.main>a,.k,.bt span,.yr .w,.meta span,.chips span,.txt,.mbe-t .txt,.ft h4,.form label,.job-form legend,.next em,.lang a{font-family:Ins,system-ui,-apple-system,"Segoe UI",sans-serif}
 :is(:is(h1,h2[data-h1]),h2[data-h1]),h2,h3,h4,.h2,.statement,.blk h3,.next b,.yt b,.made-band p,.links a b,.figs b,.figs2 b,.yr .y,.st .y,.ov b,.team figcaption b,.tq figcaption b,.pgrid b,.ask-tel,.mbe h2,.ft .big,.vid .cap b,.others b,.job b,.ct .tel a,.ivv figcaption b{font-family:Lib,Georgia,"Times New Roman",serif}
 .voice blockquote,.tq blockquote{font-family:Ovo,Georgia,serif}
+
+/* Nov 27 (Yann): timeline on phones, dot no longer on the year: text moves right of the line, dot level with the middle of the year */
+@media (max-width:860px){
+  .st{padding-left:52px}
+  .st:after{top:calc(14px + clamp(52px,5.4vw,84px)*.85/2)}
+}
