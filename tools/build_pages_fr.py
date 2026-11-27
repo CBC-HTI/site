@@ -465,7 +465,7 @@ def product(key, cls, logo, lw, lh, kicker, h1, h1lang, lead, meta, btl, specs, 
 
 CUL_P1 = """<p>En 1973, Sada et Debrosse, devenue plus tard Caribbean Bottling Company S.A. (CBC), est la première société en dehors des États-Unis ayant reçu la licence pour embouteiller de l'eau sous le label Culligan, leader mondial dans le traitement de l'eau.</p>
 <p>Depuis plus de 50 ans, Culligan est et demeure la meilleure eau. Pure et Simple. Nous embouteillons l'eau Culligan pour toutes occasions de consommations : en format 20 oz., 1.5 L et 5 gallons.</p>
-<p>Notre bouteille de 20 oz est maintenant transparente&nbsp;: plus facile à recycler et plus respectueuse de l'environnement.</p>"""
+<p>Nos bouteilles de 20 oz et 1.5&nbsp;L sont maintenant transparentes&nbsp;: plus faciles à recycler et plus respectueuses de l'environnement.</p>"""
 CUL_P2 = """<p>L'eau Culligan est une eau purifiée qui provient de la nappe phréatique profonde et qui subit un traitement par osmose inverse. Ce traitement est effectué par des systèmes de filtration Culligan de haute qualité qui permettent d'enlever 99% des matières en suspension et ozonée pour prévenir tout risque de contamination microbienne.</p>
 <p>L'eau Culligan suit les règlements et standards de IBWA (International Bottled Water Association) et de l'OMS (Organisation Mondiale de la Santé).</p>"""
 product('culligan', 'p-cul', 'logo-culligan-white.webp', 530, 160, 'Eau purifiée · depuis 1973', 'Pure et Simple.', '',
