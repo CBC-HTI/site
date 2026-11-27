@@ -571,7 +571,7 @@ P['temoignages'] = ('Témoignages', "Ce que nos collaborateurs disent de leur tr
 # ---------------------------------------------------------------- OFFRE D'EMPLOI
 # Nov 24 (security review M1): Cloudflare Turnstile on both forms. Paste the PUBLIC site key here (Cloudflare > Turnstile, hostnames
 # cbc-review-ygb.pages.dev, cbc.ht, www.cbc.ht). The secret key goes in Cloudflare Pages as TURNSTILE_SECRET. Empty = no widget, forms do not send.
-TURNSTILE_SITEKEY = ''
+TURNSTILE_SITEKEY = '0x4AAAAAAGWAFX9yD_BG2Y_k'
 TS_DIV = f'<div class="cf-turnstile" data-sitekey="{TURNSTILE_SITEKEY}" data-language="auto" style="margin:14px 0"></div>' if TURNSTILE_SITEKEY else ''
 
 P['offre-d-emploi'] = ("Offre d'emploi", "Les offres d'emploi de la Caribbean Bottling Company. Candidature spontanée.", f'''
