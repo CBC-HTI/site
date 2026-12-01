@@ -5,14 +5,14 @@ homepage structured data. Writes: 404.html, sitemap.xml, robots.txt, _headers, _
 
 Two modes:
   review (default)    links/previews point at https://cbc-review-ygb.pages.dev, Google kept out (noindex + robots Disallow)
-  CBC_LAUNCH=1        links point at https://cbc.ht, noindex removed, robots allows Google + lists the sitemap
+  CBC_LAUNCH=1        links point at https://www.cbc.ht (DNS stays at HostGator: www CNAME -> pages.dev, cbc.ht 301 -> www), noindex removed, robots allows Google + lists the sitemap
 Languages: FR at the root (/histoire/), Kreyol under /ht/ (same slugs), English under /en/ (English slugs, EN below).
 A language shows in the switcher only once its page folder exists, so KR/EN appear by themselves when built."""
 import os, re, json, datetime
 
 SITE = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'site'))
 LAUNCH = os.environ.get('CBC_LAUNCH') == '1'
-BASE = 'https://cbc.ht' if LAUNCH else 'https://cbc-review-ygb.pages.dev'
+BASE = 'https://www.cbc.ht' if LAUNCH else 'https://cbc-review-ygb.pages.dev'
 
 FR_SLUGS = ['', 'cbc', 'histoire', 'vision-et-mission', 'monde-de-bien-etre', 'notre-equipe', 'controle-de-qualite', 'communaute',
             'produits', 'culligan', 'brizz', 'frooty', 'active', 'offre-d-emploi', 'temoignages', 'media', 'contact']

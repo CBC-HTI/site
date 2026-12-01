@@ -1,3 +1,5 @@
-# Review link: kept out of Google until launch (a CBC_LAUNCH=1 build switches this)
 User-agent: *
-Disallow: /
+Allow: /
+Disallow: /api/
+
+Sitemap: https://www.cbc.ht/sitemap.xml
