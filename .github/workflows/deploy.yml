@@ -38,6 +38,12 @@ jobs:
     # Machine virtuelle fournie par GitHub pour exécuter les étapes.
     runs-on: ubuntu-latest
 
+    # Rattache le job à l'environnement GitHub "staging".
+    # Les secrets FTP_SERVER, STAGING_FTP_USERNAME et STAGING_FTP_PASSWORD
+    # sont stockés dans cet environnement : sans cette ligne, le job ne
+    # peut pas les lire (erreur "Input required and not supplied: server").
+    environment: staging
+
     steps:
       # Étape 1 : récupérer le code du dépôt sur la machine temporaire.
       - uses: actions/checkout@v4
@@ -116,10 +122,13 @@ jobs:
             README.md
 
 # ==========================================================================
-# Secrets à créer dans GitHub (Settings > Secrets and variables > Actions) :
-#   FTP_SERVER             adresse du serveur FTP
-#   STAGING_FTP_USERNAME   compte FTP limité à staging/
-#   STAGING_FTP_PASSWORD
-#   PROD_FTP_USERNAME      compte FTP limité à public_html/  (à placer dans
-#   PROD_FTP_PASSWORD      l'environnement "production")
+# Secrets à créer dans GitHub (Settings > Environments) :
+#   Environnement "staging" :
+#     FTP_SERVER             adresse du serveur FTP
+#     STAGING_FTP_USERNAME   compte FTP limité à staging/
+#     STAGING_FTP_PASSWORD
+#   Environnement "production" :
+#     FTP_SERVER             adresse du serveur FTP
+#     PROD_FTP_USERNAME      compte FTP limité à public_html/
+#     PROD_FTP_PASSWORD
 # ==========================================================================
