@@ -68,6 +68,7 @@ jobs:
 
           # Dossier de destination sur le serveur. Le "/" final est obligatoire.
           server-dir: staging/
+          local-dir: ./site/
 
           # Fichier mémorisant ce qui a déjà été envoyé : seuls les fichiers
           # modifiés sont renvoyés aux déploiements suivants (plus rapide).
