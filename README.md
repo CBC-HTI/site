@@ -8,7 +8,7 @@ Réalisé par YGB Studios.
 - `site/` : le site, à publier tel quel à la racine du domaine (www.cbc.ht).
 - `site/.htaccess` : redirections des anciennes adresses cbc.ht, https, en-têtes de sécurité, cache.
 - `site/api/` : les deux formulaires (PHP).
-  - `contact.php` : page Contact. Le sujet choisi envoie vers info@, marketing@ ou ressourceshumaines@.
+  - `message.php` : page Contact. Le sujet choisi envoie vers info@, marketing@ ou ressourceshumaines@.
   - `candidature.php` : page Offre d'emploi, avec CV et lettre en pièces jointes (PDF ou Word, 5 Mo max).
   - Rien n'est enregistré sur le serveur : les messages partent par courriel.
 

@@ -1,5 +1,5 @@
 <?php
-// Shared code for the two site forms (contact.php, candidature.php).
+// Shared code for the two site forms (message.php, candidature.php).
 // Settings live in config.php (same folder, never in Git). See config.example.php.
 
 if (basename($_SERVER['SCRIPT_FILENAME'] ?? '') === basename(__FILE__)) { http_response_code(404); exit; }
