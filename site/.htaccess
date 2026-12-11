@@ -26,7 +26,7 @@ RewriteCond %{HTTPS} !=on
 RewriteCond %{HTTP:X-Forwarded-Proto} !https
 RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
 
-# Always https (also behind a proxy / Cloudflare)
+# Always https (also behind a proxy / Cloudflare) jhj
 #RewriteCond %{HTTPS} !=on
 #RewriteCond %{SERVER_PORT} !^443$
 #RewriteCond %{HTTP:X-Forwarded-Proto} !https

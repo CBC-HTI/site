@@ -113,6 +113,7 @@ jobs:
 
           # Dossier du site en ligne.
           server-dir: public_html/
+          local-dir: ./site/
 
           state-name: .ftp-deploy-sync-state-prod.json
 
