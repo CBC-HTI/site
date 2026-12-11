@@ -112,7 +112,7 @@ jobs:
           protocol: ftps
 
           # Dossier du site en ligne.
-          server-dir: public_html/
+          server-dir: /
           local-dir: ./site/
 
           state-name: .ftp-deploy-sync-state-prod.json
