@@ -1,4 +1,3 @@
-/* CBC site styles. home.css = approved homepage (Oct 22), inner.css = menus + inner pages. Generated: edit those two. */
 @font-face{font-family:Bri;src:url(../fonts/bricolage-grotesque-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:Bri;src:url(../fonts/bricolage-grotesque-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
 @font-face{font-family:Bri;src:url(../fonts/bricolage-grotesque-latin-800-normal.woff2) format("woff2");font-weight:800;font-display:swap}
@@ -21,8 +20,6 @@ a{color:inherit;text-decoration:none}
 :focus-visible{outline:3px solid var(--green);outline-offset:3px}
 .skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:12px;background:#fff;padding:10px 14px;z-index:99}
 :is(h1,h2[data-h1]),h2,h3{font-weight:800;letter-spacing:-.04em;line-height:.9}
-
-/* header */
 header{position:sticky;top:0;z-index:50;background:rgba(255,245,230,.92);backdrop-filter:saturate(1.4) blur(10px)}
 .hd{display:flex;align-items:center;justify-content:space-between;height:84px}
 .hd .logo img{height:50px;width:auto}
@@ -32,8 +29,6 @@ nav.main > a:not(.pill):hover{color:var(--green)}
 .lang a{padding:6px 7px;border-radius:999px}.lang a[aria-current]{background:var(--navy);color:#fff}
 .burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer}
 .burger span{display:block;width:24px;height:2.5px;border-radius:2px;background:var(--navy);margin:5px auto}
-
-/* hero */
 .hero{position:relative;padding-top:clamp(24px,4vw,56px);padding-bottom:40px;min-height:calc(100svh - 84px);display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:20px}
 .hero :is(h1,h2[data-h1]){font-size:clamp(56px,7.4vw,120px)}
 .hero :is(h1,h2[data-h1]) .g{color:var(--green);display:block}
@@ -48,16 +43,12 @@ nav.main > a:not(.pill):hover{color:var(--green)}
 .bt:hover:before{transform:translateX(-50%) scale(1.12)}
 .bt span{position:absolute;bottom:-34px;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
 @keyframes bob{50%{translate:0 -12px}}
-
-/* ribbon */
 .rib-wrap{overflow:hidden;padding:56px 0 30px;margin-top:0}
 .ribbon{position:relative;z-index:3;background:var(--green);color:#fff;transform:rotate(-2.2deg);margin:0 -40px;padding:20px 0;overflow:hidden;white-space:nowrap;box-shadow:0 10px 0 var(--navy)}
 .ribbon .m{display:inline-block;animation:mq 30s linear infinite;font-weight:800;font-size:clamp(24px,2.6vw,36px);letter-spacing:-.02em}
 .ribbon b{display:inline-block;width:14px;height:14px;border-radius:50%;margin:0 32px;vertical-align:middle}
 .ribbon b:nth-of-type(4n+1){background:var(--brizz)}.ribbon b:nth-of-type(4n+2){background:#fff}.ribbon b:nth-of-type(4n+3){background:var(--active)}.ribbon b:nth-of-type(4n){background:#8FC3FF}
 @keyframes mq{to{transform:translateX(-50%)}}
-
-/* priorities */
 .prio{padding:var(--sec) 0 calc(var(--sec)*.8)}
 .prio .grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(32px,6vw,110px);align-items:start}
 .prio h2{font-size:clamp(40px,4.4vw,68px);margin-top:18px}
@@ -66,8 +57,6 @@ nav.main > a:not(.pill):hover{color:var(--green)}
 .prio li{counter-increment:p;display:flex;gap:22px;align-items:baseline;font-weight:600;font-size:clamp(21px,2vw,28px);line-height:1.2;letter-spacing:-.01em;padding:14px 0}
 .prio li:before{content:counter(p,decimal-leading-zero);flex:0 0 52px;height:52px;border-radius:50%;display:grid;place-items:center;font-size:15px;font-weight:800;letter-spacing:0;color:#fff;background:var(--dot);transform:translateY(-4px)}
 .prio li{--dot:var(--green)}
-
-/* brand blocks */
 .brands{padding-bottom:calc(var(--sec)*.6)}
 .brands .intro{display:flex;justify-content:space-between;align-items:end;gap:40px;flex-wrap:wrap;margin-bottom:clamp(80px,9vw,140px)}
 .brands .intro h2{font-size:clamp(44px,5.4vw,84px);max-width:800px;margin-top:18px}
@@ -92,8 +81,6 @@ nav.main > a:not(.pill):hover{color:var(--green)}
 .b-brizz{background:var(--brizz);color:var(--brizz-ink)}.b-brizz .disc{background:#FFE07A}.b-brizz .pill{background:var(--brizz-ink);color:var(--brizz)}.b-brizz .meta span{background:rgba(59,26,14,.1)}
 .b-frooty{background:var(--frooty);color:#fff}.b-frooty .disc{background:#F25A57}.b-frooty .pill{background:#fff;color:var(--frooty)}
 .b-active{background:var(--active);color:var(--active-ink)}.b-active .disc{background:#FFB25C}.b-active .pill{background:var(--active-ink);color:#FFB25C}.b-active .meta span{background:rgba(46,19,0,.1)}
-
-/* timeline (pinned sideways scroll) */
 .since{position:relative;height:340vh;background:var(--navy);color:#fff}
 .since .pin{position:sticky;top:0;height:100svh;overflow:hidden;display:flex;flex-direction:column;justify-content:center}
 .since .head{display:flex;justify-content:space-between;align-items:end;gap:40px;flex-wrap:wrap}
@@ -110,8 +97,6 @@ nav.main > a:not(.pill):hover{color:var(--green)}
 .yr.on img{transform:none;opacity:1}
 .prog{position:absolute;left:var(--gut);right:var(--gut);bottom:36px;height:4px;border-radius:4px;background:rgba(255,255,255,.15)}
 .prog i{display:block;height:100%;width:0;border-radius:4px;background:linear-gradient(90deg,var(--cul),var(--frooty),var(--brizz),var(--active))}
-
-/* quality */
 .qual{padding:var(--sec) 0}
 .qual .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(40px,6vw,100px);align-items:center}
 .qual .ph{border-radius:clamp(28px,3vw,44px);overflow:hidden;aspect-ratio:1.25}
@@ -121,8 +106,6 @@ nav.main > a:not(.pill):hover{color:var(--green)}
 .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
 .chips span{padding:10px 18px;border-radius:999px;background:#fff;font-weight:600;font-size:14px;box-shadow:inset 0 0 0 1.5px var(--cream-d)}
 .made{margin-top:30px;font-weight:800;font-size:clamp(22px,2vw,28px);letter-spacing:-.02em;line-height:1.15;color:var(--green)}
-
-/* community */
 .comm{margin:0 var(--gut);border-radius:clamp(28px,3.4vw,52px);background:var(--green);color:#fff;padding:clamp(56px,7vw,110px) clamp(28px,5vw,84px)}
 .comm .head{display:flex;justify-content:space-between;align-items:end;gap:40px;flex-wrap:wrap}
 .comm h2{font-size:clamp(40px,4.6vw,72px);max-width:680px;margin-top:16px}
@@ -132,8 +115,6 @@ nav.main > a:not(.pill):hover{color:var(--green)}
 .figs span{display:block;margin-top:14px;color:#E1F5E8;max-width:260px}
 .comm .also{margin-top:48px;display:flex;flex-wrap:wrap;gap:10px}
 .comm .also span{padding:10px 18px;border-radius:999px;background:rgba(255,255,255,.16);font-weight:600;font-size:14px}
-
-/* quote */
 .voice{padding:var(--sec) 0}
 .voice .in{max-width:1100px;position:relative}
 .voice .mark{font-weight:800;font-size:clamp(140px,16vw,260px);line-height:1;color:var(--brizz);height:.42em;overflow:visible;margin-bottom:.22em}
@@ -142,8 +123,6 @@ nav.main > a:not(.pill):hover{color:var(--green)}
 .voice cite b{color:var(--navy)}
 .voice .acts{margin-top:36px;display:flex;gap:14px;flex-wrap:wrap}
 .pill.line{box-shadow:inset 0 0 0 2px var(--navy)}
-
-/* media: video, player loads only on play */
 .media{padding-bottom:var(--sec)}
 .mhead{display:flex;justify-content:space-between;align-items:end;gap:40px;flex-wrap:wrap;margin-bottom:clamp(32px,4vw,56px)}
 .mhead h2{font-size:clamp(44px,5.4vw,84px);margin-top:18px}
@@ -161,8 +140,6 @@ nav.main > a:not(.pill):hover{color:var(--green)}
 .vid .cap b{display:block;font-weight:800;font-size:clamp(24px,2.6vw,40px);letter-spacing:-.03em;line-height:1}
 .vid .cap span{display:block;margin-top:8px;font-size:14px;font-weight:600;color:#C9DAEA}
 .vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0;z-index:3}
-
-/* footer */
 footer{background:var(--navy-d);color:#C9DAEA;font-size:15px}
 .ft{display:grid;grid-template-columns:1.2fr 1fr 1fr 1fr;gap:40px;padding-top:88px;padding-bottom:56px}
 .ft .logo{height:64px;width:auto}
@@ -173,7 +150,6 @@ footer{background:var(--navy-d);color:#C9DAEA;font-size:15px}
 .stripe{display:grid;grid-template-columns:repeat(4,1fr);height:8px}
 .stripe i:nth-child(1){background:var(--cul)}.stripe i:nth-child(2){background:var(--brizz)}.stripe i:nth-child(3){background:var(--frooty)}.stripe i:nth-child(4){background:var(--active)}
 .legal{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding-top:20px;padding-bottom:26px;font-size:13px;color:#8FA9C2;border-top:1px solid rgba(255,255,255,.12)}
-
 @media (max-width:1100px){nav.main .hide-md{display:none}.ft{grid-template-columns:1fr 1fr}}
 @media (max-width:860px){
   body{font-size:16px}
@@ -216,11 +192,7 @@ footer{background:var(--navy-d);color:#C9DAEA;font-size:15px}
   *,*:before{animation:none!important;transition:none!important}
   .blk .bottles img{opacity:1;transform:rotate(var(--r,0deg))}
 }
-
-/* menus: plain top links since Oct 23 (no dropdowns) */
 nav.main > a[aria-current]:not(.pill){color:var(--green)}
-
-/* ===== inner pages ===== */
 .crumb{display:flex;gap:10px;align-items:center;color:var(--green)}
 .crumb a:hover{text-decoration:underline}
 .crumb span{opacity:.5}
@@ -251,15 +223,11 @@ nav.main > a[aria-current]:not(.pill){color:var(--green)}
 .split.rev>:first-child{order:2}
 .rph{border-radius:clamp(28px,3vw,44px);overflow:hidden}
 .rph img{width:100%;height:100%;object-fit:cover}
-
-/* numbered index list (A4) */
 .nlist{list-style:none;counter-reset:n}
 .nlist li{counter-increment:n;display:grid;grid-template-columns:64px 1fr;gap:20px;align-items:baseline;padding:22px 0;border-top:1.5px solid var(--cream-d);font-size:clamp(19px,1.6vw,23px);line-height:1.35;font-weight:600;letter-spacing:-.01em}
 .nlist li:last-child{border-bottom:1.5px solid var(--cream-d)}
 .nlist li:before{content:counter(n,decimal-leading-zero);width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:var(--dot,var(--green));color:#fff;font-size:14px;font-weight:800;transform:translateY(-6px)}
 .panel.navy .nlist li{border-color:rgba(255,255,255,.14)}
-
-/* link index (A4) */
 .links{border-top:2px solid var(--navy)}
 .links a{display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center;padding:clamp(22px,2.6vw,36px) 0;border-bottom:2px solid var(--navy);transition:padding .4s var(--ease),color .3s}
 .links a b{font-weight:800;font-size:clamp(30px,3.6vw,56px);letter-spacing:-.04em;line-height:1}
@@ -267,8 +235,6 @@ nav.main > a[aria-current]:not(.pill){color:var(--green)}
 .links a em{font-style:normal;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:var(--c,var(--green));color:#fff;font-weight:800;font-size:22px;transition:transform .4s var(--ease)}
 .links a:hover{padding-left:16px;color:var(--green)}
 .links a:hover em{transform:translateX(6px)}
-
-/* next page band (A10) */
 .next{display:block;margin:0 var(--gut) var(--sec);border-radius:clamp(28px,3.4vw,52px);background:var(--c,var(--navy));color:var(--ink,#fff);padding:clamp(40px,5vw,72px) clamp(26px,5vw,84px);position:relative;overflow:hidden}
 .next .k{opacity:.8}
 .next b{display:block;margin-top:12px;font-weight:800;font-size:clamp(40px,6vw,96px);letter-spacing:-.045em;line-height:.92}
@@ -276,8 +242,6 @@ nav.main > a[aria-current]:not(.pill){color:var(--green)}
 .next:hover em{transform:translateY(-50%) translateX(6px)}
 .next img{position:absolute;right:clamp(130px,16vw,260px);bottom:-60px;height:130%;width:auto;transform:rotate(10deg);transition:transform .7s var(--ease);filter:drop-shadow(0 30px 24px rgba(0,0,0,.25))}
 .next:hover img{transform:rotate(2deg) translateY(-14px)}
-
-/* histoire: staggered vertical timeline (A8) */
 .stag{position:relative;margin-top:clamp(48px,6vw,90px)}
 .stag:before{content:"";position:absolute;left:50%;top:0;bottom:0;width:3px;border-radius:3px;background:linear-gradient(var(--cul),var(--frooty),var(--brizz),var(--active));transform:translateX(-50%)}
 .st{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:clamp(60px,9vw,160px);align-items:center;padding:clamp(28px,3vw,48px) 0}
@@ -292,8 +256,6 @@ nav.main > a[aria-current]:not(.pill){color:var(--green)}
 .st:after{content:"";position:absolute;left:50%;top:50%;width:22px;height:22px;border-radius:50%;background:var(--cream);box-shadow:inset 0 0 0 5px var(--c);transform:translate(-50%,-50%)}
 .st:nth-child(even) .tx{order:2}
 .st:nth-child(odd) .tx{text-align:right}.st:nth-child(odd) .tx p{margin-left:auto}
-
-/* vision: huge statement + values */
 .statement{font-weight:800;font-size:clamp(46px,7vw,118px);line-height:.95;letter-spacing:-.045em}
 .statement .q{color:var(--brizz)}
 .values{display:flex;flex-wrap:wrap;gap:14px;margin-top:clamp(36px,4vw,56px)}
@@ -306,8 +268,6 @@ nav.main > a[aria-current]:not(.pill){color:var(--green)}
 .pdg blockquote p{font-size:clamp(19px,1.6vw,23px);line-height:1.45}
 .pdg blockquote p:first-child{font-weight:800;font-size:clamp(26px,2.6vw,40px);line-height:1.12;letter-spacing:-.025em}
 .pdg cite{display:block;font-style:normal;margin-top:30px;color:#2b4b6e}.pdg cite b{color:var(--navy)}
-
-/* team */
 .lead-dir{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(36px,6vw,100px);align-items:end}
 .lead-dir .rph{aspect-ratio:4/5}
 .lead-dir h2{font-size:clamp(52px,6.6vw,108px)}
@@ -323,8 +283,6 @@ nav.main > a[aria-current]:not(.pill){color:var(--green)}
 .team figcaption b{display:block;font-weight:800;font-size:clamp(20px,1.7vw,26px);letter-spacing:-.025em;line-height:1.05}
 .team figcaption span{display:block;margin-top:6px;font-size:15px;color:#2b4b6e;line-height:1.35}
 .team figcaption a{display:inline-block;margin-top:10px;font-weight:600;font-size:14px;border-bottom:2px solid var(--green)}
-
-/* quality */
 .fb{position:relative;margin:0 var(--gut);border-radius:clamp(28px,3.4vw,52px);overflow:hidden;min-height:min(78svh,720px);display:flex;align-items:flex-end;color:#fff}
 .fb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .fb:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(1,52,98,0) 30%,rgba(1,52,98,.85))}
@@ -339,8 +297,6 @@ nav.main > a[aria-current]:not(.pill){color:var(--green)}
 .made-band{margin:0 var(--gut);border-radius:clamp(28px,3.4vw,52px);background:var(--green);color:#fff;padding:clamp(48px,6vw,96px) clamp(26px,5vw,84px)}
 .made-band p{font-weight:800;font-size:clamp(34px,4.8vw,78px);line-height:.98;letter-spacing:-.04em;max-width:1150px}
 .made-band p span{color:var(--brizz)}
-
-/* community figures */
 .figs2{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,3vw,48px);margin-top:clamp(40px,5vw,72px)}
 .figs2 b{display:block;font-weight:800;font-size:clamp(76px,9vw,150px);line-height:.88;letter-spacing:-.055em}
 .figs2 span{display:block;margin-top:14px;color:#E1F5E8;max-width:340px;font-size:18px}
@@ -349,8 +305,6 @@ nav.main > a[aria-current]:not(.pill){color:var(--green)}
 .acts-list li:last-child{border-bottom:2px solid var(--navy)}
 .acts-list b{white-space:nowrap;font-weight:800;font-size:clamp(40px,4.6vw,76px);letter-spacing:-.05em;line-height:.9;color:var(--c,var(--green))}
 .acts-list span{font-size:clamp(18px,1.6vw,23px);font-weight:600;line-height:1.3}
-
-/* product pages */
 .pp{position:relative;margin:0 var(--gut);border-radius:clamp(28px,3.4vw,52px);display:grid;grid-template-columns:1fr 1fr;min-height:min(84svh,760px);overflow:hidden}
 .pp .t{padding:clamp(40px,5.5vw,90px);align-self:center;position:relative;z-index:2}
 .pp .crumb{color:inherit;opacity:.85}
@@ -388,8 +342,6 @@ nav.main > a[aria-current]:not(.pill){color:var(--green)}
 .others a b small{display:block;font-size:13px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;margin-bottom:8px;opacity:.85}
 .others a img{position:absolute;right:8%;bottom:-18%;height:110%;width:auto;transform:rotate(12deg);transition:transform .6s var(--ease);filter:drop-shadow(0 20px 16px rgba(0,0,0,.22))}
 .others a:hover img{transform:rotate(0) translateY(-16px)}
-
-/* testimonials */
 .tq{display:grid;grid-template-columns:1fr 1fr;gap:clamp(22px,3vw,44px);align-items:start}
 .tq figure{border-radius:clamp(26px,3vw,44px);padding:clamp(30px,3.6vw,54px);background:#fff}
 .tq figure:nth-child(even){margin-top:clamp(50px,7vw,110px)}
@@ -403,13 +355,9 @@ nav.main > a[aria-current]:not(.pill){color:var(--green)}
 .feat .mark{font-weight:800;font-size:clamp(130px,15vw,240px);line-height:1;height:.56em;margin-bottom:.12em;color:#fff}
 .feat blockquote{font-weight:800;font-size:clamp(32px,4.4vw,70px);line-height:1.02;letter-spacing:-.035em;max-width:1150px}
 .feat cite{display:block;font-style:normal;margin-top:30px;font-size:18px}
-
-/* jobs */
 .job{display:grid;grid-template-columns:1fr auto;gap:30px;align-items:center;padding:clamp(28px,3vw,44px) 0;border-top:2px solid var(--navy);border-bottom:2px solid var(--navy)}
 .job b{display:block;font-weight:800;font-size:clamp(34px,4.4vw,70px);letter-spacing:-.045em;line-height:.95}
 .job span{display:block;margin-top:12px;color:#2b4b6e}
-
-/* media */
 .ivs{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(16px,2vw,30px)}
 .ivs a{display:block}
 .ivs .ph{position:relative;aspect-ratio:4/5;border-radius:clamp(22px,2.4vw,36px);overflow:hidden;background:var(--navy)}
@@ -423,8 +371,6 @@ nav.main > a[aria-current]:not(.pill){color:var(--green)}
 .yt{display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap;margin:0 var(--gut) var(--sec);border-radius:clamp(28px,3.4vw,52px);background:var(--navy);color:#fff;padding:clamp(40px,5vw,72px) clamp(26px,5vw,84px)}
 .yt b{display:block;font-weight:800;font-size:clamp(36px,4.8vw,76px);letter-spacing:-.045em;line-height:.95;max-width:780px}
 .yt .pill{background:var(--brizz);color:var(--navy)}
-
-/* contact */
 .cgrid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,6vw,100px);align-items:start}
 .dense{display:grid;grid-template-columns:1fr 1fr;gap:34px 36px}
 .dense h2{font-size:13px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--green);margin-bottom:12px;line-height:1.2}
@@ -443,11 +389,8 @@ nav.main > a[aria-current]:not(.pill){color:var(--green)}
 .form .pill{margin-top:26px;border:0;cursor:pointer;font-family:inherit}
 .form .note{margin-top:14px;font-size:13px;color:#6b84a0}
 .form .ok{display:none;margin-top:16px;font-weight:600;color:var(--green)}
-
-/* reveal for inner pages */
 .rv{opacity:0;transform:translateY(34px);transition:opacity .8s,transform 1s var(--ease)}
 .rv.in{opacity:1;transform:none}
-
 @media (max-width:1100px){
   .team{grid-template-columns:repeat(3,1fr)}.team figure:nth-child(even){margin-top:0}.team figure:nth-child(3n+2){margin-top:50px}
   .ivs{grid-template-columns:1fr 1fr}
@@ -497,8 +440,6 @@ nav.main > a[aria-current]:not(.pill){color:var(--green)}
 }
 @media (max-width:420px){.team{grid-template-columns:1fr 1fr;gap:14px}.team figcaption b{font-size:18px}.team figcaption span{font-size:13px}}
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.st .pic img,.st .pic:before{opacity:1}.pp .bottles img{animation:none}}
-
-/* ===== company pages: calmer, corporate (Yann, Oct 22: carnival felt childish there) ===== */
 .vals li{font-size:clamp(26px,3.2vw,48px)}
 .corp .vals li i{background:var(--green);flex-basis:14px}
 .corp .statement .q{color:#7FD3A3}
@@ -519,9 +460,6 @@ nav.main > a[aria-current]:not(.pill){color:var(--green)}
 .corp .made-band p span{color:#C9F0D8}
 .corp .acts-list li{--c:var(--navy)!important}
 .corp .yt .pill{background:#fff;color:var(--navy)}
-
-/* ===== text layout v2 (Yann, Oct 23: layout felt repetitive / not professional) =====
-   One centred reading column, title above text, regular-weight body, no newspaper columns, no drop caps. */
 .phero :is(h1,h2[data-h1]){font-size:clamp(44px,5.6vw,88px);max-width:980px}
 .phero .lead{font-size:clamp(18px,1.4vw,21px);max-width:640px}
 .h2{font-size:clamp(32px,3.4vw,52px);line-height:1;letter-spacing:-.035em}
@@ -549,8 +487,6 @@ nav.main > a[aria-current]:not(.pill){color:var(--green)}
 .vals li{font-size:clamp(22px,2.2vw,32px);font-weight:600}
 .phero>.lead{max-width:820px}.phero>.lead{padding-right:clamp(0px,14vw,200px)}
 .job b{font-size:clamp(28px,3vw,44px)}
-
-/* ===== text + photos (v3, Oct 23: follow cbc.ht, every text block next to real photos) ===== */
 .tp{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,7vw,120px);align-items:center}
 .tp.rev .tp-ph{order:-1}
 .tp-t{max-width:560px}
@@ -576,22 +512,17 @@ nav.main > a[aria-current]:not(.pill){color:var(--green)}
 .phero :is(h1,h2[data-h1]){max-width:980px}.phero>.lead{max-width:640px;padding-right:0}
 .st .pic{height:clamp(220px,22vw,320px)}
 .st{padding:clamp(14px,1.6vw,24px) 0}
-/* one photo per text block (no small overlapping photo) */
 .tp-ph{padding-bottom:0}
 .tp-ph .a{width:100%;aspect-ratio:5/4}
 .tp-ph.tall .a{width:78%;aspect-ratio:4/5;margin-left:auto;margin-right:auto}
 @media (max-width:860px){.tp-ph{padding-bottom:0}.tp-ph.tall .a{width:100%;aspect-ratio:1}}
 .tp-ph.sq .a{aspect-ratio:1}
-
-/* ===== v4 scale (Yann, Oct 23: site felt "big, in your face", like zoomed in, and text heavy)
-   Whole site, homepage included: calmer type scale, tighter spacing, smaller corners. Same colours + motion. ===== */
 :root{--sec:clamp(64px,7vw,108px);--r:clamp(18px,1.8vw,28px)}
 :is(h1,h2[data-h1]),h2,h3{letter-spacing:-.03em;line-height:1.02}
 body{font-size:16.5px}
 .hd{height:72px}.hd .logo img{height:42px}
 nav.main{gap:clamp(18px,2.4vw,34px)}
 .pill{padding:12px 22px;font-size:14.5px}
-/* homepage */
 .hero{min-height:calc(88svh - 72px)}
 .hero :is(h1,h2[data-h1]){font-size:clamp(40px,4.6vw,70px)}
 .row{height:min(60vh,520px)}
@@ -612,7 +543,6 @@ nav.main{gap:clamp(18px,2.4vw,34px)}
 .vid .play{width:clamp(64px,6vw,88px)}
 .vid .cap b{font-size:clamp(20px,2vw,30px)}
 .ft{padding-top:64px;padding-bottom:44px}.ft .big{font-size:20px}
-/* inner pages */
 .phero{padding-top:clamp(28px,3.6vw,56px);padding-bottom:clamp(36px,4.4vw,64px)}
 .phero :is(h1,h2[data-h1]){font-size:clamp(34px,3.8vw,56px);max-width:860px}
 .phero .lead,.phero>.lead{font-size:clamp(17px,1.25vw,19px);margin-top:18px}
@@ -655,8 +585,6 @@ nav.main{gap:clamp(18px,2.4vw,34px)}
 .form h2{font-size:clamp(26px,2.2vw,34px)}
 .dense .tel a{font-size:clamp(20px,1.7vw,26px)}
 .ivs b{font-size:clamp(17px,1.3vw,20px)}
-
-/* text blocks: lighter reading (same words, shorter blocks, more air) */
 .tp{gap:clamp(36px,6vw,96px)}
 .tp-t{max-width:540px}
 .tp-b{font-size:17px;line-height:1.7}
@@ -672,8 +600,6 @@ nav.main{gap:clamp(18px,2.4vw,34px)}
 .minis{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(18px,2.4vw,36px);margin-top:clamp(28px,3vw,44px)}
 .minis b{display:block;font-weight:800;font-size:clamp(20px,1.6vw,24px);letter-spacing:-.02em;color:#FFB25C;padding-top:14px;border-top:3px solid #FFB25C}
 .minis p{margin-top:10px;font-size:15.5px;line-height:1.6;color:#C9DAEA}
-
-/* section link row under the header (replaces dropdowns + breadcrumbs) */
 .sub{display:flex;align-items:center;gap:22px;flex-wrap:wrap;padding-top:14px;padding-bottom:14px;border-bottom:1.5px solid var(--cream-d);font-size:14.5px;font-weight:600}
 .sub .up{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--green)}
 .sub div{display:flex;gap:6px;flex-wrap:wrap}
@@ -681,8 +607,6 @@ nav.main{gap:clamp(18px,2.4vw,34px)}
 .sub div a:hover{color:var(--navy);background:#fff}
 .sub div a[aria-current]{background:var(--navy);color:#fff}
 .sub+.pp,.sub+.fb{margin-top:clamp(16px,2vw,24px)!important}
-
-/* overview pages */
 .ov{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.2vw,32px)}
 .ov a{position:relative;display:block;background:#fff;border-radius:var(--r);overflow:hidden;transition:transform .4s var(--ease),box-shadow .4s}
 .ov a:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(1,52,98,.12)}
@@ -698,7 +622,6 @@ nav.main{gap:clamp(18px,2.4vw,34px)}
 .others.four a{min-height:clamp(300px,30vw,420px)}
 .others.four a img{height:88%;right:50%;transform:translateX(50%) rotate(8deg);bottom:22%}
 .others.four a:hover img{transform:translateX(50%) rotate(0) translateY(-12px)}
-
 @media (max-width:1100px){.ov{grid-template-columns:1fr 1fr}.others.four{grid-template-columns:1fr 1fr}.minis{grid-template-columns:1fr 1fr}}
 @media (max-width:860px){
   .hd{height:64px}.hd .logo img{height:36px}
@@ -719,8 +642,6 @@ nav.main{gap:clamp(18px,2.4vw,34px)}
 .others.four a img{height:68%;bottom:30%}
 .others.four a:hover img{transform:translateX(50%) rotate(0) translateY(-10px)}
 .pdg .mark{height:.5em;margin-bottom:.15em;line-height:1.05}
-
-/* v5 test (Oct 23): lighter text blocks. Facts as big figures, lead visible, rest folded (same words) */
 .facts{display:flex;flex-wrap:wrap;gap:clamp(18px,2.4vw,40px);margin:0 0 clamp(20px,2vw,28px)}
 .facts div{flex:1 1 150px;max-width:240px;padding-top:12px;border-top:2.5px solid var(--green)}
 .facts b{display:block;font-weight:800;font-size:clamp(34px,3.4vw,52px);letter-spacing:-.045em;line-height:1;color:var(--navy)}
@@ -737,8 +658,6 @@ nav.main{gap:clamp(18px,2.4vw,34px)}
 .more[open] summary{margin-bottom:1em}
 .more p+p{margin-top:1.1em}
 .tp-b .facts+p{font-size:clamp(18px,1.35vw,20px);line-height:1.6;color:var(--navy)}
-
-/* v5 (Oct 23): combined pages + Produits page with the 4 brands */
 .part{scroll-margin-top:84px}
 .part+.part{margin-top:clamp(20px,3vw,48px)}
 .plist{display:flex;flex-direction:column;gap:clamp(16px,2vw,28px);padding-bottom:var(--sec)}
@@ -746,11 +665,8 @@ nav.main{gap:clamp(18px,2.4vw,34px)}
 .pp .go{margin-top:clamp(20px,2vw,30px);background:#fff;color:var(--navy)}
 .pp.p-brizz .go,.pp.p-active .go{background:var(--navy);color:#fff}
 .pp a.ph{display:block}
-/* phone: the bottle row was taller than the phone allows (inner.css .row rule overrode the mobile size) -> page slid sideways */
 @media (max-width:860px){.row{height:330px}.bt img{max-width:100%;height:auto;max-height:var(--h)}}
 html,body{overflow-x:clip}
-
-/* v5.2 (Oct 23): dropdown menus, clean and small. Hover or focus opens; the chevron button opens on touch */
 .dd{position:relative;display:flex;align-items:center;gap:2px}
 .dd>a.top[aria-current]{color:var(--green)}
 .dd>a.top:hover{color:var(--green)}
@@ -775,8 +691,6 @@ html,body{overflow-x:clip}
   .dd:hover .dd-t svg{transform:none}.dd.open .dd-t svg{transform:rotate(180deg)}
   .dd-p a{font-size:17px;padding:10px 0 10px 14px;border-radius:0}
 }
-
-/* v5.3 (Oct 23): pictures in the dropdowns */
 .dd-p.pics{display:grid;grid-template-columns:repeat(var(--n),150px);gap:12px;padding:14px;left:50%;translate:-50% 0;min-width:0}
 .dd-p.pics a{display:flex;flex-direction:column;gap:8px;padding:0;border-radius:10px;white-space:normal}
 .dd-p.pics a:hover{background:none}
@@ -798,9 +712,6 @@ html,body{overflow-x:clip}
 }
 .dd-p.pics .th.b{position:relative}
 .dd-p.pics .th.b img{position:absolute;left:0;right:0;top:7%;width:100%;height:86%;object-fit:contain}
-
-/* ===== v6 (Yann, Oct 23 evening): structure, looks and copy round ===== */
-/* header: bigger, sharp logo (SVG) + phone button next to the burger on phones */
 .hd{height:88px}
 .hd .logo img{width:110px;height:auto}
 .part{scroll-margin-top:100px}
@@ -810,18 +721,12 @@ html,body{overflow-x:clip}
   .tel-m{display:grid;place-items:center;width:44px;height:44px;margin-left:auto;margin-right:6px;border-radius:50%;background:var(--green);color:#fff}
   .tel-m svg{width:20px;height:20px}
 }
-
-/* two-colour headline only in the homepage hero + the homepage priorities */
 .g{color:inherit!important}
 .home .hero :is(h1,h2[data-h1]) .g,.home .prio h2 .g{color:var(--green)!important}
 .made-band p span{color:inherit!important}
-
-/* no ghost: bottles in brand blocks + product heroes lose the bottle-shaped drop shadow, a flat floor shadow instead */
 .blk .bottles img,.pp .bottles img{filter:none}
 .blk .bottles,.pp .bottles{z-index:1}
 .blk .bottles:after,.pp .bottles:after{content:"";position:absolute;left:16%;right:16%;bottom:-16px;height:30px;border-radius:50%;background:radial-gradient(closest-side,rgba(20,10,0,.26),rgba(20,10,0,0));z-index:-1}
-
-/* priorities: no numbered circles, the five points read as one line of thought */
 .prio{padding:var(--sec) 0}
 .prio .grid{display:block}
 .prio h2{margin-top:0;max-width:760px}
@@ -831,8 +736,6 @@ html,body{overflow-x:clip}
 .prio li:first-child:before{margin-left:0}
 .prio li:nth-child(1){--dot:var(--cul)}.prio li:nth-child(2){--dot:var(--brizz)}.prio li:nth-child(3){--dot:var(--frooty)}.prio li:nth-child(4){--dot:var(--active)}.prio li:nth-child(5){--dot:var(--green)}
 .corp .prio li{--dot:var(--green)}
-
-/* homepage timeline: a plain row, each bottle right under its year */
 .since{height:auto}
 .since .pin{position:static;height:auto;overflow:visible;padding:var(--sec) 0;display:block}
 .track{display:grid;grid-template-columns:repeat(5,1fr);gap:clamp(16px,2.4vw,40px);margin:clamp(40px,5vw,72px) auto 0;padding:0 var(--gut);max-width:1440px;will-change:auto}
@@ -850,8 +753,6 @@ html,body{overflow-x:clip}
   .yr img{height:190px}
   .yr.end .w{margin-top:calc(190px + 14px + 20px)}
 }
-
-/* homepage products on phones: 2x2 cards instead of four tall colour blocks (desktop keeps the blocks) */
 .pgrid{display:none}
 @media (max-width:860px){
   .brands .blk{display:none}
@@ -864,8 +765,6 @@ html,body{overflow-x:clip}
   .pgrid b{font-weight:800;font-size:21px;letter-spacing:-.03em;line-height:1}
   .pgrid .ty{margin-top:4px;font-size:13px;font-weight:600;opacity:.85}
 }
-
-/* homepage careers: full-width team photo, then the quote centred */
 .crew{position:relative;margin-top:var(--sec);color:#fff}
 .crew img{width:100%;height:clamp(380px,50vw,700px);object-fit:cover;object-position:50% 45%}
 .crew:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(1,52,98,0) 50%,rgba(1,52,98,.8))}
@@ -877,8 +776,6 @@ html,body{overflow-x:clip}
 .voice .mark{text-align:center;height:auto;line-height:.75;margin-bottom:.05em}
 .voice .acts{justify-content:center}
 @media (max-width:860px){.crew img{height:auto;aspect-ratio:3/2}.crew h2{font-size:26px}.crew .cap{bottom:18px}}
-
-/* product pages: closing block */
 .ask{padding-top:clamp(40px,5vw,72px)}
 .ask-in{display:flex;justify-content:space-between;align-items:center;gap:20px 40px;flex-wrap:wrap;background:#fff;border-radius:var(--r);padding:clamp(28px,3.4vw,48px) clamp(24px,4vw,64px)}
 .ask .h2{margin-top:0}
@@ -887,8 +784,6 @@ html,body{overflow-x:clip}
 .ask-tel svg{width:22px;height:22px;color:var(--green)}
 .ask-tel:hover{color:var(--green)}
 .ask+.sec{padding-top:clamp(56px,6vw,96px)}
-
-/* contact: tighter, numbers + addresses large and easy to scan (form unchanged) */
 .ct-hero{padding-bottom:clamp(20px,2.4vw,32px)}
 .ct-sec{padding-bottom:clamp(56px,6vw,96px)}
 .cgrid{gap:clamp(28px,4vw,64px)}
@@ -901,16 +796,11 @@ html,body{overflow-x:clip}
 .ct .adr .sm{font-size:15px;color:#3a5675;margin-top:4px;line-height:1.4}
 .ct .it{margin-top:8px}.ct .it a{font-weight:600;font-size:15px;border-bottom:2px solid var(--green)}
 @media (max-width:860px){.ct .adr2{grid-template-columns:1fr}}
-
-/* footer follows the menu: À propos, Produits, Carrières */
 .ft{grid-template-columns:1.15fr 1fr 1.1fr .9fr .9fr;gap:32px}
 .ft h4 a:hover{color:#fff}
 .ft-cta{font-weight:600;color:#fff;border-bottom:2px solid #7FD3A3}
 @media (max-width:1100px){.ft{grid-template-columns:1fr 1fr 1fr}}
 @media (max-width:860px){.ft{grid-template-columns:1fr 1fr;gap:30px 20px}.ft>div:nth-child(-n+3){grid-column:1/-1}}
-
-/* homepage hero: bottles arrive on a conveyor once (2-3 s), CSS only. Headline + buttons never move.
-   Phones: bottles slide up. Reduced motion: home.css turns every animation off, so the static layout shows. */
 .belt{container-type:inline-size;clip-path:inset(-400px -400px -400px -24px)}
 .belt .bt img{animation:ride 1.5s cubic-bezier(.22,.7,.3,1) backwards;animation-delay:var(--bd)}
 .belt .bt:before{animation:disc .45s var(--ease) backwards;animation-delay:calc(var(--bd) + 1.15s)}
@@ -932,9 +822,6 @@ html,body{overflow-x:clip}
 }
 .feat .mark{height:auto;line-height:.75;margin-bottom:.08em}
 @media (prefers-reduced-motion:reduce){.belt:before,.belt:after{display:none}.belt .bt img,.belt .bt:before,.belt .bt span{animation:none!important}}
-
-/* ===== v7 (Yann, Oct 26: "needs to feel more professional"). Corporate polish, same layout, text and colours.
-   Calmer type (Instrument Sans), white page like cbc.ht, small corners, square-ish buttons, no tilts, straight ribbon. ===== */
 @font-face{font-family:Ins;src:url(../fonts/instrument-sans-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:Ins;src:url(../fonts/instrument-sans-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
 @font-face{font-family:Ins;src:url(../fonts/instrument-sans-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
@@ -944,72 +831,46 @@ body,button,input,select,textarea{font-family:Ins,system-ui,sans-serif}
 body{background:#fff;font-size:17px;line-height:1.6;color:var(--navy)}
 :is(h1,h2[data-h1]),h2,h3,.h2,.statement,.blk h3,.voice blockquote,.next b,.yt b,.made-band p,.links a b{font-weight:700;letter-spacing:-.022em;line-height:1.08}
 .k{font-size:12px;letter-spacing:.16em;font-weight:600}
-
-/* header: white, hairline under it */
 header{background:rgba(255,255,255,.95);box-shadow:0 1px 0 var(--cream-d)}
 nav.main{font-weight:500}
 .lang a{border-radius:6px}
-
-/* buttons + chips: squarer, no jump */
 .pill{border-radius:8px;font-weight:600;transition:background-color .2s,color .2s,box-shadow .2s}
 .pill:hover{transform:none;filter:brightness(1.08)}
 .pill.line{box-shadow:inset 0 0 0 1.5px var(--navy)}
 .pill.line:hover{background:var(--navy);color:#fff;filter:none}
 .blk .meta span,.chips span,.comm .also span,[class*="chip"] span{border-radius:6px;font-weight:500;font-size:13.5px;padding:7px 12px}
 .chips span{box-shadow:inset 0 0 0 1px var(--cream-d)}
-
-/* corners: one small radius for photos and panels, slightly larger for the big colour blocks */
 .panel,.next,.yt,.made-band,.feat,.fb,.pp,.rph,.tq figure,.form,.vit div,.ask-in,.qual .ph,.vid,.pgrid a{border-radius:var(--r)!important}
 .blk,.comm{border-radius:var(--rb)!important}
 img[class*="ph"],.ph img,figure img{border-radius:inherit}
-
-/* hero: tighter headline, upright bottles */
 .hero :is(h1,h2[data-h1]){font-size:clamp(42px,4.8vw,74px);line-height:1.02;letter-spacing:-.03em}
 .hero .lead{color:var(--ink2);font-size:clamp(17px,1.3vw,19px)}
 .bt img,.blk .bottles img,.pp .bottles img{--r:0deg!important}
 .pgrid img{transform:none}
 .bt span{font-weight:600;letter-spacing:.16em}
-
-/* ribbon: straight, flat, quieter */
 .rib-wrap{padding:28px 0 0}
 .ribbon{transform:none;margin:0;box-shadow:none;padding:16px 0;background:var(--navy)}
 .ribbon .m{font-weight:600;font-size:clamp(16px,1.35vw,20px);letter-spacing:0;animation-duration:45s}
 .ribbon b{width:6px;height:6px;margin:0 28px;background:#7FD3A3!important;vertical-align:middle}
-
-/* priorities: one line of thought, single green dot, lighter weight */
 .prio h2{font-size:clamp(28px,2.7vw,42px)}
 .prio ol{font-weight:500;font-size:clamp(19px,1.75vw,26px);line-height:1.5;letter-spacing:-.01em;color:var(--navy)}
 .prio li{--dot:var(--green)!important}
 .prio li:before{width:.3em;height:.3em;vertical-align:.2em;margin:0 .55em 0 .6em}
-
-/* section rhythm: soft grey-blue bands instead of cream */
 .prio,.qual{background:#fff}
 .brands{background:var(--mist);padding-top:var(--sec)}
 .voice{background:#fff}
-
-/* brand blocks */
 .blk h3{font-size:clamp(30px,3vw,46px)}
 .blk .disc{opacity:.9}
-
-/* timeline */
 .yr .y{font-weight:700;letter-spacing:-.03em}
 .yr .w{font-weight:600;letter-spacing:.16em}
-
-/* figures */
 .figs b,.figs2 b,.st .y{font-weight:700;letter-spacing:-.035em}
-
-/* quote: calmer */
 .voice .mark{color:var(--green);font-size:clamp(72px,7vw,110px)}
 .voice blockquote{font-weight:600;font-size:clamp(22px,2.3vw,34px);line-height:1.25;letter-spacing:-.015em}
-
-/* video: clean poster, white play button, no pulse */
 .vid .poster{opacity:1;transform:none}
 .vid:hover .poster{opacity:1;transform:scale(1.02)}
 .vid:after{background:linear-gradient(180deg,rgba(1,52,98,0) 45%,rgba(1,52,98,.78))}
 .vid .play{background:#fff;animation:none;box-shadow:0 8px 30px rgba(0,0,0,.25)}
 .vid .play span{border-left-color:var(--navy)}
-
-/* footer tagline */
 .ft .big{font-weight:600;letter-spacing:-.01em}
 .team .ph,.ivs .ph,.tp-ph .a,.tp-ph .b,.others a,.ov a{border-radius:var(--r)!important}
 .form input,.form textarea,.form select{border-radius:8px}
@@ -1019,7 +880,6 @@ img[class*="ph"],.ph img,figure img{border-radius:inherit}
   .prio li:last-child{border-bottom:1px solid var(--cream-d)}
   .prio li:before,.prio li:first-child:before{position:absolute;left:0;top:1.05em;margin:0}
 }
-/* v7: white page, so cards and forms that were white-on-cream get a soft grey-blue ground or a hairline */
 .form,.ask-in{background:var(--mist)}
 .form input,.form textarea,.form select{background:#fff;border:1px solid var(--cream-d)}
 .form input:focus,.form textarea:focus{border-color:var(--navy)}
@@ -1035,10 +895,7 @@ img[class*="ph"],.ph img,figure img{border-radius:inherit}
 .vals li{letter-spacing:-.01em;font-weight:600}
 .flv.vals{margin-top:22px}
 figure:has(.qm){--c:var(--green)!important}
-/* Yann, Oct 26: no decorative quote marks anywhere (they overlapped the text). The CBC logo in the video (.vid .mark) stays. */
 .voice .mark,.feat .mark,.pdg .mark,.qm{display:none!important}
-
-/* Yann, Oct 26: bottles must sit fully inside their colour blocks (no overlap, nothing cut), product photos never cropped */
 .blk,.pp{overflow:hidden}
 .blk .bottles{top:40px;bottom:40px}
 .blk .bottles img{height:calc(var(--h)*.66)}
@@ -1046,13 +903,9 @@ figure:has(.qm){--c:var(--green)!important}
 .pp .bottles img{height:calc(var(--h)*.68)}
 @media (max-width:860px){.pp .bottles img{height:calc(var(--h)*.44)}}
 .tp-ph .a[src*="shelf-"],.tp-ph .a[src*="band-"],.tp-ph .a[src*="active-pair"]{aspect-ratio:auto!important;width:auto!important;max-width:100%;height:auto;max-height:min(640px,80vh);object-fit:contain;margin-left:auto;margin-right:auto;display:block}
-/* Yann, Oct 26 12:38: keep the overlap, just less. Homepage colour blocks: the tallest bottle breaks out of the top by a fixed small amount, never into the text or block above. Product page heroes stay inside (the menu bar is right above). */
 .blk{overflow:visible}
 .blk .bottles{top:calc(clamp(36px,3.6vw,52px)*-1);bottom:40px}
 .blk .bottles img{height:var(--h);max-height:100%}
-
-/* Yann, Oct 26: bring back the moving "Depuis 1973" timeline on the homepage (desktop). Pinned section, years slide sideways and light up, bottles rise in.
-   Phones and reduced motion keep the swipe row from v6. */
 @media (min-width:861px) and (prefers-reduced-motion:no-preference){
   .since{height:320vh}
   .since .pin{position:sticky;top:0;height:100svh;overflow:hidden;display:flex;flex-direction:column;justify-content:center;padding:0}
@@ -1067,8 +920,6 @@ figure:has(.qm){--c:var(--green)!important}
   .prog{display:block;position:absolute;left:var(--gut);right:var(--gut);bottom:36px;height:3px;border-radius:3px;background:rgba(255,255,255,.15)}
   .prog i{display:block;height:100%;width:0;border-radius:3px;background:#7FD3A3}
 }
-
-/* Oct 26: text-only dropdowns (À propos, Carrières) + Média tab; job application form */
 .dd-p:not(.pics){min-width:230px}
 .dd-p:not(.pics) a{padding:10px 14px;border-radius:8px;font-weight:500}
 .apply{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(32px,5vw,80px);align-items:start}
@@ -1089,11 +940,8 @@ figure:has(.qm){--c:var(--green)!important}
 .form .msg.good{color:var(--green)}.form .msg.bad{color:#C0262E}
 .form button:disabled{opacity:.6;cursor:wait}
 @media (max-width:860px){.apply{grid-template-columns:1fr}.apply-t{position:static}.job-form .row2{grid-template-columns:1fr}}
-/* Oct 26: Témoignages floating text again (Yann), same format for all, no quote marks */
 section.wrap.sec[aria-label="Témoignages"]{padding-top:clamp(8px,1.5vw,24px)}
-/* Yann, Oct 26: no four-colour line above the footer */
 footer .stripe{display:none}
-/* Oct 26: "Page suivante" = option A (Yann): hairline, page name, round arrow. No coloured block. */
 .next{display:flex!important;align-items:flex-end;justify-content:space-between;gap:24px;margin:0 0 var(--sec)!important;padding:28px 0 4px!important;border-radius:0!important;background:none!important;color:var(--navy)!important;border-top:1px solid var(--cream-d);overflow:visible}
 .next .k{color:var(--green);opacity:1}
 .next b{display:block;margin-top:10px;font-weight:700;font-size:clamp(26px,2.6vw,38px);letter-spacing:-.02em;line-height:1.1;color:var(--navy)}
@@ -1102,12 +950,8 @@ footer .stripe{display:none}
 .next:hover em i{background:var(--navy);color:#fff}
 .next img{display:none}
 @media (max-width:860px){.next{padding-right:0!important}.next em{font-size:0!important;gap:0}.next em i{font-size:18px}}
-/* Oct 26 (Yann: "childish"): Vision statement calm, on white, no green box, no « » */
 .vision-st{padding-top:clamp(8px,1vw,16px);padding-bottom:clamp(24px,3vw,48px)}
 .vision-st .statement{margin-top:18px;max-width:900px;padding-left:24px;border-left:3px solid var(--green);font-size:clamp(30px,3.4vw,50px);line-height:1.12;color:var(--navy)}
-
-/* Oct 26 (Yann: conveyor "hard cut-off, not clean"): bottles and belt fade in softly at the left instead of a hard edge.
-   Dotted rollers removed, belt = soft line with faded ends, lighter neutral bottle shadow. */
 .belt{clip-path:inset(-400px -400px -400px -160px)}
 .belt:before{display:block!important;content:"";position:absolute;z-index:6;left:-160px;width:170px;top:-400px;bottom:-60px;background:linear-gradient(90deg,#fff 0,#fff 20%,rgba(255,255,255,0) 100%);opacity:1;animation:none;pointer-events:none}
 .belt:after{left:-160px;right:0;bottom:-6px;height:3px;border-radius:3px;background:repeating-linear-gradient(90deg,rgba(1,74,129,.45) 0 26px,rgba(1,74,129,.18) 26px 34px);-webkit-mask-image:linear-gradient(90deg,transparent,#000 22%,#000 85%,transparent);mask-image:linear-gradient(90deg,transparent,#000 22%,#000 85%,transparent)}
@@ -1115,19 +959,15 @@ footer .stripe{display:none}
 @media (max-width:860px){.belt:before{display:none!important}}
 @media (prefers-reduced-motion:reduce){.belt:before{display:none!important}}
 .hero>div:first-child{position:relative;z-index:7}
-/* Oct 26: Vision = option A (Yann): centred, calm, short green line under it */
 .vision-st{text-align:center;padding-top:clamp(40px,5vw,72px);padding-bottom:clamp(48px,6vw,88px)}
 .vision-st .statement{margin:18px auto 0;max-width:900px;padding-left:0;border-left:0;font-size:clamp(34px,4vw,58px);line-height:1.08}
 .vision-st .rule{display:block;width:56px;height:3px;border-radius:3px;background:var(--green);margin:26px auto 0}
-/* Oct 26: Notre équipe = layout 2 (Yann): the 9 together in an even 3x3 grid, square photos framed on the face, CEO first */
 .team.team9{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,2.4vw,36px)}
 .team9 figure,.team9 figure:nth-child(n){margin:0!important}
 .team9 .ph{aspect-ratio:1}
 .team9 .ph img{object-position:50% 18%}
 .team9 .ph:after{display:none}
 @media (max-width:860px){.team.team9{grid-template-columns:repeat(2,minmax(0,1fr))}}
-
-/* Oct 26: conveyor = option C (Yann) but the belt does not stay: a real navy belt with moving slats carries the bottles in, then fades away */
 .belt:after{left:-160px;right:0;bottom:-10px;height:10px;border-radius:10px;
   background:repeating-linear-gradient(90deg,rgba(255,255,255,.3) 0 2px,transparent 2px 24px),#014A81;
   -webkit-mask-image:linear-gradient(90deg,transparent,#000 18%,#000 100%);mask-image:linear-gradient(90deg,transparent,#000 18%,#000 100%);
@@ -1136,7 +976,6 @@ footer .stripe{display:none}
 .belt .bt img{animation-duration:1.8s}
 .belt{position:relative}
 .belt:before{height:auto!important;right:auto!important}
-/* Oct 26 (Yann): homepage "Monde de bien-être" = a short, airy intro to that page (slogan band + priorities list removed, priorities stay on the page itself) */
 .mbe{padding-block:clamp(72px,9vw,140px)}
 .mbe-in{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,6vw,110px);align-items:end}
 .mbe .k{color:var(--green)}
@@ -1147,9 +986,6 @@ footer .stripe{display:none}
 .mbe-img{border-radius:var(--r);overflow:hidden;aspect-ratio:4/3}.mbe-img img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
 .mbe-in.ph .mbe-t{margin-top:20px}
 @media (max-width:860px){.mbe-in{grid-template-columns:1fr;gap:20px;align-items:start}}
-
-/* ===== Oct 26 (Yann): same fonts as cbc.ht. Ovo for text and menus, Linux Libertine for titles
-   (self-hosted Libertinus Serif = the maintained version of Linux Libertine, same design). ===== */
 @font-face{font-family:Ovo;src:url(../fonts/ovo-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:Lib;src:url(../fonts/libertinus-serif-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:Lib;src:url(../fonts/libertinus-serif-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
@@ -1164,27 +1000,19 @@ nav.main{font-size:16px}nav.main .top,nav.main>a{font-weight:600}
 :is(h1,h2[data-h1]),.phero :is(h1,h2[data-h1]){line-height:1.1}.h2,h2{line-height:1.15}
 .hero :is(h1,h2[data-h1]){letter-spacing:0!important;line-height:1.04}
 .voice blockquote,.tq blockquote{font-family:Ovo,Georgia,serif;font-weight:400}
-
-/* Vision et mission kept simple like cbc.ht (one reading column) */
 .simple{max-width:860px;margin-left:0;padding-bottom:clamp(56px,6vw,96px)}
 .simple h2{font-size:clamp(28px,2.6vw,38px);color:var(--navy);margin:44px 0 14px}
 .simple h2:first-child{margin-top:8px}
 .simple p{margin:0 0 14px;color:var(--fg,#0f2d4a)}
 .simple ul{margin:0 0 18px;padding-left:22px}.simple li{margin:6px 0}.simple li::marker{color:var(--green)}
 .simple .sign{margin-top:18px}
-
-/* text blocks without a photo (e.g. Moins de plastique) sit on the left like the rest of the page */
 .tps .ed{margin-left:0}
-
-/* Média: interviews play on the page like the top video */
 .ivs.ivs2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,2.4vw,36px)}
 .ivv{margin:0;min-width:0}.ivv .vid{aspect-ratio:16/10;border-radius:var(--r)}
 .ivv .vid .poster{opacity:1;object-position:50% 22%}
 .ivv .vid .play{width:64px}
 .ivv figcaption{padding-top:12px}.ivv figcaption b{display:block;font-size:20px}.ivv figcaption span{display:block;color:var(--ink2);font-size:15px}
 @media (max-width:860px){.ivs.ivs2{grid-template-columns:1fr}}
-
-/* brand socials: product page hero + footer */
 .soc{display:flex;gap:10px;margin-top:22px}
 .soc a{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.18);color:inherit;transition:background .2s}
 .soc a:hover{background:rgba(255,255,255,.32)}
@@ -1195,8 +1023,6 @@ nav.main{font-size:16px}nav.main .top,nav.main>a{font-weight:600}
 .ft-soc a{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.1);color:#fff}
 .ft-soc a:hover{background:rgba(255,255,255,.22)}
 .ft-soc svg{width:16px;height:16px}
-
-/* Oct 27 (Yann, option 3): Monde de bien-etre photo hero, full width */
 .phi{position:relative;min-height:clamp(520px,78vh,760px);display:flex;align-items:center;overflow:hidden;color:#fff;isolation:isolate}
 .phi picture,.phi picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 45%;z-index:-2}
 .phi:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(4,22,12,.74) 0%,rgba(4,22,12,.46) 40%,rgba(4,22,12,.05) 75%)}
@@ -1205,22 +1031,17 @@ nav.main{font-size:16px}nav.main .top,nav.main>a{font-weight:600}
 .phi .lead{color:rgba(255,255,255,.92);font-size:clamp(18px,1.5vw,21px);max-width:440px;margin:0}
 .phi + *{margin-top:0}
 @media (max-width:700px){.phi{align-items:flex-end;min-height:560px}.phi:before{background:linear-gradient(0deg,rgba(4,22,12,.82) 0%,rgba(4,22,12,.45) 55%,rgba(4,22,12,0) 85%)}.phi :is(h1,h2[data-h1]){font-size:44px}}
-
-/* Oct 27 (Yann): homepage Monde de bien-etre section on the jungle photo */
 .mbe-photo{position:relative;overflow:hidden;isolation:isolate;color:#fff;padding-block:clamp(110px,13vw,200px)}
 .mbe-photo picture,.mbe-photo picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 45%;z-index:-2}
 .mbe-photo:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(4,22,12,.78) 0%,rgba(4,22,12,.55) 50%,rgba(4,22,12,.35) 100%)}
 .mbe-photo .k{color:#9BE3B1}.mbe-photo h2{color:#fff}.mbe-photo .mbe-t p{color:rgba(255,255,255,.92)}
 .mbe-photo .mbe-t .txt{color:#fff;border-bottom-color:#9BE3B1}
 @media (max-width:860px){.mbe-photo:before{background:linear-gradient(0deg,rgba(4,22,12,.8),rgba(4,22,12,.5))}}
-
-/* Oct 27 (Yann): contact page map with pin */
 .ct-map{padding-bottom:var(--sec)}
 .mapbox{border-radius:var(--r);overflow:hidden;border:1px solid #dfe7f0;aspect-ratio:21/8;min-height:320px;background:#eef3f8}
 .mapbox iframe{display:block;width:100%;height:100%;border:0}
 .mapcap{margin-top:12px;font-size:15px;color:var(--ink2,#2a4a6a)}.mapcap a{color:var(--navy);border-bottom:1.5px solid var(--green)}
 @media (max-width:700px){.mapbox{aspect-ratio:4/5}}
-/* Oct 27 (Yann, bright photo B): lighter veil on the banana-leaf photo */
 .phi picture img,.mbe-photo picture img{object-position:center 30%}
 .phi:before{background:linear-gradient(90deg,rgba(1,40,70,.58) 0%,rgba(1,40,70,.3) 45%,rgba(1,40,70,0) 75%)}
 .mbe-photo:before{background:linear-gradient(90deg,rgba(1,40,70,.62) 0%,rgba(1,40,70,.42) 60%,rgba(1,40,70,.22) 100%)}
@@ -1228,7 +1049,6 @@ nav.main{font-size:16px}nav.main .top,nav.main>a{font-weight:600}
 .phi .k,.mbe-photo .k{color:#C9F5D6}
 @media (max-width:700px){.phi:before{background:linear-gradient(0deg,rgba(1,40,70,.75) 0%,rgba(1,40,70,.4) 55%,rgba(1,40,70,0) 85%)}}
 @media (max-width:860px){.mbe-photo:before{background:linear-gradient(0deg,rgba(1,40,70,.72),rgba(1,40,70,.45))}}
-/* Oct 27 (Yann): conveyor look B, frosted glass shelf with a light sheen (same motion; belt still fades out at the end) */
 .belt:after{left:-160px;right:0;bottom:-14px;height:14px;border-radius:7px;
   background:linear-gradient(100deg,rgba(255,255,255,0) 30%,rgba(255,255,255,.95) 45%,rgba(255,255,255,0) 60%) -400px 0/400px 100% no-repeat,linear-gradient(180deg,rgba(190,225,255,.85),rgba(120,180,235,.55));
   box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 6px 14px rgba(30,111,204,.12);
@@ -1236,12 +1056,8 @@ nav.main{font-size:16px}nav.main .top,nav.main>a{font-weight:600}
   animation:beltShow 3.4s linear both,beltSheen 2.4s ease-in-out both}
 @keyframes beltShow{0%{opacity:0}6%,80%{opacity:1}100%{opacity:0}}
 @keyframes beltSheen{from{background-position:-400px 0,0 0}to{background-position:120% 0,0 0}}
-
-/* Oct 28: 404 page */
 .e404{padding-top:clamp(56px,9vw,120px);padding-bottom:clamp(72px,10vw,140px)}.e404 .lead{max-width:640px}.e404-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-/* Nov 11 (Daina): testimonial photo (from the team page) */
 .tq figcaption img.av{flex:0 0 64px;width:64px;height:64px;border-radius:50%;object-fit:cover;object-position:50% 18%;box-shadow:0 0 0 3px #fff,0 0 0 4px var(--c)}
-/* Nov 11: Média page, more videos + Instagram accounts */
 .vgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,28px)}
 .vid.vsm{aspect-ratio:16/10;border-radius:14px}
 .vid.vsm .poster{opacity:.75}
@@ -1258,40 +1074,28 @@ nav.main{font-size:16px}nav.main .top,nav.main>a{font-weight:600}
 .ig span{font-size:14px;opacity:.85}
 @media (max-width:900px){.vgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.igs{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:560px){.vgrid{grid-template-columns:1fr}.vid.vsm{aspect-ratio:16/10}}
-/* Nov 11 (Daina): in the Depuis 1973 strip each bottle sits right next to its own text (the 5 gallon looked like it belonged to Frooty) */
 @media (min-width:861px) and (prefers-reduced-motion:no-preference){
   .yr{flex-basis:clamp(340px,30vw,460px)}
   .yr img{right:auto;left:0;height:38%}
 }
-
-/* Nov 18 (Tamara): Culligan purification now 7 steps */
 .steps.s7{grid-template-columns:repeat(7,1fr)}
 .steps.s7 div{padding-right:18px}
 .steps.s7 b{font-size:clamp(17px,1.35vw,22px)}
 .steps.s7 span{font-size:15px}
 @media (max-width:1100px){.steps.s7{grid-template-columns:repeat(4,1fr);gap:44px 0}}
 @media (max-width:700px){.steps.s7{grid-template-columns:1fr 1fr;gap:40px 20px}}
-
-/* Nov 19 (Yann: dropdowns felt glitchy, opened and snapped shut). Desktop only:
-   short open delay, 0.25s close delay, bigger invisible bridge between the word and the panel,
-   and the panel you leave closes at once when you move onto another menu word */
 @media (min-width:861px){
   .dd-p{transition:opacity .18s ease .25s,transform .18s ease .25s,visibility 0s linear .43s}
   .dd:hover .dd-p,.dd:focus-within .dd-p,.dd.open .dd-p{transition:opacity .16s ease .05s,transform .16s ease .05s,visibility 0s linear 0s;z-index:61}
   .dd-p:before{top:-28px;height:28px;left:-24px;right:-24px}
   nav:has(.dd:hover) .dd:not(:hover):not(.open) .dd-p{transition-delay:0s,0s,0s;visibility:hidden;opacity:0}
 }
-
-/* ===== Nov 25 (Tamara via Yann): titles in serif, descriptions in sans serif.
-   Titles keep Libertinus Serif, quotes keep Ovo. Text, menus, buttons, labels -> Instrument Sans. ===== */
 body,button,input,select,textarea{font-family:Ins,system-ui,-apple-system,"Segoe UI",sans-serif;font-weight:400}
 body{font-size:17px;line-height:1.6}
 b,strong{font-family:inherit}
 .pill,nav.main .top,nav.main>a,.k,.bt span,.yr .w,.meta span,.chips span,.txt,.mbe-t .txt,.ft h4,.form label,.job-form legend,.next em,.lang a{font-family:Ins,system-ui,-apple-system,"Segoe UI",sans-serif}
 :is(:is(h1,h2[data-h1]),h2[data-h1]),h2,h3,h4,.h2,.statement,.blk h3,.next b,.yt b,.made-band p,.links a b,.figs b,.figs2 b,.yr .y,.st .y,.ov b,.team figcaption b,.tq figcaption b,.pgrid b,.ask-tel,.mbe h2,.ft .big,.vid .cap b,.others b,.job b,.ct .tel a,.ivv figcaption b{font-family:Lib,Georgia,"Times New Roman",serif}
 .voice blockquote,.tq blockquote{font-family:Ovo,Georgia,serif}
-
-/* Nov 27 (Yann): timeline on phones, dot no longer on the year: text moves right of the line, dot level with the middle of the year */
 @media (max-width:860px){
   .st{padding-left:52px}
   .st:after{top:calc(14px + clamp(52px,5.4vw,84px)*.85/2)}

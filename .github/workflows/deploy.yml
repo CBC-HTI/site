@@ -1,0 +1,136 @@
+# ==========================================================================
+# Déploiement automatique du site cbc.ht
+#
+# Fichier à placer dans le dépôt GitHub : .github/workflows/deploy.yml
+#
+# Fonctionnement :
+#   - push sur la branche "staging" -> déploiement vers staging/     (staging.cbc.ht)
+#   - push sur la branche "main"    -> déploiement vers public_html/ (cbc.ht)
+#
+# Seul it@cbc.ht fusionne vers "main" (voir protection de branche sur GitHub),
+# ce qui revient à valider une mise en production.
+# ==========================================================================
+
+# Nom affiché dans l'onglet "Actions" de GitHub
+name: Deploy cbc.ht
+
+# --------------------------------------------------------------------------
+# Déclencheurs
+# --------------------------------------------------------------------------
+on:
+  push:
+    # Le workflow se lance à chaque push sur l'une de ces deux branches.
+    # Les autres branches (ex. brouillons du développeur) ne déploient rien.
+    branches: [staging, main]
+
+  # Permet aussi de relancer un déploiement à la main depuis l'onglet Actions
+  # (utile si un déploiement a échoué ou pour republier sans modifier le code).
+  workflow_dispatch:
+
+jobs:
+  # ------------------------------------------------------------------------
+  # JOB 1 : déploiement de TEST (staging.cbc.ht)
+  # ------------------------------------------------------------------------
+  deploy-staging:
+    # Ce job ne s'exécute que si le push concerne la branche "staging".
+    if: github.ref == 'refs/heads/staging'
+
+    # Machine virtuelle fournie par GitHub pour exécuter les étapes.
+    runs-on: ubuntu-latest
+
+    # Rattache le job à l'environnement GitHub "staging".
+    # Les secrets FTP_SERVER, STAGING_FTP_USERNAME et STAGING_FTP_PASSWORD
+    # sont stockés dans cet environnement : sans cette ligne, le job ne
+    # peut pas les lire (erreur "Input required and not supplied: server").
+    environment: staging
+
+    steps:
+      # Étape 1 : récupérer le code du dépôt sur la machine temporaire.
+      - uses: actions/checkout@v4
+
+      # Étape 2 : envoyer les fichiers sur l'hébergeur en FTPS (FTP chiffré).
+      - name: Déployer vers staging.cbc.ht
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          # Adresse du serveur FTP (ex. ftp.cbc.ht), enregistrée dans les
+          # secrets GitHub pour ne jamais apparaître dans le code.
+          server: ${{ secrets.FTP_SERVER }}
+
+          # Compte FTP dédié au staging, limité au dossier staging/ côté
+          # hébergeur (créé dans cPanel). Même s'il fuitait, il ne pourrait
+          # pas toucher à la production.
+          username: ${{ secrets.STAGING_FTP_USERNAME }}
+          password: ${{ secrets.STAGING_FTP_PASSWORD }}
+
+          # Protocole chiffré. Si l'hébergeur ne l'accepte pas, essayer "ftp"
+          # (moins sûr) ou passer par SFTP/SSH.
+          protocol: ftps
+
+          # Dossier de destination sur le serveur. Le "/" final est obligatoire.
+          server-dir: staging/
+          local-dir: ./site/
+
+          # Fichier mémorisant ce qui a déjà été envoyé : seuls les fichiers
+          # modifiés sont renvoyés aux déploiements suivants (plus rapide).
+          # Un nom distinct par environnement évite les confusions.
+          state-name: .ftp-deploy-sync-state-staging.json
+
+          # Fichiers qui ne doivent PAS être publiés sur le site.
+          exclude: |
+            **/.git*
+            **/.git*/**
+            **/.github/**
+            README.md
+
+  # ------------------------------------------------------------------------
+  # JOB 2 : déploiement de PRODUCTION (cbc.ht)
+  # ------------------------------------------------------------------------
+  deploy-production:
+    # Ce job ne s'exécute que si le push concerne la branche "main",
+    # c'est-à-dire après fusion validée par it@cbc.ht.
+    if: github.ref == 'refs/heads/main'
+
+    runs-on: ubuntu-latest
+
+    # Rattache le job à l'environnement GitHub "production".
+    # Les secrets PROD_* y sont stockés et l'environnement est limité à la
+    # branche main : une autre branche ne peut donc pas les lire.
+    environment: production
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Déployer vers cbc.ht
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+
+          # Compte FTP dédié à la production, limité à public_html/.
+          username: ${{ secrets.PROD_FTP_USERNAME }}
+          password: ${{ secrets.PROD_FTP_PASSWORD }}
+
+          protocol: ftps
+
+          # Dossier du site en ligne.
+          server-dir: public_html/
+          local-dir: ./site/
+
+          state-name: .ftp-deploy-sync-state-prod.json
+
+          exclude: |
+            **/.git*
+            **/.git*/**
+            **/.github/**
+            README.md
+
+# ==========================================================================
+# Secrets à créer dans GitHub (Settings > Environments) :
+#   Environnement "staging" :
+#     FTP_SERVER             adresse du serveur FTP
+#     STAGING_FTP_USERNAME   compte FTP limité à staging/
+#     STAGING_FTP_PASSWORD
+#   Environnement "production" :
+#     FTP_SERVER             adresse du serveur FTP
+#     PROD_FTP_USERNAME      compte FTP limité à public_html/
+#     PROD_FTP_PASSWORD
+# ==========================================================================

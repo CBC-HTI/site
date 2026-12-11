@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /api/
 
-Sitemap: https://www.cbc.ht/sitemap.xml
+Sitemap: https://cbc.ht/sitemap.xml
